@@ -44,32 +44,34 @@ def read_report(workspace):
     return '\n'.join(parts) + '\n', hashlib.sha256(data).hexdigest()
 
 
+def execute(workspace, action, expected_sha256=None):
+    workspace = workspace.resolve(strict=True)
+    output = workspace_file(workspace, 'market-report.md')
+    if action == 'inspect':
+        return json.dumps({'report.json': workspace_file(workspace, 'report.json').is_file(),
+                           'market-report.md': output.is_file()})
+    report, digest = read_report(workspace)
+    if action == 'preview':
+        return f'Target: {output}\nInput SHA-256: {digest}\n\n{report}'
+    if action == 'write':
+        if expected_sha256 != digest:
+            raise ValueError('Input does not match the approved preview SHA-256')
+        with output.open('x', encoding='utf-8', newline='\n') as handle:
+            handle.write(report)
+        return f'Wrote {output.name} ({len(report.encode("utf-8"))} bytes)'
+    if output.read_text(encoding='utf-8') != report:
+        raise ValueError('Output differs from the report generated from report.json')
+    return 'Report matches the approved input format'
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--workspace', type=Path, default=Path.cwd())
     parser.add_argument('action', choices=('inspect', 'preview', 'write', 'check'))
     parser.add_argument('--expect-sha256', help='SHA-256 copied from the reviewed preview')
     args = parser.parse_args()
-    workspace = args.workspace.resolve(strict=True)
-    output = workspace_file(workspace, 'market-report.md')
-    if args.action == 'inspect':
-        print(json.dumps({'report.json': workspace_file(workspace, 'report.json').is_file(),
-                          'market-report.md': output.is_file()}))
-        return
     try:
-        report, digest = read_report(workspace)
-        if args.action == 'preview':
-            print(f'Target: {output}\nInput SHA-256: {digest}\n\n{report}')
-        elif args.action == 'write':
-            if args.expect_sha256 != digest:
-                raise ValueError('Input does not match the approved preview SHA-256')
-            with output.open('x', encoding='utf-8', newline='\n') as handle:
-                handle.write(report)
-            print(f'Wrote {output.name} ({len(report.encode("utf-8"))} bytes)')
-        else:
-            if output.read_text(encoding='utf-8') != report:
-                raise ValueError('Output differs from the report generated from report.json')
-            print('Report matches the approved input format')
+        print(execute(args.workspace, args.action, args.expect_sha256))
     except (ValueError, OSError) as error:
         parser.exit(1, f'{error}\n')
 
