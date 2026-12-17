@@ -11,6 +11,10 @@ on:
         description: 'Capture and upload reports without issues, comments or PRs'
         type: boolean
         default: false
+      probe_moark:
+        description: 'Verify Moark drafts Chinese, English and an image caption without publishing'
+        type: boolean
+        default: false
 
 concurrency:
   group: doc-watch-main
@@ -25,8 +29,27 @@ permissions:
   pull-requests: write
 
 jobs:
+  probe-moark:
+    if: inputs.probe_moark == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Verify a production Moark draft
+        env:
+          MOARK_API_KEY: ${{ secrets.MOARK_API_KEY }}
+          MOARK_MODEL: ${{ vars.MOARK_MODEL }}
+        run: node scripts/doc-watch/sync-guides.mjs --probe-moark
+
   watch:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && inputs.probe_moark != true
     timeout-minutes: 90
     runs-on: ubuntu-latest
     steps:
@@ -88,6 +111,8 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          MOARK_API_KEY: ${{ secrets.MOARK_API_KEY }}
+          MOARK_MODEL: ${{ vars.MOARK_MODEL }}
         run: |
           node scripts/sync-astudio-images.mjs --write
           node scripts/doc-watch/sync-guides.mjs doc-watch-changes.json

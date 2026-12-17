@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {section} from './sync-guides.mjs';
+import {createDraftClient, probeMoark} from './draft.mjs';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -18,6 +19,67 @@ test('refreshing one source preserves hand-written text and other source updates
   assert.ok(!next.includes('Old terms'));
   assert.equal(section(next,'terms','New terms'),next);
   assert.throws(()=>section('<!-- doc-watch:terms -->','terms','update'), /Incomplete/);
+});
+
+const draft = {zh: ['导出报告'], en: ['Export the report.'], captions: ['Export button']};
+const article = 'Select Export to download the report.';
+const change = {newHeadings: ['Export']};
+const images = [{alt: 'Export button'}];
+const moarkResponse = (value = draft, finishReason = 'stop') => Response.json({
+  choices: [{finish_reason: finishReason, message: {content: JSON.stringify(value)}}],
+});
+
+test('keeps OpenAI primary and does not call Moark on a successful draft', async t => {
+  const fetch = t.mock.method(globalThis, 'fetch', async (url, options) => {
+    assert.equal(url, 'https://api.openai.com/v1/responses');
+    assert.equal(options.headers.Authorization, 'Bearer primary');
+    assert.deepEqual(JSON.parse(JSON.parse(options.body).input), {article, change, images: ['Export button']});
+    return Response.json({status: 'completed', output: [{content: [{type: 'output_text', text: JSON.stringify(draft)}]}]});
+  });
+  const request = createDraftClient({OPENAI_API_KEY: 'primary', MOARK_API_KEY: 'backup'});
+  assert.deepEqual(await request(article, change, images), draft);
+  assert.equal(fetch.mock.callCount(), 1);
+});
+
+for (const status of [401, 402, 403, 429]) {
+  test(`falls back to Moark after OpenAI HTTP ${status} for the remainder of the run`, async t => {
+    const fetch = t.mock.method(globalThis, 'fetch', async (url, options) => {
+      if (url === 'https://api.openai.com/v1/responses') return new Response(null, {status});
+      assert.equal(url, 'https://api.moark.com/v1/chat/completions');
+      assert.equal(options.headers.Authorization, 'Bearer backup');
+      assert.equal(options.redirect, 'error');
+      const payload = JSON.parse(options.body);
+      assert.equal(payload.model, 'GLM-5.2');
+      assert.deepEqual(JSON.parse(payload.messages[1].content), {article, change, images: ['Export button']});
+      return moarkResponse();
+    });
+    const request = createDraftClient({OPENAI_API_KEY: 'primary', MOARK_API_KEY: 'backup'});
+    assert.deepEqual(await request(article, change, images), draft);
+    assert.deepEqual(await request(article, change, images), draft);
+    assert.equal(fetch.mock.callCount(), 3);
+  });
+}
+
+test('the probe uses the selected Moark model even when OpenAI is configured', async t => {
+  const fetch = t.mock.method(globalThis, 'fetch', async (url, options) => {
+    assert.equal(url, 'https://api.moark.com/v1/chat/completions');
+    assert.equal(JSON.parse(options.body).model, 'alternate');
+    return moarkResponse();
+  });
+  await probeMoark(article, {OPENAI_API_KEY: 'primary', MOARK_API_KEY: 'backup', MOARK_MODEL: 'alternate'});
+  assert.equal(fetch.mock.callCount(), 1);
+});
+
+test('reports missing credentials, truncated Moark output and mismatched captions', async t => {
+  const missing = createDraftClient({});
+  await assert.rejects(missing(article, change, images), /MOARK_API_KEY is required/);
+  t.mock.method(globalThis, 'fetch', async () => moarkResponse(draft, 'length'));
+  const request = createDraftClient({MOARK_API_KEY: 'backup'});
+  await assert.rejects(request(article, change, images), /incomplete bilingual draft \(length\)/);
+  globalThis.fetch.mock.mockImplementation(async () => moarkResponse({...draft, captions: []}));
+  await assert.rejects(request(article, change, images), /incomplete captions/);
+  globalThis.fetch.mock.mockImplementation(async () => moarkResponse({...draft, zh: []}));
+  await assert.rejects(request(article, change, images), /missing zh paragraphs/);
 });
 
 test('changed agreement updates both FAQs from the captured article and rejects source drift', t => {

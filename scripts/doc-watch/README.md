@@ -83,9 +83,11 @@ node scripts/doc-watch/check-updates.mjs --source astudio --update
 
 每天北京时间 09:00，巡检发现正文、页面集合或 AStudio 配图变化时，工作流从同一次完整采集取得差异与候选基线。它根据官方正文生成双语更新，校验来源哈希、图片清单与文件、运行回归测试并构建站点。无需等待人工运行基线更新命令。
 
-仓库 Secret `OPENAI_API_KEY` 用于生成内容，可用 `OPENAI_MODEL` 选择模型。专用分支 doc-watch/sync-upstream 在重试时复用同一条开放 PR，GitHub Actions 机器人提交并请求 `DOC_WATCH_REVIEWER` 审阅（默认 dongjiang1989）。随后在该分支运行 CI，确认 PR 检查、审阅请求和提交 SHA，再合并并触发 Pages 部署。受保护分支仍按仓库规则执行。
+仓库 Secret `OPENAI_API_KEY` 用于生成内容，可用 `OPENAI_MODEL` 选择模型。缺少主密钥，或 OpenAI 返回 HTTP 401、402、403 或 429 时，本次运行使用仓库 Secret `MOARK_API_KEY` 调用模力方舟，默认模型为 `GLM-5.2`，可通过 `MOARK_MODEL` 覆盖。两种响应都必须通过中英文段落和图注校验。
 
-无变化时跳过 PR。采集、模型、构建、审阅设置或检查失败时，查看 Actions 日志和巡检报告。起草请求返回 HTTP 401 或 403 时，检查仓库 `OPENAI_API_KEY` 与项目访问权限，再重跑 doc-watch。手动选择 `dry_run=true` 只采集并上传报告，不发布内容。
+专用分支 doc-watch/sync-upstream 在重试时复用同一条开放 PR，GitHub Actions 机器人提交并请求 `DOC_WATCH_REVIEWER` 审阅（默认 dongjiang1989）。随后在该分支运行 CI，确认 PR 检查、审阅请求和提交 SHA，再合并并触发 Pages 部署。受保护分支仍按仓库规则执行。
+
+无变化时跳过 PR。采集、模型、构建、审阅设置或检查失败时，查看 Actions 日志和巡检报告。手动选择 `dry_run=true` 只采集并上传报告。选择 `probe_moark=true` 则单独抓取一篇官方指南，用当前 Moark 密钥生成并验证中英文段落和一条图注，工作流仅记录验收结果。
 
 ### 第二层 B：Claude 定时云 agent（备选，消耗 Claude 额度）
 
