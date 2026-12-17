@@ -23,3 +23,9 @@ After opening Loomy, enter the invitation code to complete the login and start u
 
 ## Start Experience
 After successfully logging in, you can experience Loomy's core capabilities, including AI chat, task management, working directory switching, and more collaborative capabilities that will be gradually opened in the future.
+
+## Try the first report
+
+![New task screen from the official Loomy help center](/loomy/getting-started/default-task.png)
+
+The [official Quick Start](https://loomy.xunfei.cn/docs/quick-start) uses quarterly sales analysis. Sign in through the browser, start the analysis from the home screen, and review the report's findings against the source before saving. With your own materials, choose the default workspace or a project, attach the files, and specify the output format and acceptance criteria.

@@ -6,6 +6,10 @@
 
 The desktop collection list organizes purposes, methods, categories and fields by scenario: accounts, conversations and files, execution, approvals, payments, feedback, diagnostics and device permissions. Match the list to the features you enable.
 
+## Memory
+
+The inventory covers three stages: memories the user supplies, asks to save or imports, automatic memories derived from conversations while the feature is on, and locally saved memories included with new chat requests. Check the data sources and purposes in the official inventory before enabling memory or importing material.
+
 ## Related documents
 
 - [Web User Agreement](./user-service-web)

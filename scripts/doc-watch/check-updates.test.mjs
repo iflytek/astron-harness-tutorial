@@ -71,12 +71,13 @@ let discovered = false;
 const originalTimeout = globalThis.setTimeout;
 globalThis.setTimeout = (callback, _ms, ...args) => originalTimeout(callback, 0, ...args);
 globalThis.fetch = async (url) => {
-  if (url === index && !discovered) {
+  if (url === loomy.navigation && !discovered) {
     if (mode === 'index-error') {
       throw new TypeError('fetch failed', { cause: Object.assign(new Error('fixture connection reset'), { code: 'ECONNRESET' }) });
     }
     discovered = true;
-    return new Response('<a class="VPLink" href="/docs/test-guide">guide</a>', { status: 200 });
+    if (mode === 'incomplete-index') return new Response('<main><h1>Introduction</h1></main>');
+    return new Response('<a class="VPLink" href="/docs/introduction">intro</a><a class="VPLink" href="/docs/test-guide">guide</a>', { status: 200 });
   }
   const failed = mode === 'all-errors'
     || (mode === 'page-error' && url === guide)
@@ -120,6 +121,17 @@ function initialize(f) {
   assert.equal(Object.keys(f.baselines()).length, 3);
 }
 
+test('Loomy discovers guides from its article sidebar and rejects a missing sidebar', (t) => {
+  const f = fixture(t);
+  initialize(f);
+  const before = f.baselines();
+  assert.ok(JSON.parse(before['loomy.json']).pages['https://loomy.xunfei.cn/docs/test-guide']);
+  const result = f.run('incomplete-index', ['--update']);
+  assert.equal(result.status, 2);
+  assert.match(result.stderr, /Incomplete documentation navigation/);
+  assert.deepEqual(f.baselines(), before);
+});
+
 test('complete unchanged captures succeed without modifying either baseline', (t) => {
   const f = fixture(t);
   initialize(f);
@@ -140,7 +152,7 @@ for (const mode of ['page-error', 'all-errors', 'changed-and-error']) {
     const results = JSON.parse(result.stdout);
     assert.ok(results.some((r) => r.changes.errors.length));
     if (mode === 'all-errors') {
-      assert.equal(results.reduce((count, r) => count + r.changes.errors.length, 0), 18);
+      assert.equal(results.reduce((count, r) => count + r.changes.errors.length, 0), 19);
     }
     if (mode === 'changed-and-error') {
       assert.ok(results.some((r) => r.changes.changedPages.length));

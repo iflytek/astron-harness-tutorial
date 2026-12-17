@@ -152,3 +152,7 @@ The WeChat bot can serve as one of the message entries for Loomy's remote contro
 > *   **WeChat Version Requirement**: Please ensure that WeChat has been updated to version 8.0.70 or above; otherwise, the bot function may not work properly.
 > *   **Background Running Requirement**: Real task execution still relies on Loomy running locally. Please ensure that Loomy remains available in the background.
 > *   **Single Device Limit**: Currently, one Loomy account can only bind one WeChat device. If you need to change the device, please unbind the current device first, and then scan the code again to bind.
+
+## Follow up from a phone with Wow
+
+Connect a messaging channel in [Wow](https://loomy.xunfei.cn/docs/user-guide/wow), then follow the [remote follow-up example](https://loomy.xunfei.cn/docs/cases/remote-follow-up) to send the task, check for approval requests and view the result. Keep the desktop app online.

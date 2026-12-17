@@ -302,13 +302,13 @@
       "url": "https://agent.xfyun.cn/studio-guide/agreements/user-service-client",
       "title": "AStudio",
       "headings": [
-        "h1:AStudio 用户服务协议",
+        "h1:AStudio 用户服务协议（桌面客户端）",
         "h2:第一条 账号注册与管理",
-        "h2:用户的权利和义务",
+        "h2:第二条 用户的权利和义务",
         "h2:第三条 我们的权利和义务",
         "h2:第四条 知识产权",
         "h2:第五条 免责声明",
-        "h2:第三方服务",
+        "h2:第六条 第三方服务",
         "h2:第七条 服务费用",
         "h2:第八条 个人信息保护",
         "h2:第九条 意见反馈（投诉与举报）",
@@ -320,15 +320,15 @@
         "https://agent.xfyun.cn/studio-guide/paper/arrow-prev.svg",
         "https://agent.xfyun.cn/studio-guide/paper/arrow-next.svg"
       ],
-      "textHash": "dc0097172a759537",
-      "textLen": 8750
+      "textHash": "d65c2e1432f593c4",
+      "textLen": 9268
     },
     "https://agent.xfyun.cn/studio-guide/agreements/privacy-client": {
       "url": "https://agent.xfyun.cn/studio-guide/agreements/privacy-client",
       "title": "AStudio",
       "headings": [
         "h1:AStudio 隐私政策（桌面客户端）",
-        "h2:特别提示：",
+        "h2:特别提示",
         "h2:一、我们如何收集、使用、存储您的个人信息",
         "h3:1.1 账号注册、登录",
         "h3:1.2 对话与文件处理",
@@ -339,6 +339,7 @@
         "h3:1.7 建议反馈与消息通知",
         "h3:1.8 安全维护、运营统计与内容审核",
         "h3:1.9 客户端权限调用说明",
+        "h3:1.10 记忆功能",
         "h2:二、我们如何使用 Cookie 和同类技术",
         "h2:三、我们如何委托处理、共享您的个人信息",
         "h3:3.1 委托处理",
@@ -361,21 +362,23 @@
         "https://agent.xfyun.cn/studio-guide/paper/arrow-prev.svg",
         "https://agent.xfyun.cn/studio-guide/paper/arrow-next.svg"
       ],
-      "textHash": "4ece2bdf5a72c4d8",
-      "textLen": 11903
+      "textHash": "3d70e564ea0f0784",
+      "textLen": 12846
     },
     "https://agent.xfyun.cn/studio-guide/agreements/personal-information-collection-list-zh-CN": {
       "url": "https://agent.xfyun.cn/studio-guide/agreements/personal-information-collection-list-zh-CN",
       "title": "AStudio",
       "headings": [
-        "h1:AStudio 个人信息收集清单（桌面客户端）"
+        "h1:AStudio 个人信息收集清单（桌面客户端）",
+        "h2:一、个人信息收集清单",
+        "h2:二、记忆功能说明"
       ],
       "images": [
         "https://agent.xfyun.cn/studio-guide/paper/arrow-prev.svg",
         "https://agent.xfyun.cn/studio-guide/paper/arrow-next.svg"
       ],
-      "textHash": "617f8845564ee839",
-      "textLen": 1813
+      "textHash": "eb0d8cde6f5c289d",
+      "textLen": 2336
     },
     "https://agent.xfyun.cn/studio-guide/agreements/third-party-sharing-list-zh-CN": {
       "url": "https://agent.xfyun.cn/studio-guide/agreements/third-party-sharing-list-zh-CN",
@@ -389,8 +392,8 @@
         "https://agent.xfyun.cn/studio-guide/paper/arrow-prev.svg",
         "https://agent.xfyun.cn/studio-guide/paper/arrow-next.svg"
       ],
-      "textHash": "a7983da5c0d1efba",
-      "textLen": 1490
+      "textHash": "7d5b83abbe4b394a",
+      "textLen": 1692
     },
     "https://agent.xfyun.cn/studio-guide/agreements/product-subscription-service": {
       "url": "https://agent.xfyun.cn/studio-guide/agreements/product-subscription-service",

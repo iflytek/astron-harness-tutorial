@@ -1,16 +1,21 @@
 # 介绍
 
-**Loomy** 是一款面向真实办公场景的 AI 工作搭子，基于 AstronClaw 的强大底层引擎，聚焦**“低门槛、高安全、强适配、主动协作”**四个核心方向，帮助用户把复杂、重复、跨工具的工作流程真正落到执行层。
+Loomy 是桌面办公 Agent，可以在你授权的工作区里查找资料、处理文件和生成成果。先从[官方帮助中心](https://loomy.xunfei.cn/docs)打开[快速开始](https://loomy.xunfei.cn/docs/quick-start)，完成安装、登录和第一次本地文件任务。
 
-相比偏极客化、部署复杂的 Agent 工具，Loomy 更强调**开箱即用**和**国内办公环境适配**。
+![Loomy 官方产品介绍配图](/loomy/getting-started/product-intro.webp)
 
-## 为什么选择 Loomy？
+## 从任务到成果
 
-*   **极简上手**：用户无需折腾命令行和复杂环境配置，只需完成基础授权和工具绑定，就可以开始使用 AI 对话、任务管理、工作目录切换、远程协作等能力。
-*   **不仅是“听指令”**：Loomy 不只希望做一个听指令的助手，而是一个更像同事的工作伙伴。它可以围绕用户目标拆解任务、串联多种工具、执行多步骤流程。
-*   **理解习惯**：在日常使用中逐步理解用户习惯，提供更贴近实际工作的协作体验。
+- **统筹多个任务**。在 [Wow](https://loomy.xunfei.cn/docs/user-guide/wow) 交代和跟进任务，需要核对过程时进入对应任务会话。使用已配置的聊天渠道远程跟进时，保持电脑开机并运行 Loomy。
+- **处理本地资料**。先选择授权工作区，再检查所需操作。生成的文件、图表与网页可在[资料库](https://loomy.xunfei.cn/docs/user-guide/knowledge-base)预览、下载，或返回任务继续编辑。
+- **接入工作工具**。在[扩展](https://loomy.xunfei.cn/docs/user-guide/extensions)选搭子、安装技能或连接工作应用。重复流程可配置[定时任务](https://loomy.xunfei.cn/docs/user-guide/scheduled-tasks)，资讯跟踪可使用 [Loomy Daily](https://loomy.xunfei.cn/docs/user-guide/loomy-daily)。
 
-## 安全与落地性
+## 按任务找指南
 
-在产品定位上，Loomy 也特别强调安全和落地性。
-通过**目录级授权**、**企业场景适配**、**本地化工具接入**等方式，尽量降低数据风险和部署门槛，让 AI 真正能进入团队工作流，而不是停留在演示阶段。
+使用[电脑控制](https://loomy.xunfei.cn/docs/cases/computer-operation)处理文件或桌面软件，按[手机跟进](https://loomy.xunfei.cn/docs/cases/remote-follow-up)在外出时查看进度，或参考[市场分析](https://loomy.xunfei.cn/docs/cases/visualization)与[浏览器查资料](https://loomy.xunfei.cn/docs/cases/browser-operation)案例完成简报。[工作区与数据](https://loomy.xunfei.cn/docs/user-guide/workspace-data)列出本地目录设置与迁移入口，[连接器](https://loomy.xunfei.cn/docs/user-guide/connectors)和[自定义模型](https://loomy.xunfei.cn/docs/user-guide/custom-models)提供相应的配置步骤。
+
+继续练习可以从[云端到桌面的市场简报](./cloud-desktop-workflow)开始，用一个来源可查的 JSON 生成和验收本地报告。
+
+## 授权工作区与迁移
+
+根据实际任务选择[默认工作区](https://loomy.xunfei.cn/docs/user-guide/workspace-directory)，用[工作区迁移](https://loomy.xunfei.cn/docs/user-guide/workspace-migrate)迁移旧版数据，或按[对话导入](https://loomy.xunfei.cn/docs/user-guide/workspace-import)只导入旧版对话。安装可复用工作流程时，先查看[技能](https://loomy.xunfei.cn/docs/user-guide/skills)指南。

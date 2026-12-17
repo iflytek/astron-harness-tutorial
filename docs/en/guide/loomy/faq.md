@@ -36,3 +36,7 @@ If your work frequently requires switching back and forth between chats, emails,
 ### Which integrations can call Loomy?
 
 Use the official client, website or an explicitly authorized integration within its granted scope. Authorized Skills, connectors and automation are supported. The agreement restricts access to private endpoints, sharing login tokens with unauthorized tools, evading rate or quota limits, and proxying or reselling access without authorization. See section IV.4 of the [Loomy user agreement](https://loomy.xunfei.cn/docs/Safe/Loomy-user).
+
+## Privacy and authorization
+
+Loomy's [desktop privacy policy](https://loomy.xunfei.cn/docs/Safe/Loomy-privacy), updated December 7, 2026, covers device risk detection, channel attribution and fraud prevention, and data processing by the related Tencent Cloud SDK. Review the permissions for each task. See the [mobile privacy policy](https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy) for mobile use.

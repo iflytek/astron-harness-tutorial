@@ -190,3 +190,7 @@ Yes. Find the corresponding skill card in the skill list and click "Disable". Af
 
 **Do skills consume extra points?**
 Skills themselves are not charged extra, but using skills will consume conversation points normally. Different skills have different complexities, and the points consumed will also vary.
+
+## Find current extensions and connectors
+
+Check the current [Extensions](https://loomy.xunfei.cn/docs/user-guide/extensions), [Connectors](https://loomy.xunfei.cn/docs/user-guide/connectors) and [System tools](https://loomy.xunfei.cn/docs/user-guide/system-tools) guides for the relevant settings. See [QQ Mail setup](https://loomy.xunfei.cn/docs/user-guide/connectors/qq-mail) for the updated mail connector.

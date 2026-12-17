@@ -115,7 +115,7 @@ function renderReport(results) {
       lines.push('');
     }
     if (c.removedPages.length) {
-      lines.push('### 🗑️ 下线/改名的页面');
+      lines.push('### 上游目录不再列出的页面');
       for (const u of c.removedPages) lines.push(`- ${u}`);
       lines.push('');
     }

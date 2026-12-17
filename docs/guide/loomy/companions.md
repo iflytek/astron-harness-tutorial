@@ -97,3 +97,7 @@ Loomy 会先通过对话帮你梳理搭子设定，也可以根据你的要求�
 *   想要特定角色气质，可以创建自定义搭子，例如张飞型、李白型、项目经理型、编辑型或学习搭子。
 
 先选择一位搭子同行，也可以随时创造更懂你的那一个。
+
+## 在新版扩展中找搭子
+
+[搭子与搭子团](https://loomy.xunfei.cn/docs/user-guide/companions)可从扩展进入，选定角色后新建任务。在[认识界面](https://loomy.xunfei.cn/docs/user-guide/interface)确认当前客户端的位置与名称。

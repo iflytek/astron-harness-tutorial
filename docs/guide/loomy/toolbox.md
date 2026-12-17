@@ -190,3 +190,7 @@ Loomy 提供两种方式使用技能，让你的工作更加灵活高效。
 
 **技能会消耗额外的积分吗？**
 技能本身不额外收费，但使用技能时会正常消耗对话积分。不同技能的复杂度不同，消耗的积分也会有所差异。
+
+## 查询新版扩展与连接器
+
+按当前版本的[扩展](https://loomy.xunfei.cn/docs/user-guide/extensions)、[连接器](https://loomy.xunfei.cn/docs/user-guide/connectors)和[系统工具](https://loomy.xunfei.cn/docs/user-guide/system-tools)指南核对界面入口。邮箱连接示例可参考[新版 QQ 邮箱配置](https://loomy.xunfei.cn/docs/user-guide/connectors/qq-mail)。

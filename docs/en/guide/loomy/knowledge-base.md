@@ -128,3 +128,7 @@ Yes. Without Smart Vision, Loomy will search by file name and basic info. Enabli
 ### What if the Search Popup doesn't appear?
 
 Go to "Settings → Account Info" and make sure the "Search Popup" toggle is enabled. If it's off, the <kbd>⌥ Space</kbd> shortcut won't bring up the search box.
+
+## Find materials and manage sharing
+
+Use the [current library](https://loomy.xunfei.cn/docs/user-guide/knowledge-base) to retrieve generated outputs and create or revoke share links. Add a specific local directory to find and reference files by name, or use the image-search feature to look up screenshots.

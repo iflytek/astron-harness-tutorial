@@ -182,3 +182,7 @@ It is possible that a task is currently executing, and your message is in the wa
 
 **How can I make AI understand my requirements more accurately?**
 Describe clearly and specifically, and provide necessary background information; for complex tasks, you can describe them step by step; or directly use the `/` quick command to explicitly specify the skill.
+
+## Use the current model settings
+
+The [custom model guide](https://loomy.xunfei.cn/docs/user-guide/custom-models) covers adding a provider and enabling chat or image models. After configuration, run a short task and check which model handled it and what it returned.

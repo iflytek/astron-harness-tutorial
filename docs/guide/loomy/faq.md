@@ -36,3 +36,7 @@ Loomy 适合需要频繁处理信息整理、内容创作、文档协作、任�
 ### 哪些工具可以接入 Loomy？
 
 通过官方客户端、官网或明确授权的入口，在授权范围内使用自动化功能、技能和连接器。使用第三方工具前应确认接口已开放且获准调用。协议限制未经授权调用未开放接口、向未授权程序转交登录凭证、绕过频率或额度限制，以及通过中转或转售向第三方供给服务。详见[Loomy 用户协议第四部分第 4 节](https://loomy.xunfei.cn/docs/Safe/Loomy-user)。
+
+## 隐私与授权
+
+Loomy 于 2026 年 12 月 7 日更新了[桌面隐私政策](https://loomy.xunfei.cn/docs/Safe/Loomy-privacy)，其中说明了设备风险识别、渠道归因与反作弊，以及相关腾讯云 SDK 的数据处理。使用工具前，按任务核对授权范围。手机端的处理规则见[移动端隐私政策](https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy)。

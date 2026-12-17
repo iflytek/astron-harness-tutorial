@@ -75,3 +75,7 @@ Loomy will help you:
 *   **Script Generation**: Based on product features and sales data, generate attractive live broadcast scripts for each product
 
 ![E-commerce Live Broadcast Assistant](/loomy/scenarios/case5.png)
+
+## Official examples
+
+Choose a practice task from [office documents](https://loomy.xunfei.cn/docs/cases/office-toolkit), [web publishing](https://loomy.xunfei.cn/docs/cases/hometown-website), [organizing downloads](https://loomy.xunfei.cn/docs/cases/organize-downloads), [image work](https://loomy.xunfei.cn/docs/cases/image-generation), or [video work](https://loomy.xunfei.cn/docs/cases/video-generation). Find the full index in the [official introduction](https://loomy.xunfei.cn/docs/introduction) sidebar.
