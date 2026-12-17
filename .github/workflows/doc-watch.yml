@@ -77,7 +77,6 @@ jobs:
             | jq -r --arg t "$TITLE" 'map(select(.title == $t)) | .[0].number // empty')
           if [ -n "$EXISTING" ]; then
             gh issue edit "$EXISTING" --body-file "$BODY_FILE"
-            gh issue comment "$EXISTING" --body "🔄 巡检报告已于本次 run 更新（run #${{ github.run_number }}）。"
             echo "Updated issue #$EXISTING"
           else
             gh label create doc-watch --color FBCA04 --description "上游文档巡检" 2>/dev/null || true
@@ -151,6 +150,7 @@ jobs:
           name: doc-watch-report
           path: |
             doc-watch-report.md
+            doc-watch-changes.json
             doc-watch-stderr.log
             doc-watch-images.md
 

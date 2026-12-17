@@ -97,3 +97,7 @@ You can have multiple companions, letting companions of different personalities 
 *   For a specific character temperament, create a custom companion, such as a Zhang Fei type, Li Bai type, project manager type, editor type, or study companion.
 
 Start by choosing one companion to work with, and create the one that understands you best whenever you like.
+
+## Find companions in Extensions
+
+Open [Companions and teams](https://loomy.xunfei.cn/docs/user-guide/companions) from Extensions and choose a role before starting a task. See the [interface guide](https://loomy.xunfei.cn/docs/user-guide/interface) for the current navigation.

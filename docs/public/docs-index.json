@@ -316,6 +316,11 @@
   },
   {
     "lang": "zh",
+    "heading": "记忆功能",
+    "content": "清单按三个环节说明数据范围：用户主动填写、明确要求记住或导入的自定义内容，开启期间从相关对话提炼的自动记忆，以及新对话随请求发送的本机已保存记忆。启用或导入前可在对应清单中核对数据来源和用途。"
+  },
+  {
+    "lang": "zh",
     "heading": "相关文档",
     "content": "- [网页端用户服务协议](./user-service-web)\n- [网页端隐私政策](./privacy-web)\n- [客户端用户服务协议](./user-service-client)\n- [客户端隐私政策](./privacy-client)\n- [第三方信息共享清单](./third-party-sharing-list-zh-CN)\n- [产品订阅服务协议](./product-subscription-service)\n- [自动续费服务协议](./auto-renewal-service)"
   },
@@ -328,6 +333,11 @@
     "lang": "zh",
     "heading": "阅读要点",
     "content": "重点阅读文件与任务上下文、工作区与审批、技能与定时任务、客户端权限调用、存储以及信息管理权利。配合个人信息收集清单与第三方共享清单阅读，避免仅凭“本地执行”推断所有数据处理均不联网。"
+  },
+  {
+    "lang": "zh",
+    "heading": "记忆功能",
+    "content": "开启记忆后，生成或整理记忆所需的对话、用户填写和导入内容由模型服务处理。生成的记忆保存在当前设备，当前版本不跨设备同步。开启时发起新对话，已保存的记忆会作为上下文发送给所用对话模型。关闭后仍可进行普通对话。详见官方第 1.10 节及第 6.2 节。"
   },
   {
     "lang": "zh",
@@ -376,6 +386,11 @@
   },
   {
     "lang": "zh",
+    "heading": "记忆功能",
+    "content": "官方清单增补了记忆处理说明。生成和整理记忆使用 AStudio 的模型服务，开启时新对话也会向所选模型发送已保存的记忆。官方清单说明，这项处理不会向对应模型的原始开发方或极验提供这些内容。"
+  },
+  {
+    "lang": "zh",
     "heading": "相关文档",
     "content": "- [网页端用户服务协议](./user-service-web)\n- [网页端隐私政策](./privacy-web)\n- [客户端用户服务协议](./user-service-client)\n- [客户端隐私政策](./privacy-client)\n- [个人信息收集清单](./personal-information-collection-list-zh-CN)\n- [产品订阅服务协议](./product-subscription-service)\n- [自动续费服务协议](./auto-renewal-service)"
   },
@@ -388,6 +403,11 @@
     "lang": "zh",
     "heading": "阅读要点",
     "content": "适用于桌面客户端。除账号和服务规则外，使用前应结合实际工作区、文件操作和第三方服务核对授权范围。客户端隐私政策另行说明信息处理方式。"
+  },
+  {
+    "lang": "zh",
+    "heading": "记忆功能",
+    "content": "客户端「设置 → 记忆」默认关闭。开启后，可以添加、指定记住或导入自定义记忆，也可从开启期间的对话中提炼自动记忆。管理自定义记忆与清空自动记忆是两个操作。关闭会停止生成和使用记忆，已保存的内容仍留在本机，关闭期间的对话不会补记。添加或导入前需要检查内容权限并移除敏感信息。"
   },
   {
     "lang": "zh",
@@ -626,6 +646,31 @@
   },
   {
     "lang": "zh",
+    "heading": "从 AstronClaw 到 Loomy：在本地交付市场简报",
+    "content": "本练习用一个市场简报串起三步：AstronClaw 汇总公开资料，Loomy 在指定工作区预览并生成 Markdown，终端核对输入和改动。准备 Python 3.10+、Git，以及已登录的 AstronClaw 和 Loomy。首次练习使用仓库里的示例报告和一个独立工作目录。"
+  },
+  {
+    "lang": "zh",
+    "heading": "云端整理资料",
+    "content": "在 [AstronClaw](https://www.xfyun.cn/doc/spark/Agent-AstronClaw使用指南.html) 发起任务，例如：\n\n> 查找两到三条近期公开的行业数据。每条写清观察到的事实、统计日期和适用范围，并附原始 HTTPS 链接。仅输出 JSON，顶层包含 title 和 findings，每条 finding 只含 claim 和 source_url。缺数据时请在 claim 中写明，保留可核对的来源。\n\n检查每条事实与链接，再将 JSON 保存为 `report.json`，放到 Loomy 已授权的练习目录。也可从已配置的 [Wow 聊天渠道](https://loomy.xunfei.cn/docs/user-guide/wow) 发起后续任务，在桌面端核对并保存 JSON。若渠道不支持相应附件，就在桌面直接保存。远程操作期间保持电脑开机、Loomy 运行且网络在线。消息或文件是本练习的交接方式，执行结果可从桌面任务中核对。"
+  },
+  {
+    "lang": "zh",
+    "heading": "桌面预览和交付",
+    "content": "复制 [示例目录](https://github.com/iflytek/astron-harness-tutorial/tree/main/examples/cloud-desktop) 到独立工作区。它包含可直接运行的示例 JSON 和渲染脚本。在 Loomy 选择该工作区，请它先检查两个固定文件，接着运行预览，展示目标路径、输入 SHA-256 和报告正文。确认后把预览中的 SHA-256 填入写入命令，最后运行校验。终端也可执行同一组操作：\n\n```sh\npython report.py inspect\npython report.py preview\npython report.py write --expect-sha256 \"从预览复制SHA-256\"\npython report.py check\n```\n\n如需走 MCP，在桌面端按 [工具箱配置指南](./toolbox) 注册本地 stdio 服务。运行 `python -m pip install -r requirements.txt` 后，将 `command` 设为该 Python 解释器的绝对路径，`args` 依次填入 `mcp_server.py` 和练习工作区的绝对路径。预览工具返回正文和输入摘要，写入工具要求该摘要，校验工具返回输出是否与输入一致。打开 `market-report.md` 检查条目和链接，也可以把审核后的正文粘贴到 Word 并保存。"
+  },
+  {
+    "lang": "zh",
+    "heading": "在终端审核修改",
+    "content": "在独立练习目录运行 `git init`、`git add report.json` 和 `git commit -m \"Record source report\"` 建立基线。让 AstronClaw 根据你分享的 JSON 提出仅修改 `report.json` 的统一 diff。保存为 `improve.patch`，在终端审阅后执行：\n\n```sh\ngit apply --check --include=report.json improve.patch\ngit apply --include=report.json improve.patch\ngit diff -- report.json\npython report.py preview\n```\n\n将旧版简报归档到一个未使用的文件名，按新预览的摘要生成和校验新版本。补丁校验失败时，把 Git 报错和允许分享的当前 JSON 摘要交给 AstronClaw，修正后重新预览。写入时若输入已变更、JSON 无效或目标文件已存在，脚本会退出并给出原因。只分享必要的状态、错误和已授权的字段。\n\n在 Bash 或 Zsh 中可为当前工作区配置 `alias market-preview='python report.py preview'`。PowerShell 可定义 `function market-preview { python report.py preview }`。两个命令都在本地运行练习脚本。"
+  },
+  {
+    "lang": "zh",
+    "heading": "让桌面搭子简洁反馈",
+    "content": "在 [Loomy 自定义搭子](./companions) 的人设里加入：「先报执行结果，再给文件名和下一步。失败时只给必要错误和修复建议。写入前展示目标文件与 SHA-256，等待确认。」对同一个报告分别以默认和精简人设运行预览，记录完成时长及运行界面可见的 token 使用量，并检查来源链接和写入确认是否仍齐全。"
+  },
+  {
+    "lang": "zh",
     "heading": "AI 搭子",
     "content": "Loomy 的 AI 搭子不是冷冰冰的工具，而是一个有性格、懂任务、能陪你一起推进事情的数字伙伴。TA 可以帮你拆任务、理思路、补灵感，也会在一次次协作里慢慢熟悉你的节奏，成为更懂你的好队友。\n\n从使用体验上看，切换搭子就是切换不同的协作风格。不同搭子会有不同的名字、头像、人设、语气和做事偏好，但可调用的工具、记忆能力和基础任务能力保持一致。你可以把搭子理解成同一套 Loomy 能力上的不同协作人格。\n\n![你的 AI 搭子团已集结](/loomy/companions/companion-team-hero.png)"
   },
@@ -663,6 +708,11 @@
     "lang": "zh",
     "heading": "使用建议",
     "content": "你可以拥有多个搭子，让不同性格的搭子陪你面对不同任务：\n\n*   想要稳一点的任务推进，可以选择 Loomy 或小林。\n*   想要更轻松的灵感陪伴，可以选择小暖。\n*   想要特定角色气质，可以创建自定义搭子，例如张飞型、李白型、项目经理型、编辑型或学习搭子。\n\n先选择一位搭子同行，也可以随时创造更懂你的那一个。"
+  },
+  {
+    "lang": "zh",
+    "heading": "在新版扩展中找搭子",
+    "content": "[搭子与搭子团](https://loomy.xunfei.cn/docs/user-guide/companions)可从扩展进入，选定角色后新建任务。在[认识界面](https://loomy.xunfei.cn/docs/user-guide/interface)确认当前客户端的位置与名称。"
   },
   {
     "lang": "zh",
@@ -801,6 +851,11 @@
   },
   {
     "lang": "zh",
+    "heading": "隐私与授权",
+    "content": "Loomy 于 2026 年 12 月 7 日更新了[桌面隐私政策](https://loomy.xunfei.cn/docs/Safe/Loomy-privacy)，其中说明了设备风险识别、渠道归因与反作弊，以及相关腾讯云 SDK 的数据处理。使用工具前，按任务核对授权范围。手机端的处理规则见[移动端隐私政策](https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy)。"
+  },
+  {
+    "lang": "zh",
     "heading": "无界面周报自动化：云端规划 + 本地执行",
     "content": "这篇教程完成一个可复现的流程：让 AstronClaw 负责拆解“根据 `data.csv` 生成本周项目报告”的目标，再让本地 Loomy 通过一个权限收敛的 MCP 工具生成并校验 `.docx`。整个执行过程不打开 Word，也不向云端暴露本地目录。\n\n> **能力边界**：当前公开文档没有承诺 AstronClaw 可通过专用 API 直接驱动 Loomy。本文使用两种已有入口传递任务：手动复制结构化计划，或通过[远程控制](/guide/loomy/remote-control)中已配置的消息渠道把计划发给保持后台运行的 Loomy。不要把示例理解为未公开的云桌面直连 API。"
   },
@@ -847,17 +902,22 @@
   {
     "lang": "zh",
     "heading": "介绍",
-    "content": "**Loomy** 是一款面向真实办公场景的 AI 工作搭子，基于 AstronClaw 的强大底层引擎，聚焦**“低门槛、高安全、强适配、主动协作”**四个核心方向，帮助用户把复杂、重复、跨工具的工作流程真正落到执行层。\n\n相比偏极客化、部署复杂的 Agent 工具，Loomy 更强调**开箱即用**和**国内办公环境适配**。"
+    "content": "Loomy 是桌面办公 Agent，可以在你授权的工作区里查找资料、处理文件和生成成果。先从[官方帮助中心](https://loomy.xunfei.cn/docs)打开[快速开始](https://loomy.xunfei.cn/docs/quick-start)，完成安装、登录和第一次本地文件任务。\n\n![Loomy 官方产品介绍配图](/loomy/getting-started/product-intro.webp)"
   },
   {
     "lang": "zh",
-    "heading": "为什么选择 Loomy？",
-    "content": "*   **极简上手**：用户无需折腾命令行和复杂环境配置，只需完成基础授权和工具绑定，就可以开始使用 AI 对话、任务管理、工作目录切换、远程协作等能力。\n*   **不仅是“听指令”**：Loomy 不只希望做一个听指令的助手，而是一个更像同事的工作伙伴。它可以围绕用户目标拆解任务、串联多种工具、执行多步骤流程。\n*   **理解习惯**：在日常使用中逐步理解用户习惯，提供更贴近实际工作的协作体验。"
+    "heading": "从任务到成果",
+    "content": "- **统筹多个任务**。在 [Wow](https://loomy.xunfei.cn/docs/user-guide/wow) 交代和跟进任务，需要核对过程时进入对应任务会话。使用已配置的聊天渠道远程跟进时，保持电脑开机并运行 Loomy。\n- **处理本地资料**。先选择授权工作区，再检查所需操作。生成的文件、图表与网页可在[资料库](https://loomy.xunfei.cn/docs/user-guide/knowledge-base)预览、下载，或返回任务继续编辑。\n- **接入工作工具**。在[扩展](https://loomy.xunfei.cn/docs/user-guide/extensions)选搭子、安装技能或连接工作应用。重复流程可配置[定时任务](https://loomy.xunfei.cn/docs/user-guide/scheduled-tasks)，资讯跟踪可使用 [Loomy Daily](https://loomy.xunfei.cn/docs/user-guide/loomy-daily)。"
   },
   {
     "lang": "zh",
-    "heading": "安全与落地性",
-    "content": "在产品定位上，Loomy 也特别强调安全和落地性。\n通过**目录级授权**、**企业场景适配**、**本地化工具接入**等方式，尽量降低数据风险和部署门槛，让 AI 真正能进入团队工作流，而不是停留在演示阶段。"
+    "heading": "按任务找指南",
+    "content": "使用[电脑控制](https://loomy.xunfei.cn/docs/cases/computer-operation)处理文件或桌面软件，按[手机跟进](https://loomy.xunfei.cn/docs/cases/remote-follow-up)在外出时查看进度，或参考[市场分析](https://loomy.xunfei.cn/docs/cases/visualization)与[浏览器查资料](https://loomy.xunfei.cn/docs/cases/browser-operation)案例完成简报。[工作区与数据](https://loomy.xunfei.cn/docs/user-guide/workspace-data)列出本地目录设置与迁移入口，[连接器](https://loomy.xunfei.cn/docs/user-guide/connectors)和[自定义模型](https://loomy.xunfei.cn/docs/user-guide/custom-models)提供相应的配置步骤。\n\n继续练习可以从[云端到桌面的市场简报](./cloud-desktop-workflow)开始，用一个来源可查的 JSON 生成和验收本地报告。"
+  },
+  {
+    "lang": "zh",
+    "heading": "授权工作区与迁移",
+    "content": "根据实际任务选择[默认工作区](https://loomy.xunfei.cn/docs/user-guide/workspace-directory)，用[工作区迁移](https://loomy.xunfei.cn/docs/user-guide/workspace-migrate)迁移旧版数据，或按[对话导入](https://loomy.xunfei.cn/docs/user-guide/workspace-import)只导入旧版对话。安装可复用工作流程时，先查看[技能](https://loomy.xunfei.cn/docs/user-guide/skills)指南。"
   },
   {
     "lang": "zh",
@@ -938,6 +998,11 @@
     "lang": "zh",
     "heading": "唤不出搜索弹框怎么办？",
     "content": "请到「设置 → 账号信息」确认「搜索弹框」开关已开启。开关关闭时，<kbd>⌥ 空格</kbd> 快捷键将无法唤出搜索框。"
+  },
+  {
+    "lang": "zh",
+    "heading": "查找资料和管理分享",
+    "content": "在[新版资料库](https://loomy.xunfei.cn/docs/user-guide/knowledge-base)找回生成成果、创建或停止分享链接。添加指定的本地资料目录后，可按文件名搜索与引用文件，并可按界面提供的智能识图功能查找截图。"
   },
   {
     "lang": "zh",
@@ -1058,6 +1123,11 @@
     "lang": "zh",
     "heading": "6. 常见问题",
     "content": "**为什么我的消息没有立即得到回复？**\n可能当前有任务正在执行，你的消息在等待队列中；或者任务较复杂，需要更长的处理时间；或者网络连接不稳定。\n\n**如何让 AI 更准确地理解我的需求？**\n描述清晰具体，提供必要的背景信息；对于复杂任务，可以分步骤描述；或者直接使用 `/` 快捷指令明确指定技能。"
+  },
+  {
+    "lang": "zh",
+    "heading": "使用当前模型设置入口",
+    "content": "[自定义模型](https://loomy.xunfei.cn/docs/user-guide/custom-models)说明如何添加服务商及启用对话或生图模型。配置后先用一个简短任务验证实际所选模型与返回结果。"
   },
   {
     "lang": "zh",
@@ -1211,6 +1281,11 @@
   },
   {
     "lang": "zh",
+    "heading": "用第一份报告练习",
+    "content": "![Loomy 官方帮助中心的新建任务界面](/loomy/getting-started/default-task.png)\n\n新版[官方快速开始](https://loomy.xunfei.cn/docs/quick-start)以季度销售分析为例。完成浏览器登录后，从首页发起分析，打开报告逐条核对事实与来源，再预览并保存。换成自己的材料时，先选默认工作区或项目，添加文件并写清输出格式和验收条件。"
+  },
+  {
+    "lang": "zh",
     "heading": "远程控制",
     "content": "远程控制功能让你在不坐在电脑前时，仍然可以通过即时通讯工具向 Loomy 发送指令，查看任务进度、触发操作或获取执行结果。"
   },
@@ -1251,6 +1326,11 @@
   },
   {
     "lang": "zh",
+    "heading": "用 Wow 从手机跟进",
+    "content": "在 [Wow](https://loomy.xunfei.cn/docs/user-guide/wow) 中完成聊天渠道连接，再按[手机跟进案例](https://loomy.xunfei.cn/docs/cases/remote-follow-up)发送任务、确认是否需要审批并查看结果。远程运行需要桌面端持续在线。"
+  },
+  {
+    "lang": "zh",
     "heading": "典型场景",
     "content": "Loomy 适合那些需要频繁在信息整理、内容创作、任务执行和跨工具协作之间切换的工作场景，尤其适合个人工作者、小团队以及高频办公用户。\n\n以下是 Loomy 的几个典型落地场景："
   },
@@ -1278,6 +1358,11 @@
     "lang": "zh",
     "heading": "5. 电商直播助手",
     "content": "Loomy 帮助电商从业者快速获取商品信息、分析市场数据，并生成专业的直播话术和营销文案。\n\n**使用场景**\n> 打开京东，把首页的前十条商品以及他的设计文案、订单销量等信息保存到本地，假设我现在直播要推广这十个商品，我应该如何设计直播话术？\n\nLoomy 会帮你：\n*   **商品信息抓取**：提取商品页面前十条商品的详细信息\n*   **卖点提炼**：分析商品优势，提炼核心卖点，突出性价比和用户痛点\n*   **话术生成**：基于商品特点和销量数据，为每个商品生成吸引人的直播话术\n\n![电商直播助手](/loomy/scenarios/case5.png)"
+  },
+  {
+    "lang": "zh",
+    "heading": "官方实战案例目录",
+    "content": "从[办公文档](https://loomy.xunfei.cn/docs/cases/office-toolkit)、[制作并分享网页](https://loomy.xunfei.cn/docs/cases/hometown-website)、[整理下载目录](https://loomy.xunfei.cn/docs/cases/organize-downloads)、[图片](https://loomy.xunfei.cn/docs/cases/image-generation)和[视频](https://loomy.xunfei.cn/docs/cases/video-generation)案例选择练习。完整目录见[官方介绍](https://loomy.xunfei.cn/docs/introduction)的侧边栏。"
   },
   {
     "lang": "zh",
@@ -1338,6 +1423,11 @@
     "lang": "zh",
     "heading": "常见问题",
     "content": "**积分会在什么情况下消耗更快？**\n通常是多步骤任务、长上下文任务、频繁调用模型或联动多个工具时，积分消耗会更明显。\n\n**可以查看历史积分记录吗？**\n可以。Loomy 会提供积分余额和相关变动记录，方便你了解积分的获得与消耗情况。\n\n**使用自己的 API Key 会扣积分吗？**\n不会。使用你自己配置的 AI 模型服务提供商 API Key 时，相关模型调用不会扣除 Loomy 积分，但请以当前产品规则和功能说明为准。"
+  },
+  {
+    "lang": "zh",
+    "heading": "选择任务会话与结果入口",
+    "content": "[新版定时任务指南](https://loomy.xunfei.cn/docs/user-guide/scheduled-tasks)提供表单、对话和模板三种创建入口。需要沿用上下文时选择同一个对话，需要每次独立运行时选择新建对话。可在运行记录中找结果和失败原因，按官方指南配置微信结果发送。"
   },
   {
     "lang": "zh",
@@ -1423,6 +1513,11 @@
     "lang": "zh",
     "heading": "常见问题",
     "content": "**如何知道 AI 使用了哪个技能？**\n当 AI 调用技能时，会在对话中显示技能名称和调用状态。你可以清楚地看到 AI 正在使用哪个技能完成任务。\n\n**可以禁用或删除已安装的技能吗？**\n可以。在技能列表中找到对应的技能卡片，点击「禁用」即可。禁用后，AI 将无法使用该技能，但你可以随时重新启用。\n\n**技能会消耗额外的积分吗？**\n技能本身不额外收费，但使用技能时会正常消耗对话积分。不同技能的复杂度不同，消耗的积分也会有所差异。"
+  },
+  {
+    "lang": "zh",
+    "heading": "查询新版扩展与连接器",
+    "content": "按当前版本的[扩展](https://loomy.xunfei.cn/docs/user-guide/extensions)、[连接器](https://loomy.xunfei.cn/docs/user-guide/connectors)和[系统工具](https://loomy.xunfei.cn/docs/user-guide/system-tools)指南核对界面入口。邮箱连接示例可参考[新版 QQ 邮箱配置](https://loomy.xunfei.cn/docs/user-guide/connectors/qq-mail)。"
   },
   {
     "lang": "en",
@@ -1746,6 +1841,11 @@
   },
   {
     "lang": "en",
+    "heading": "Memory",
+    "content": "The inventory covers three stages: memories the user supplies, asks to save or imports, automatic memories derived from conversations while the feature is on, and locally saved memories included with new chat requests. Check the data sources and purposes in the official inventory before enabling memory or importing material."
+  },
+  {
+    "lang": "en",
     "heading": "Related documents",
     "content": "- [Web User Agreement](./user-service-web)\n- [Web Privacy Policy](./privacy-web)\n- [Desktop User Agreement](./user-service-client)\n- [Desktop Privacy Policy](./privacy-client)\n- [Third-party Sharing](./third-party-sharing-list-zh-CN)\n- [Subscription Agreement](./product-subscription-service)\n- [Auto-renewal Agreement](./auto-renewal-service)"
   },
@@ -1758,6 +1858,11 @@
     "lang": "en",
     "heading": "Reading guide",
     "content": "Review task context, workspaces and approvals, skills and scheduled tasks, device permissions, retention and information rights. Read the collection and sharing lists alongside it; local execution alone does not describe every data flow."
+  },
+  {
+    "lang": "en",
+    "heading": "Memory",
+    "content": "When memory is enabled, the model service processes the relevant conversation or user-supplied material to create or organize memories. Memories are stored on the current device with no cross-device sync. While the feature is on, the selected chat model receives saved memories with new conversations. Ordinary chat remains available with memory off. See sections 1.10 and 6.2 of the official policy."
   },
   {
     "lang": "en",
@@ -1806,6 +1911,11 @@
   },
   {
     "lang": "en",
+    "heading": "Memory",
+    "content": "The official inventory now explains memory processing. AStudio uses its model service to generate and organize memories, and new chats include saved memories for the selected model while the feature is enabled. The inventory states that this processing does not disclose those contents to the original model developer or to Geetest."
+  },
+  {
+    "lang": "en",
     "heading": "Related documents",
     "content": "- [Web User Agreement](./user-service-web)\n- [Web Privacy Policy](./privacy-web)\n- [Desktop User Agreement](./user-service-client)\n- [Desktop Privacy Policy](./privacy-client)\n- [Personal Information Collection](./personal-information-collection-list-zh-CN)\n- [Subscription Agreement](./product-subscription-service)\n- [Auto-renewal Agreement](./auto-renewal-service)"
   },
@@ -1818,6 +1928,11 @@
     "lang": "en",
     "heading": "Reading guide",
     "content": "Covers the desktop client. Alongside account and service rules, check the scope of workspace access, file operations and third-party services. Data handling is described separately in the desktop privacy policy."
+  },
+  {
+    "lang": "en",
+    "heading": "Memory",
+    "content": "Memory is off by default in the desktop client. Settings → Memory lets users enable it, add or import custom memories, and derive automatic memories from conversations while it is on. Manage custom memories and clear automatic memories separately. Turning memory off stops creation and use while preserving existing local entries. Conversations held while off are excluded. Check that you have permission to use imported material and remove sensitive information first."
   },
   {
     "lang": "en",
@@ -2056,6 +2171,31 @@
   },
   {
     "lang": "en",
+    "heading": "From AstronClaw to Loomy: deliver a market brief locally",
+    "content": "This exercise links three steps. AstronClaw gathers public sources, Loomy previews and renders Markdown in a designated workspace, and the terminal verifies changes. Use Python 3.10+, Git, and signed-in AstronClaw and Loomy clients. Start with the repository's sample report in a dedicated directory."
+  },
+  {
+    "lang": "en",
+    "heading": "Gather sources in the cloud",
+    "content": "Give [AstronClaw](https://www.xfyun.cn/doc/spark/Agent-AstronClaw使用指南.html) a task like this:\n\n> Find two or three recent public industry indicators. For each finding, state the observation, reference period, and scope, and cite the original HTTPS URL. Return JSON with title and findings at the top level. Each finding has only claim and source_url. Flag missing figures and keep the relevant source links.\n\nVerify each claim and link, then save the JSON as `report.json` in the Loomy-authorized practice directory. You can also start the follow-up through a configured [Wow messaging channel](https://loomy.xunfei.cn/docs/user-guide/wow), then check and save the JSON on the desktop. Save it directly if the channel cannot carry the attachment. Keep the computer online and Loomy running for remote tasks. The message or file is the handoff, and the result is available in the desktop task."
+  },
+  {
+    "lang": "en",
+    "heading": "Preview and deliver on the desktop",
+    "content": "Copy the [example directory](https://github.com/iflytek/astron-harness-tutorial/tree/main/examples/cloud-desktop) to a dedicated workspace. It includes sample JSON and a runnable renderer. In Loomy, select that directory and ask it to inspect the two known files, preview the report, and show the destination and input SHA-256. Review the content, then authorize the write using the displayed SHA-256 and run the output check. The same steps work in a terminal:\n\n```sh\npython report.py inspect\npython report.py preview\npython report.py write --expect-sha256 \"PASTE_SHA256_FROM_PREVIEW\"\npython report.py check\n```\n\nFor MCP, register a local stdio server using the [Toolbox guide](./toolbox). Run `python -m pip install -r requirements.txt`, then set `command` to that interpreter's absolute path. In `args`, specify the absolute path to `mcp_server.py` followed by the absolute path to the practice workspace. The preview tool provides the text and input digest. The write tool requires the digest, and the check tool verifies the result. Open `market-report.md` to inspect its entries and links, or paste the reviewed text into Word and save it there."
+  },
+  {
+    "lang": "en",
+    "heading": "Review edits in the terminal",
+    "content": "In the dedicated practice directory, run `git init`, `git add report.json`, and `git commit -m \"Record source report\"` to create a baseline. Share the current JSON with AstronClaw and ask it to propose a unified diff limited to `report.json`. Save the result as `improve.patch`, inspect it, and run:\n\n```sh\ngit apply --check --include=report.json improve.patch\ngit apply --include=report.json improve.patch\ngit diff -- report.json\npython report.py preview\n```\n\nArchive the old brief under an unused name, then generate and check the revised brief using the new preview digest. If the patch check fails, send the Git error and an authorized excerpt of the current JSON back to AstronClaw. Review the revised patch before retrying. The renderer reports invalid JSON, a changed input digest, or an existing output file. Share only the status, error, and fields needed to correct the problem.\n\nIn Bash or Zsh, use `alias market-preview='python report.py preview'` from the workspace. In PowerShell, use `function market-preview { python report.py preview }`. Both commands invoke the local exercise script."
+  },
+  {
+    "lang": "en",
+    "heading": "Ask the companion for concise updates",
+    "content": "In a [custom Loomy companion](./companions), try this instruction: “Lead with the result, then give the file name and next action. On failure, show the necessary error and a proposed fix. Before writing, show the destination and SHA-256, then wait for approval.” Compare the default and concise profiles on the same preview. Record elapsed time and token usage if the runtime exposes it, and check both for source links and write confirmation."
+  },
+  {
+    "lang": "en",
     "heading": "AI Companions",
     "content": "Loomy's AI companions are not cold, mechanical tools, but digital partners with personality, an understanding of your tasks, and the ability to push work forward alongside you. A companion can help you break down tasks, organize your thoughts, and spark ideas, and gradually gets familiar with your rhythm through repeated collaboration to become a teammate who understands you better.\n\nIn terms of experience, switching companions means switching collaboration styles. Different companions have different names, avatars, personas, tones, and working preferences, but the tools they can call, their memory, and their basic task abilities remain the same. You can think of a companion as a different collaborative personality on the same set of Loomy capabilities.\n\n![Your AI companion team has assembled](/loomy/companions/companion-team-hero.png)"
   },
@@ -2093,6 +2233,11 @@
     "lang": "en",
     "heading": "Usage Suggestions",
     "content": "You can have multiple companions, letting companions of different personalities accompany you on different tasks:\n\n*   For steadier task progression, choose Loomy or Xiaolin.\n*   For more relaxed inspiration and companionship, choose Xiaonuan.\n*   For a specific character temperament, create a custom companion, such as a Zhang Fei type, Li Bai type, project manager type, editor type, or study companion.\n\nStart by choosing one companion to work with, and create the one that understands you best whenever you like."
+  },
+  {
+    "lang": "en",
+    "heading": "Find companions in Extensions",
+    "content": "Open [Companions and teams](https://loomy.xunfei.cn/docs/user-guide/companions) from Extensions and choose a role before starting a task. See the [interface guide](https://loomy.xunfei.cn/docs/user-guide/interface) for the current navigation."
   },
   {
     "lang": "en",
@@ -2231,6 +2376,11 @@
   },
   {
     "lang": "en",
+    "heading": "Privacy and authorization",
+    "content": "Loomy's [desktop privacy policy](https://loomy.xunfei.cn/docs/Safe/Loomy-privacy), updated December 7, 2026, covers device risk detection, channel attribution and fraud prevention, and data processing by the related Tencent Cloud SDK. Review the permissions for each task. See the [mobile privacy policy](https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy) for mobile use."
+  },
+  {
+    "lang": "en",
     "heading": "Headless weekly reports: cloud planning + local execution",
     "content": "This tutorial builds a reproducible workflow: AstronClaw decomposes the goal “create this week's project report from `data.csv`,” then local Loomy calls a narrowly scoped MCP tool to create and verify a `.docx`. Word never opens, and the local directory is not exposed to the cloud.\n\n> **Capability boundary:** The public documentation does not promise a dedicated API through which AstronClaw directly drives Loomy. This tutorial uses two documented handoff paths: copy the structured plan manually, or send it through a message channel configured under [Remote Control](/en/guide/loomy/remote-control) to Loomy running locally in the background. Do not interpret the example as an undocumented cloud-to-desktop API."
   },
@@ -2276,18 +2426,23 @@
   },
   {
     "lang": "en",
-    "heading": "Loomy: Your Desktop Companion",
-    "content": "Loomy is a desktop application based on the OpenClaw framework. It goes beyond web-based AI assistants by directly integrating with your local operating system and files, becoming your reliable work companion.\n\n---"
+    "heading": "Introduction",
+    "content": "Loomy is a desktop work agent that can find materials, process files and create outputs in an authorized workspace. Open [Quick Start](https://loomy.xunfei.cn/docs/quick-start) from the [official help center](https://loomy.xunfei.cn/docs) to install Loomy, sign in and complete your first task with a local file.\n\n![Illustration from the official Loomy introduction](/loomy/getting-started/product-intro.webp)"
   },
   {
     "lang": "en",
-    "heading": "Why Loomy?",
-    "content": "While cloud assistants (like AstronClaw) are great for anytime, anywhere access, many professional tasks require deep interaction with local files, applications, and operating systems. Loomy fills this gap by offering:\n\n1.  **Local Context**: Directly read and edit local files without uploading them manually.\n2.  **OS Integration**: Automate system tasks, manage calendars, or send emails through local clients.\n3.  **Privacy Control**: Sensitive data stays on your machine, processed securely."
+    "heading": "From task to output",
+    "content": "- **Coordinate tasks.** Use [Wow](https://loomy.xunfei.cn/docs/user-guide/wow) to start and follow up on work. Open the individual task to inspect its progress. Keep the computer on and Loomy running for remote follow-ups through a configured messaging channel.\n- **Work with local files.** Select the authorized workspace, then review any requested operations. Use the [library](https://loomy.xunfei.cn/docs/user-guide/knowledge-base) to preview or download generated files, charts and web pages, or return to the originating task to edit them.\n- **Connect work tools.** Choose companions, install skills, or authorize tools from [Extensions](https://loomy.xunfei.cn/docs/user-guide/extensions). Set up [scheduled tasks](https://loomy.xunfei.cn/docs/user-guide/scheduled-tasks) for repeated work and use [Loomy Daily](https://loomy.xunfei.cn/docs/user-guide/loomy-daily) to follow topics."
   },
   {
     "lang": "en",
-    "heading": "Key Features",
-    "content": "*   **File Mastery**: Drag, drop, and process documents (Word, Excel, PDF) natively.\n*   **Skill Toolbox**: Extend capabilities with customized local skills.\n*   **Scheduled Tasks**: Run background operations even when you are away from the keyboard.\n*   **Remote Control**: Trigger local actions remotely via mobile apps like WeChat or Feishu."
+    "heading": "Find a guide for your task",
+    "content": "Use [computer control](https://loomy.xunfei.cn/docs/cases/computer-operation) to work with files and desktop apps, [remote follow-up](https://loomy.xunfei.cn/docs/cases/remote-follow-up) to check progress on a phone, or the [market analysis](https://loomy.xunfei.cn/docs/cases/visualization) and [browser research](https://loomy.xunfei.cn/docs/cases/browser-operation) examples to prepare a brief. See [workspace and data](https://loomy.xunfei.cn/docs/user-guide/workspace-data) for local directories and migration, or open the [connectors](https://loomy.xunfei.cn/docs/user-guide/connectors) and [custom models](https://loomy.xunfei.cn/docs/user-guide/custom-models) guides for configuration.\n\nTry the [cloud-to-desktop market brief](./cloud-desktop-workflow) next to generate and verify a local report from source-attributed JSON."
+  },
+  {
+    "lang": "en",
+    "heading": "Workspace authorization and migration",
+    "content": "Set a [default workspace](https://loomy.xunfei.cn/docs/user-guide/workspace-directory), use [workspace migration](https://loomy.xunfei.cn/docs/user-guide/workspace-migrate) to move earlier data, or [import conversations](https://loomy.xunfei.cn/docs/user-guide/workspace-import) on their own. Consult the [skills guide](https://loomy.xunfei.cn/docs/user-guide/skills) before installing a reusable workflow."
   },
   {
     "lang": "en",
@@ -2368,6 +2523,11 @@
     "lang": "en",
     "heading": "What if the Search Popup doesn't appear?",
     "content": "Go to \"Settings → Account Info\" and make sure the \"Search Popup\" toggle is enabled. If it's off, the <kbd>⌥ Space</kbd> shortcut won't bring up the search box."
+  },
+  {
+    "lang": "en",
+    "heading": "Find materials and manage sharing",
+    "content": "Use the [current library](https://loomy.xunfei.cn/docs/user-guide/knowledge-base) to retrieve generated outputs and create or revoke share links. Add a specific local directory to find and reference files by name, or use the image-search feature to look up screenshots."
   },
   {
     "lang": "en",
@@ -2488,6 +2648,11 @@
     "lang": "en",
     "heading": "6. FAQ",
     "content": "**Why didn't my message get a reply immediately?**\nIt is possible that a task is currently executing, and your message is in the waiting queue; or the task is relatively complex and requires longer processing time; or the network connection is unstable.\n\n**How can I make AI understand my requirements more accurately?**\nDescribe clearly and specifically, and provide necessary background information; for complex tasks, you can describe them step by step; or directly use the `/` quick command to explicitly specify the skill."
+  },
+  {
+    "lang": "en",
+    "heading": "Use the current model settings",
+    "content": "The [custom model guide](https://loomy.xunfei.cn/docs/user-guide/custom-models) covers adding a provider and enabling chat or image models. After configuration, run a short task and check which model handled it and what it returned."
   },
   {
     "lang": "en",
@@ -2641,6 +2806,11 @@
   },
   {
     "lang": "en",
+    "heading": "Try the first report",
+    "content": "![New task screen from the official Loomy help center](/loomy/getting-started/default-task.png)\n\nThe [official Quick Start](https://loomy.xunfei.cn/docs/quick-start) uses quarterly sales analysis. Sign in through the browser, start the analysis from the home screen, and review the report's findings against the source before saving. With your own materials, choose the default workspace or a project, attach the files, and specify the output format and acceptance criteria."
+  },
+  {
+    "lang": "en",
     "heading": "Remote Control",
     "content": "The remote control feature allows you to send commands to Loomy through instant messaging tools, check task progress, trigger operations, or get execution results even when you are not sitting in front of your computer."
   },
@@ -2681,6 +2851,11 @@
   },
   {
     "lang": "en",
+    "heading": "Follow up from a phone with Wow",
+    "content": "Connect a messaging channel in [Wow](https://loomy.xunfei.cn/docs/user-guide/wow), then follow the [remote follow-up example](https://loomy.xunfei.cn/docs/cases/remote-follow-up) to send the task, check for approval requests and view the result. Keep the desktop app online."
+  },
+  {
+    "lang": "en",
     "heading": "Typical Scenarios",
     "content": "Loomy is suitable for work scenarios that require frequent switching between information organization, content creation, task execution, and cross-tool collaboration, especially for individual workers, small teams, and high-frequency office users.\n\nHere are a few typical landing scenarios for Loomy:"
   },
@@ -2708,6 +2883,11 @@
     "lang": "en",
     "heading": "5. E-commerce Live Broadcast Assistant",
     "content": "Loomy helps e-commerce practitioners quickly get product information, analyze market data, and generate professional live broadcast scripts and marketing copy.\n\n**Usage Scenario**\n> Open JD.com, save the top ten products on the homepage, as well as their design copy, order sales, and other information locally. Suppose I am going to promote these ten products in a live broadcast now, how should I design the live broadcast script?\n\nLoomy will help you:\n*   **Product Information Crawling**: Extract detailed information of the top ten products on the product page\n*   **Selling Point Extraction**: Analyze product advantages, extract core selling points, highlight cost-effectiveness and user pain points\n*   **Script Generation**: Based on product features and sales data, generate attractive live broadcast scripts for each product\n\n![E-commerce Live Broadcast Assistant](/loomy/scenarios/case5.png)"
+  },
+  {
+    "lang": "en",
+    "heading": "Official examples",
+    "content": "Choose a practice task from [office documents](https://loomy.xunfei.cn/docs/cases/office-toolkit), [web publishing](https://loomy.xunfei.cn/docs/cases/hometown-website), [organizing downloads](https://loomy.xunfei.cn/docs/cases/organize-downloads), [image work](https://loomy.xunfei.cn/docs/cases/image-generation), or [video work](https://loomy.xunfei.cn/docs/cases/video-generation). Find the full index in the [official introduction](https://loomy.xunfei.cn/docs/introduction) sidebar."
   },
   {
     "lang": "en",
@@ -2768,6 +2948,11 @@
     "lang": "en",
     "heading": "Frequently Asked Questions",
     "content": "**Under what circumstances will points be consumed faster?**\nUsually, in multi-step tasks, long context tasks, frequent model calls, or linking multiple tools, point consumption will be more obvious.\n\n**Can I view historical point records?**\nYes. Loomy provides a point balance and related change records, making it easy for you to understand the acquisition and consumption of points.\n\n**Will using my own API Key deduct points?**\nNo. When you use your own configured AI model service provider API Key, related model calls will not deduct Loomy points, but please refer to current product rules and function descriptions."
+  },
+  {
+    "lang": "en",
+    "heading": "Choose a conversation and delivery path",
+    "content": "The [current scheduled-task guide](https://loomy.xunfei.cn/docs/user-guide/scheduled-tasks) shows how to create tasks from a form, conversation, or template. Reuse a conversation when context should carry over, or start a new one for isolated runs. Check results and failures in the run history. The official guide also covers delivery through WeChat."
   },
   {
     "lang": "en",
@@ -2853,5 +3038,10 @@
     "lang": "en",
     "heading": "Frequently Asked Questions",
     "content": "**How to know which skill the AI used?**\nWhen AI calls a skill, the skill name and calling status will be displayed in the conversation. You can clearly see which skill the AI is using to complete the task.\n\n**Can I disable or delete installed skills?**\nYes. Find the corresponding skill card in the skill list and click \"Disable\". After disabling, AI will not be able to use the skill, but you can re-enable it at any time.\n\n**Do skills consume extra points?**\nSkills themselves are not charged extra, but using skills will consume conversation points normally. Different skills have different complexities, and the points consumed will also vary."
+  },
+  {
+    "lang": "en",
+    "heading": "Find current extensions and connectors",
+    "content": "Check the current [Extensions](https://loomy.xunfei.cn/docs/user-guide/extensions), [Connectors](https://loomy.xunfei.cn/docs/user-guide/connectors) and [System tools](https://loomy.xunfei.cn/docs/user-guide/system-tools) guides for the relevant settings. See [QQ Mail setup](https://loomy.xunfei.cn/docs/user-guide/connectors/qq-mail) for the updated mail connector."
   }
 ]

@@ -1,29 +1,20 @@
 {
   "source": "loomy",
   "name": "Loomy Docs",
-  "pageCount": 27,
+  "pageCount": 35,
   "pages": {
     "https://loomy.xunfei.cn/docs": {
       "url": "https://loomy.xunfei.cn/docs",
-      "title": "介绍 | Loomy",
+      "title": "Loomy 帮助中心 | Loomy",
       "headings": [
-        "h1:介绍",
-        "h2:典型场景",
-        "h3:自媒体运营",
-        "h3:日常办公协同",
-        "h3:投资与信息盯盘",
-        "h3:日历与待办管理",
-        "h3:远程移动办公",
-        "h3:电商与业务运营",
-        "h2:常见问题",
-        "h3:我的文件会被上传到云端吗？",
-        "h3:AI 能访问我的哪些文件？",
-        "h3:Loomy 可以使用我自己的模型服务提供商 API Key 吗？",
-        "h3:适合什么样的用户？"
+        "h1:Loomy 帮助中心",
+        "h2:常用指南"
       ],
-      "images": [],
-      "textHash": "ec834dd134982dc7",
-      "textLen": 1649
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/task-guide/default-task.png"
+      ],
+      "textHash": "b0ba40e54977ada1",
+      "textLen": 214
     },
     "https://loomy.xunfei.cn/docs/Safe/Loomy-child-privacy": {
       "url": "https://loomy.xunfei.cn/docs/Safe/Loomy-child-privacy",
@@ -43,8 +34,8 @@
         "h2:八、其他"
       ],
       "images": [],
-      "textHash": "7deaa4e9fa2e8cc5",
-      "textLen": 4665
+      "textHash": "70304fc74a0c1346",
+      "textLen": 4687
     },
     "https://loomy.xunfei.cn/docs/Safe/Loomy-credit": {
       "url": "https://loomy.xunfei.cn/docs/Safe/Loomy-credit",
@@ -58,8 +49,8 @@
         "h2:五、 协议变更与终止"
       ],
       "images": [],
-      "textHash": "6c512cb90d292246",
-      "textLen": 1917
+      "textHash": "a099ee79b78f2ac6",
+      "textLen": 1938
     },
     "https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy": {
       "url": "https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy",
@@ -112,8 +103,8 @@
         "h2:十、其他"
       ],
       "images": [],
-      "textHash": "b7f34c483c32686e",
-      "textLen": 14431
+      "textHash": "45cb9d48167578c6",
+      "textLen": 14453
     },
     "https://loomy.xunfei.cn/docs/Safe/Loomy-privacy": {
       "url": "https://loomy.xunfei.cn/docs/Safe/Loomy-privacy",
@@ -136,6 +127,8 @@
         "h4:2.2 数据分析与服务提升",
         "h4:2.3 运行日志与安全风控",
         "h4:2.4 服务订阅",
+        "h4:2.5 设备风险识别",
+        "h4:2.6 渠道归因与反作弊",
         "h2:三、我们如何共享、转让、公开披露您的信息",
         "h3:1. 第三方服务与插件",
         "h3:2. 授权合作伙伴共享",
@@ -149,6 +142,7 @@
         "h4:2.8 iDATA 数据服务能力",
         "h4:2.9 订单管理系统 API / 交易服务接口",
         "h4:2.10 Microsoft Clarity 网站行为分析 SDK",
+        "h4:2.11 腾讯图灵盾设备风险识别 SDK 与腾讯云风控服务",
         "h3:3. 转让与公开披露",
         "h3:4. 共享、转让、公开披露个人信息时事先征得授权同意的例外",
         "h2:四、我们如何存储与保护您的信息",
@@ -167,8 +161,8 @@
         "h2:九、其他"
       ],
       "images": [],
-      "textHash": "a92b106c762598f2",
-      "textLen": 14922
+      "textHash": "83aca27a49e0170c",
+      "textLen": 16384
     },
     "https://loomy.xunfei.cn/docs/Safe/Loomy-user": {
       "url": "https://loomy.xunfei.cn/docs/Safe/Loomy-user",
@@ -199,586 +193,708 @@
         "h2:十七、其他"
       ],
       "images": [],
-      "textHash": "357618e67029b1ed",
-      "textLen": 11119
+      "textHash": "8fefa5432ea1158b",
+      "textLen": 11141
     },
-    "https://loomy.xunfei.cn/docs/case": {
-      "url": "https://loomy.xunfei.cn/docs/case",
-      "title": "案例展示 | Loomy",
+    "https://loomy.xunfei.cn/docs/cases/browser-operation": {
+      "url": "https://loomy.xunfei.cn/docs/cases/browser-operation",
+      "title": "浏览器控制：查数据写文档 | Loomy",
       "headings": [
-        "h1:案例展示",
-        "h2:晨间智能播报",
-        "h2:学习进度管理",
-        "h2:内容创作与运营",
-        "h2:文档智能管理",
-        "h2:电商直播助手"
+        "h1:浏览器控制：查数据写文档",
+        "h2:先开启浏览器控制",
+        "h2:查询网页公开数据并汇总成表格",
+        "h2:在飞书文档中撰写年会方案"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/usercase/case1.png",
-        "https://loomy.xunfei.cn/docs/images/usercase/case4.png",
-        "https://loomy.xunfei.cn/docs/images/usercase/case2.png",
-        "https://loomy.xunfei.cn/docs/images/usercase/case3-1.png",
-        "https://loomy.xunfei.cn/docs/images/usercase/case3-2.png",
-        "https://loomy.xunfei.cn/docs/images/usercase/case5.png"
+        "https://loomy.xunfei.cn/docs/images/case/browser-control-enable.webp",
+        "https://loomy.xunfei.cn/docs/images/case/browser-data-table.webp",
+        "https://loomy.xunfei.cn/docs/images/case/browser-feishu-login.webp",
+        "https://loomy.xunfei.cn/docs/images/case/browser-feishu-draft.webp",
+        "https://loomy.xunfei.cn/docs/images/case/browser-feishu-revised.webp"
       ],
-      "textHash": "94552aa089fff362",
-      "textLen": 1523
+      "textHash": "b36fe48d042becd4",
+      "textLen": 1114
+    },
+    "https://loomy.xunfei.cn/docs/cases/computer-operation": {
+      "url": "https://loomy.xunfei.cn/docs/cases/computer-operation",
+      "title": "电脑控制：文件和软件处理 | Loomy",
+      "headings": [
+        "h1:电脑控制：文件和软件处理",
+        "h2:先开启计算机控制",
+        "h2:批量处理本地图片",
+        "h2:挑选应用并下载安装"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/case/computer-operation-enable.webp",
+        "https://loomy.xunfei.cn/docs/images/case/computer-operation-image-summary.webp",
+        "https://loomy.xunfei.cn/docs/images/case/computer-operation-output-folder.webp",
+        "https://loomy.xunfei.cn/docs/images/case/computer-operation-app-selection.webp"
+      ],
+      "textHash": "ed9c5340c7cddf7f",
+      "textLen": 1068
+    },
+    "https://loomy.xunfei.cn/docs/cases/hometown-website": {
+      "url": "https://loomy.xunfei.cn/docs/cases/hometown-website",
+      "title": "制作网页并分享给好友 | Loomy",
+      "headings": [
+        "h1:制作网页 并分享给好友",
+        "h2:让 Loomy 做一份新疆十日游网页",
+        "h2:打开预览，顺着朋友的使用顺序检查一遍",
+        "h2:把网页分享给好友",
+        "h3:在网页预览里创建链接",
+        "h3:在对话里请 Loomy 分享",
+        "h3:发给好友前，用手机打开链接看看"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/case/hometown-website-preview.webp",
+        "https://loomy.xunfei.cn/docs/images/case/hometown-website-spots.webp",
+        "https://loomy.xunfei.cn/docs/images/case/hometown-website-share-link.webp"
+      ],
+      "textHash": "bae204144b26e7a3",
+      "textLen": 1269
+    },
+    "https://loomy.xunfei.cn/docs/cases/image-generation": {
+      "url": "https://loomy.xunfei.cn/docs/cases/image-generation",
+      "title": "生成并编辑图片 | Loomy",
+      "headings": [
+        "h1:生成并编辑图片",
+        "h2:先开启图片工具",
+        "h2:图生图：修改已有图片",
+        "h3:给小猫戴上圣诞帽",
+        "h3:把生活照改成蓝底一寸证件照",
+        "h2:文生图：制作音乐节海报"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/case/image-tools-enable.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-cat-upload.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-cat-edit-panel.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-cat-mark-edit.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-cat-square-canvas.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-cat-result.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-id-photo-generate.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-id-photo-erase.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-id-photo-result.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-poster-prompt.webp",
+        "https://loomy.xunfei.cn/docs/images/case/image-poster-result.webp"
+      ],
+      "textHash": "a04c367f606431e9",
+      "textLen": 1537
+    },
+    "https://loomy.xunfei.cn/docs/cases/office-toolkit": {
+      "url": "https://loomy.xunfei.cn/docs/cases/office-toolkit",
+      "title": "Office 四件套 | Loomy",
+      "headings": [
+        "h1:Office 四件套",
+        "h2:Word · 写报告、改正文",
+        "h3:用 Word 起草节假日通知",
+        "h2:PPT · 做汇报、改指定页",
+        "h3:做一份图文并茂的 AI 入门 PPT",
+        "h2:Excel · 做汇总、补公式",
+        "h3:把 B 站视频数据做成 Excel 看板",
+        "h3:把 B 站视频数据做成 Excel 看板",
+        "h2:PDF · 出定稿、调整页序",
+        "h3:写一份研究稿并导出 PDF"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/word-holiday-notice-request.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/word-holiday-notice-delivery.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/word-holiday-notice-preview.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/ppt-concepts-request.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/ppt-concepts-powerpoint.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/excel-request.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/excel-category-chart.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/excel-workbook-preview.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/excel-formatting-request.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/excel-dashboard.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/excel-formatted-detail.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/pdf-remote-work-request.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/pdf-remote-work-delivery.png",
+        "https://loomy.xunfei.cn/docs/images/case/office-toolkit/pdf-remote-work-preview.png"
+      ],
+      "textHash": "4fa8f5478b6a54ad",
+      "textLen": 3249
+    },
+    "https://loomy.xunfei.cn/docs/cases/organize-downloads": {
+      "url": "https://loomy.xunfei.cn/docs/cases/organize-downloads",
+      "title": "整理桌面和下载文件夹 | Loomy",
+      "headings": [
+        "h1:整理桌面和下载文件夹",
+        "h2:先让 Loomy 看看文件夹里有什么",
+        "h2:回答 Loomy 的问题，定下整理规则",
+        "h2:打开整理结果，核对文件去了哪里"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/case/folder-organization.png"
+      ],
+      "textHash": "470b72ccc58fec56",
+      "textLen": 718
+    },
+    "https://loomy.xunfei.cn/docs/cases/remote-follow-up": {
+      "url": "https://loomy.xunfei.cn/docs/cases/remote-follow-up",
+      "title": "用手机跟进电脑任务 | Loomy",
+      "headings": [
+        "h1:用手机跟进 电脑任务",
+        "h2:在电脑上连接远程",
+        "h2:用微信继续之前的任务",
+        "h2:回到电脑，点开 Wow 的任务卡片",
+        "h2:在微信里收文件"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/interface/wow.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/channels.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/wechat.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-mobile.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-desktop.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-task-preview.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-task-conversation.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-files.webp"
+      ],
+      "textHash": "316aa7059f175314",
+      "textLen": 1168
+    },
+    "https://loomy.xunfei.cn/docs/cases/remove-ai-labels": {
+      "url": "https://loomy.xunfei.cn/docs/cases/remove-ai-labels",
+      "title": "去除生成内容的 AI 标识 | Loomy",
+      "headings": [
+        "h1:去除生成内容的 AI 标识",
+        "h2:哪些产物会带标识",
+        "h2:方法一：在对话里打开设置",
+        "h2:方法二：从设置里统一关闭",
+        "h2:设置生效范围与注意事项"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/case/ai-label-default-document.png",
+        "https://loomy.xunfei.cn/docs/images/case/ai-label-default-image.png",
+        "https://loomy.xunfei.cn/docs/images/case/ai-label-entry-document.png",
+        "https://loomy.xunfei.cn/docs/images/case/ai-label-entry-image.png",
+        "https://loomy.xunfei.cn/docs/images/case/ai-label-open-settings.png",
+        "https://loomy.xunfei.cn/docs/images/case/ai-label-basic-settings.png",
+        "https://loomy.xunfei.cn/docs/images/case/ai-label-remove-dialog.png"
+      ],
+      "textHash": "f980435f25db8d9e",
+      "textLen": 922
+    },
+    "https://loomy.xunfei.cn/docs/cases/video-generation": {
+      "url": "https://loomy.xunfei.cn/docs/cases/video-generation",
+      "title": "生成并编辑视频 | Loomy",
+      "headings": [
+        "h1:生成并编辑视频",
+        "h2:先开启视频工具",
+        "h2:图生视频：让小猫跳舞说话",
+        "h2:文生视频：猫咪咖啡店短片"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/case/video-tools-enable.webp",
+        "https://loomy.xunfei.cn/docs/images/case/video-cat-first-version.webp",
+        "https://loomy.xunfei.cn/docs/images/case/video-cat-portrait.webp",
+        "https://loomy.xunfei.cn/docs/images/case/video-cafe-storyboard.webp",
+        "https://loomy.xunfei.cn/docs/images/case/video-cafe-preview.webp"
+      ],
+      "textHash": "05a5f38923553885",
+      "textLen": 1000
+    },
+    "https://loomy.xunfei.cn/docs/cases/visualization": {
+      "url": "https://loomy.xunfei.cn/docs/cases/visualization",
+      "title": "可视化：旅行与市场分析 | Loomy",
+      "headings": [
+        "h1:可视化：旅行与市场分析",
+        "h2:西藏旅行花销复盘",
+        "h3:复制图片，发给同行伙伴",
+        "h2:市场分析",
+        "h3:创建链接，分享给同事"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/case/visualization-travel-budget.webp",
+        "https://loomy.xunfei.cn/docs/images/case/visualization-market-analysis.webp",
+        "https://loomy.xunfei.cn/docs/images/case/visualization-share-create-clean.png",
+        "https://loomy.xunfei.cn/docs/images/case/visualization-share-created-clean.png"
+      ],
+      "textHash": "eee25cf51c3d1f2a",
+      "textLen": 1157
     },
     "https://loomy.xunfei.cn/docs/introduction": {
       "url": "https://loomy.xunfei.cn/docs/introduction",
       "title": "介绍 | Loomy",
       "headings": [
         "h1:介绍",
-        "h2:典型场景",
-        "h3:自媒体运营",
-        "h3:日常办公协同",
-        "h3:投资与信息盯盘",
-        "h3:日历与待办管理",
-        "h3:远程移动办公",
-        "h3:电商与业务运营",
+        "h2:用 Wow 统筹多个任务",
+        "h2:从本地资料到可用成果",
+        "h2:在常用工具里继续工作",
+        "h2:用 Loomy Daily 跟进关注的话题",
         "h2:常见问题",
-        "h3:我的文件会被上传到云端吗？",
-        "h3:AI 能访问我的哪些文件？",
-        "h3:Loomy 可以使用我自己的模型服务提供商 API Key 吗？",
-        "h3:适合什么样的用户？"
+        "h3:Loomy 会如何处理我的文件？",
+        "h3:离开电脑后，怎样通过手机发起任务？",
+        "h3:可以使用自己的模型服务吗？",
+        "h2:开始使用"
       ],
-      "images": [],
-      "textHash": "ec834dd134982dc7",
-      "textLen": 1649
+      "images": [
+        "https://loomy.xunfei.cn/docs/assets/loomy-product-intro.Dq8_HGKc.webp"
+      ],
+      "textHash": "e9a481fa5c6c5420",
+      "textLen": 1749
     },
     "https://loomy.xunfei.cn/docs/quick-start": {
       "url": "https://loomy.xunfei.cn/docs/quick-start",
       "title": "快速开始 | Loomy",
       "headings": [
         "h1:快速开始",
-        "h2:下载 Loomy 客户端",
-        "h2:登录 Loomy",
-        "h2:开始体验"
+        "h2:下载并安装 Loomy",
+        "h3:macOS",
+        "h3:Windows",
+        "h2:在浏览器里登录",
+        "h2:从首页发起季度销售分析",
+        "h2:核对报告里的三个结论",
+        "h2:预览并保存报告",
+        "h2:卡在某一步时",
+        "h2:用自己的材料新建任务",
+        "h3:选择项目和工作区",
+        "h4:用默认工作区",
+        "h4:选择自己的项目",
+        "h3:给 Loomy 准备材料",
+        "h4:添加文件",
+        "h4:引用过去的任务",
+        "h3:选择技能、连接器和模型",
+        "h4:技能帮你按一套方法做事",
+        "h4:连接器帮你使用其他应用里的资料",
+        "h4:模型负责理解需求并生成结果",
+        "h3:写清交付要求",
+        "h3:跟进任务和修改成果"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/quick-start/download.png",
-        "https://loomy.xunfei.cn/docs/images/quick-start/login.png"
+        "https://loomy.xunfei.cn/docs/images/quick-start/macos-login.png",
+        "https://loomy.xunfei.cn/docs/images/quick-start/macos-first-task.png",
+        "https://loomy.xunfei.cn/docs/images/quick-start/macos-result-summary.png",
+        "https://loomy.xunfei.cn/docs/images/quick-start/macos-first-result.png",
+        "https://loomy.xunfei.cn/docs/images/task-guide/default-task.png",
+        "https://loomy.xunfei.cn/docs/images/task-guide/project-select.png",
+        "https://loomy.xunfei.cn/docs/images/task-guide/project-folder-options.png",
+        "https://loomy.xunfei.cn/docs/images/task-guide/composer-tasks.png",
+        "https://loomy.xunfei.cn/docs/images/task-guide/composer-skills.png",
+        "https://loomy.xunfei.cn/docs/images/task-guide/composer-connectors.png",
+        "https://loomy.xunfei.cn/docs/images/task-guide/composer-model.png"
       ],
-      "textHash": "c654d80ec54fcfa2",
-      "textLen": 172
-    },
-    "https://loomy.xunfei.cn/docs/skills-hub/public-skills": {
-      "url": "https://loomy.xunfei.cn/docs/skills-hub/public-skills",
-      "title": "官方推荐技能 | Loomy",
-      "headings": [
-        "h1:官方推荐技能",
-        "h2:什么是技能？",
-        "h2:在哪里找到技能？",
-        "h2:如何使用技能？",
-        "h3:方式一：快捷指令 \"/\"",
-        "h3:方式二：AI 自主识别",
-        "h2:Loomy 内置技能清单",
-        "h3:办公文档类",
-        "h4:Word 文档专家",
-        "h4:Excel 表格专家",
-        "h4:PPT 演示专家",
-        "h4:PDF 处理专家",
-        "h3:商务沟通类",
-        "h4:邮件起草助手",
-        "h3:内容创作类",
-        "h4:小红书卡片生成器",
-        "h4:前端设计大师",
-        "h3:财经投资类",
-        "h4:财经资讯助手",
-        "h4:股票复盘助手",
-        "h3:热点追踪类",
-        "h4:抖音热榜追踪",
-        "h3:研究分析类",
-        "h4:深度研究助手",
-        "h3:生活娱乐类",
-        "h4:命理大师",
-        "h2:常见问题",
-        "h3:如何知道 AI 使用了哪个技能？",
-        "h3:可以禁用或删除已安装的技能吗？",
-        "h3:技能会消耗额外的积分吗？"
-      ],
-      "images": [
-        "https://loomy.xunfei.cn/docs/images/skills/where_skills.png",
-        "https://loomy.xunfei.cn/docs/images/skills/skills_view.png",
-        "https://loomy.xunfei.cn/docs/images/skills/quick_skills.png"
-      ],
-      "textHash": "62cc6583ab1f351e",
-      "textLen": 2368
-    },
-    "https://loomy.xunfei.cn/docs/user-guide/chat": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/chat",
-      "title": "聊天 | Loomy",
-      "headings": [
-        "h1:聊天",
-        "h2:开始对话",
-        "h2:使用技能",
-        "h3:方式一：快捷指令 \"/\"",
-        "h3:方式二：AI 自主识别",
-        "h2:任务执行",
-        "h3:单任务执行",
-        "h3:中断任务",
-        "h2:上下文管理",
-        "h3:清空对话",
-        "h2:工具调用",
-        "h2:模型切换",
-        "h2:积分消耗",
-        "h2:常见问题",
-        "h3:为什么我的消息没有立即得到回复？",
-        "h3:如何让 AI 更准确地理解我的需求？",
-        "h3:AI 调用了错误的工具怎么办？",
-        "h3:对话历史会保存多久？",
-        "h3:可以同时进行多个对话吗？"
-      ],
-      "images": [],
-      "textHash": "09c27379523c0c03",
-      "textLen": 1905
+      "textHash": "5e972fe7d1858043",
+      "textLen": 4066
     },
     "https://loomy.xunfei.cn/docs/user-guide/companions": {
       "url": "https://loomy.xunfei.cn/docs/user-guide/companions",
-      "title": "AI 搭子 | Loomy",
+      "title": "搭子与搭子团 | Loomy",
       "headings": [
-        "h1:AI 搭子",
-        "h2:默认搭子 Loomy",
-        "h2:切换或创建搭子",
-        "h2:使用模板搭子",
-        "h2:创建自定义搭子",
-        "h2:查看和调整搭子",
-        "h2:从新任务选择搭子",
-        "h2:使用建议"
+        "h1:搭子与搭子团",
+        "h2:先理解「搭子」和「搭子团」",
+        "h2:查找和召唤搭子",
+        "h2:在首页切换搭子",
+        "h2:选择和使用搭子团"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/companions/companion-team-hero.png",
-        "https://loomy.xunfei.cn/docs/images/companions/default-loomy.png",
-        "https://loomy.xunfei.cn/docs/images/companions/ask-loomy-who.png",
-        "https://loomy.xunfei.cn/docs/images/companions/companion-dropdown.png",
-        "https://loomy.xunfei.cn/docs/images/companions/companion-selection.png",
-        "https://loomy.xunfei.cn/docs/images/companions/template-lin-preview.png",
-        "https://loomy.xunfei.cn/docs/images/companions/chat-with-lin.png",
-        "https://loomy.xunfei.cn/docs/images/companions/custom-card.png",
-        "https://loomy.xunfei.cn/docs/images/companions/create-li-bai.png",
-        "https://loomy.xunfei.cn/docs/images/companions/li-bai-avatar.png",
-        "https://loomy.xunfei.cn/docs/images/companions/chat-with-li-bai-weather.png",
-        "https://loomy.xunfei.cn/docs/images/companions/edit-companion-entry.png",
-        "https://loomy.xunfei.cn/docs/images/companions/companion-profile.png",
-        "https://loomy.xunfei.cn/docs/images/companions/new-task-companion.png"
+        "https://loomy.xunfei.cn/docs/images/handbook/buddy-catalog.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/buddy-detail.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/buddy-home.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/buddy-team.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/buddy-team-task.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/buddy-team-member.webp"
       ],
-      "textHash": "f63bcff310592f1d",
-      "textLen": 1540
+      "textHash": "55bcc309e5c6fdff",
+      "textLen": 1263
+    },
+    "https://loomy.xunfei.cn/docs/user-guide/connectors": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/connectors",
+      "title": "连接器 | Loomy",
+      "headings": [
+        "h1:连接器",
+        "h2:先理解「连接器」",
+        "h2:找到你要用的连接器",
+        "h2:连接、检查和解除授权",
+        "h2:在任务里使用连接器"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/handbook/connectors.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/connector-categories.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/connector-detail.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/connector-task-draft.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/connector-task-result.webp"
+      ],
+      "textHash": "1eb0befcfd733bfe",
+      "textLen": 1765
+    },
+    "https://loomy.xunfei.cn/docs/user-guide/connectors/qq-mail": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/connectors/qq-mail",
+      "title": "配置 QQ 邮箱 | Loomy",
+      "headings": [
+        "h1:配置 QQ 邮箱",
+        "h2:打开 QQ 邮箱连接器",
+        "h2:回到 Loomy 填写并连接",
+        "h2:用一条查询确认连接成功",
+        "h2:获取 QQ 邮箱客户端授权码"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/handbook/qq-mail-entry.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/qq-mail-detail.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/qq-mail-credentials.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/qq-mail-auth-settings.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/qq-mail-auth-service.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/qq-mail-auth-copy.webp"
+      ],
+      "textHash": "ce64db4151005503",
+      "textLen": 1304
     },
     "https://loomy.xunfei.cn/docs/user-guide/credits": {
       "url": "https://loomy.xunfei.cn/docs/user-guide/credits",
       "title": "积分 | Loomy",
       "headings": [
         "h1:积分",
+        "h2:如何获取积分",
+        "h3:领取积分",
+        "h4:每日签到",
+        "h4:新手任务和官方活动",
+        "h3:从客户端购买积分",
         "h2:积分有什么用",
         "h2:使用自定义模型时是否扣积分",
         "h2:API Key 安全说明",
-        "h2:如何获得积分",
-        "h2:如何查看积分",
         "h2:5000 积分可以做什么",
         "h2:使用建议",
         "h2:常见问题",
         "h3:积分会在什么情况下消耗更快？",
-        "h3:可以查看历史积分记录吗？",
         "h3:使用自己的 API Key 会扣积分吗？"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/credit/credit.png"
+        "https://loomy.xunfei.cn/docs/images/handbook/home-daily-check-in.png",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/points.webp"
       ],
-      "textHash": "4d93b5350acd089f",
-      "textLen": 1287
+      "textHash": "55fe633b00fd01df",
+      "textLen": 1794
     },
     "https://loomy.xunfei.cn/docs/user-guide/custom-models": {
       "url": "https://loomy.xunfei.cn/docs/user-guide/custom-models",
       "title": "设置自定义模型 | Loomy",
       "headings": [
         "h1:设置自定义模型",
-        "h2:1. 进入服务商配置页面",
-        "h2:2. 配置智谱服务商",
-        "h3:2.1 填写 API Key",
-        "h3:2.2 获取可用模型",
-        "h3:2.3 配置模型卡片",
-        "h3:2.4 保存并应用",
-        "h2:3. 启用自定义模型",
-        "h2:4. 配置默认生图模型",
-        "h2:5. 验证配置",
-        "h2:常见问题",
-        "h3:「从 API 获取」失败怎么办？",
-        "h3:配置了上下文窗口但忘记填输出上限会怎样？",
-        "h3:生图模型为什么没有图片输出？",
-        "h3:切换模型需要重启应用吗？",
-        "h3:如何获取 API Key？"
+        "h2:添加模型服务商",
+        "h2:配置聊天模型",
+        "h2:配置生图模型",
+        "h2:配置后遇到问题"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-1.png",
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-1.5.png",
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-2.png",
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-2.5.png",
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-2.6.png",
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-3.png",
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-4.png",
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-5.png",
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-7.png",
-        "https://loomy.xunfei.cn/docs/images/custom-models/cm-6.png"
+        "https://loomy.xunfei.cn/docs/images/handbook/models.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/model-provider.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/model-preset.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/model-image-tool.webp"
       ],
-      "textHash": "1934cf38704cb9a6",
-      "textLen": 2057
+      "textHash": "59ef8b3d2d696f8a",
+      "textLen": 1081
     },
-    "https://loomy.xunfei.cn/docs/user-guide/desktop-pet": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/desktop-pet",
-      "title": "桌面宠物 | Loomy",
+    "https://loomy.xunfei.cn/docs/user-guide/extensions": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/extensions",
+      "title": "扩展 | Loomy",
       "headings": [
-        "h1:桌面宠物",
-        "h2:开启桌面宠物",
-        "h2:抽卡与出战",
-        "h2:桌宠图鉴",
-        "h3:Loomy",
-        "h3:阿比",
-        "h3:小布偶",
-        "h3:卡皮巴拉",
-        "h3:小海豹",
-        "h3:墨团",
-        "h3:小企鹅",
-        "h3:doge",
-        "h3:吗喽",
-        "h3:熊猫",
-        "h2:管理当前桌宠",
-        "h2:调整说话风格",
-        "h2:设置说话时机",
-        "h2:让桌宠了解你",
-        "h2:你可以怎么撩它",
-        "h2:右键菜单",
-        "h2:适合什么时候用"
+        "h1:扩展",
+        "h2:先理解「扩展」"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/settings-off.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/summon-result.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/desktop-pet-gallery-hero.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/loomy-pixel.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/digua.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/loomy-pixel-ragdoll.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/loomy-pixel-capybara.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/loomy-pixel-seal-unified.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/loomy-pixel-inkball.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/loomy-pixel-classy-penguin.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/loomy-pixel-shiba.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/loomy-pixel-ma-lou.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/gallery/loomy-pixel-panda-bamboo.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/settings-on.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/pet-idle.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/pet-comment.png",
-        "https://loomy.xunfei.cn/docs/images/desktop-pet/context-menu.png"
+        "https://loomy.xunfei.cn/docs/images/handbook/buddies.webp"
       ],
-      "textHash": "7064561375bc38b0",
-      "textLen": 2154
+      "textHash": "4b475b242320075b",
+      "textLen": 566
     },
-    "https://loomy.xunfei.cn/docs/user-guide/dingding-bot": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/dingding-bot",
-      "title": "设置钉钉机器人 | Loomy",
+    "https://loomy.xunfei.cn/docs/user-guide/interface": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/interface",
+      "title": "认识 Loomy 界面 | Loomy",
       "headings": [
-        "h1:设置钉钉机器人",
-        "h2:适合什么场景",
-        "h2:配置前准备",
-        "h2:基本配置流程",
-        "h2:配置完成后可以做什么",
-        "h2:注意事项",
-        "h2:常见问题",
-        "h3:配置成功后为什么没有响应？",
-        "h3:Stream 模式和 HTTP 模式怎么选？",
-        "h3:钉钉机器人可以执行所有本地操作吗？"
+        "h1:认识 Loomy 界面",
+        "h2:先理解 Loomy 的工作界面",
+        "h2:任务页的三个区域",
+        "h2:新任务和 Wow 怎么选",
+        "h3:新任务适合做一件具体的事",
+        "h3:Wow 帮你统筹几件事",
+        "h2:在扩展里找搭子、技能和连接器",
+        "h2:最左侧还有哪些入口",
+        "h2:从左下角打开设置",
+        "h3:账号信息",
+        "h3:积分",
+        "h3:新手任务",
+        "h3:基础设置",
+        "h3:外观与显示",
+        "h3:快捷键",
+        "h3:模型",
+        "h3:学习和记忆",
+        "h3:工作区与数据",
+        "h3:环境和安全",
+        "h3:关于 Loomy"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/dingding/dingding-1.jpg",
-        "https://loomy.xunfei.cn/docs/images/dingding/dingding-2.jpg",
-        "https://loomy.xunfei.cn/docs/images/dingding/dingding-4.png",
-        "https://loomy.xunfei.cn/docs/images/dingding/dingding-5.jpg"
+        "https://loomy.xunfei.cn/docs/images/interface/task-overview.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/new-task.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/wow.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/extensions.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings-menu.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/account.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/points.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/onboarding.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/basic.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/shortcuts.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/models.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/memory.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/workspace.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/security.webp",
+        "https://loomy.xunfei.cn/docs/images/interface/settings/about.webp"
       ],
-      "textHash": "fea3f988af318405",
-      "textLen": 946
-    },
-    "https://loomy.xunfei.cn/docs/user-guide/dingding-cli": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/dingding-cli",
-      "title": "配置钉钉 CLI | Loomy",
-      "headings": [
-        "h1:配置钉钉 CLI",
-        "h2:使用前检查",
-        "h2:授权钉钉账号",
-        "h2:使用场景",
-        "h3:查询日程和待办",
-        "h3:发送消息",
-        "h3:处理文档"
-      ],
-      "images": [
-        "https://loomy.xunfei.cn/docs/images/dingding-cli/toolbox-available.png",
-        "https://loomy.xunfei.cn/docs/images/dingding-cli/skills-installed.png",
-        "https://loomy.xunfei.cn/docs/images/dingding-cli/auth-qrcode.png",
-        "https://loomy.xunfei.cn/docs/images/dingding-cli/auth-confirm.png",
-        "https://loomy.xunfei.cn/docs/images/dingding-cli/auth-verify.png"
-      ],
-      "textHash": "00aa2feb5953b9a6",
-      "textLen": 524
-    },
-    "https://loomy.xunfei.cn/docs/user-guide/feishu-bot": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/feishu-bot",
-      "title": "设置飞书机器人 | Loomy",
-      "headings": [
-        "h1:设置飞书机器人",
-        "h2:配置前准备",
-        "h2:具体设置步骤",
-        "h2:配置完成后可以做什么",
-        "h2:注意事项",
-        "h2:常见问题",
-        "h3:为什么飞书里发了消息但 Loomy 没有执行？",
-        "h3:飞书机器人更适合个人还是团队？"
-      ],
-      "images": [
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-1.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-2.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-3.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-4.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-4-1.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-5.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-6.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-7.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-permission-message.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-permission-resource.png",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-8.jpg",
-        "https://loomy.xunfei.cn/docs/images/feishu/feishu-9.jpg"
-      ],
-      "textHash": "e7c5b8125328f9b7",
-      "textLen": 1131
-    },
-    "https://loomy.xunfei.cn/docs/user-guide/feishu-cli": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/feishu-cli",
-      "title": "配置飞书 CLI | Loomy",
-      "headings": [
-        "h1:配置飞书 CLI",
-        "h2:使用前检查",
-        "h2:授权飞书账号",
-        "h2:使用场景",
-        "h3:查询日程安排",
-        "h3:撰写飞书云文档",
-        "h3:发送消息给指定用户"
-      ],
-      "images": [
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/capabilities.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/toolbox-available.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/skills-installed.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/auth-start.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/auth-confirm.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/auth-link.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/auth-browser.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/auth-success.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/auth-done.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/scene-calendar.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/scene-doc.png",
-        "https://loomy.xunfei.cn/docs/images/feishu-cli/scene-send.png"
-      ],
-      "textHash": "21649b5033a20af6",
-      "textLen": 944
+      "textHash": "8b47b9cfed1c9833",
+      "textLen": 2623
     },
     "https://loomy.xunfei.cn/docs/user-guide/knowledge-base": {
       "url": "https://loomy.xunfei.cn/docs/user-guide/knowledge-base",
       "title": "资料库 | Loomy",
       "headings": [
         "h1:资料库",
-        "h2:授权访问本地资料",
-        "h2:浏览资料",
-        "h3:文档",
-        "h3:图片",
-        "h3:应用",
-        "h2:智能识图",
-        "h3:查看识图描述",
-        "h2:在对话中检索资料",
-        "h2:搜索弹框",
-        "h3:开启与设置快捷键",
-        "h3:快速搜索应用、文件与命令",
-        "h3:把任务交给 Loomy",
-        "h2:常见问题",
-        "h3:Loomy 会上传我的本地文件吗？",
-        "h3:不开启智能识图能用吗？",
-        "h3:唤不出搜索弹框怎么办？"
+        "h2:找回 AI 产物",
+        "h2:分享成果",
+        "h3:创建分享链接",
+        "h3:找回链接或停止分享",
+        "h2:找本地资料并带进任务",
+        "h3:添加和管理本地资料目录",
+        "h3:搜索本地文件与引用资料",
+        "h3:用智能识图找截图",
+        "h2:用全局搜索找文件和应用"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/kb-authorize.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/kb-select-folder.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/kb-documents.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/kb-images.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/kb-apps.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/kb-smart-vision.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/kb-image-menu.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/kb-image-detail.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/kb-chat-search.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/search-settings.png",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/search-popup.gif",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/search-file.gif",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/search-photo.gif",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/search-app.gif",
-        "https://loomy.xunfei.cn/docs/images/knowledge-base/search-ask-loomy.gif"
+        "https://loomy.xunfei.cn/docs/images/handbook/library-artifacts.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-artifact-preview.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-shares-empty.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-share-create.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-shares-active.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-share-stop.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-local-empty.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-directories.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-local-files.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-images.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-image-description.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-search-settings.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/library-search-popup.webp"
       ],
-      "textHash": "c94b0817b021e3ab",
-      "textLen": 1715
+      "textHash": "f7e5239e730a1631",
+      "textLen": 2738
     },
-    "https://loomy.xunfei.cn/docs/user-guide/models": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/models",
-      "title": "模型 | Loomy",
+    "https://loomy.xunfei.cn/docs/user-guide/loomy-daily": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/loomy-daily",
+      "title": "Loomy Daily | Loomy",
       "headings": [
-        "h1:模型",
-        "h2:访问模型设置",
-        "h2:默认模型配置",
-        "h2:切换模型",
-        "h2:添加自定义提供商",
-        "h2:常见问题",
-        "h3:切换模型后需要重启应用吗？",
-        "h3:可以同时配置多个提供商吗？"
+        "h1:Loomy Daily",
+        "h2:开启 Loomy Daily",
+        "h2:设置话题和推荐偏好",
+        "h2:查看原文",
+        "h2:用喜欢和少看调整推荐",
+        "h2:引用动态，继续和 Loomy 讨论",
+        "h2:页面没有新动态时"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/modelss/m-1.png",
-        "https://loomy.xunfei.cn/docs/images/modelss/m-2.png"
+        "https://loomy.xunfei.cn/docs/images/handbook/daily-welcome.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/daily-topics.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/daily-overview-real.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/daily-feedback.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/daily-reference.webp"
       ],
-      "textHash": "f1d159ac9e55a70b",
-      "textLen": 546
-    },
-    "https://loomy.xunfei.cn/docs/user-guide/qq-bot": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/qq-bot",
-      "title": "设置 QQ 机器人 | Loomy",
-      "headings": [
-        "h1:设置 QQ 机器人",
-        "h2:适合什么场景",
-        "h2:配置前准备",
-        "h2:基本配置流程",
-        "h2:配置完成后可以做什么",
-        "h2:注意事项",
-        "h2:常见问题",
-        "h3:配置成功后为什么没有响应？",
-        "h3:QQ 机器人可以执行所有本地操作吗？"
-      ],
-      "images": [
-        "https://loomy.xunfei.cn/docs/images/qq/remote_qq_1.png",
-        "https://loomy.xunfei.cn/docs/images/qq/remote_qq_2.png",
-        "https://loomy.xunfei.cn/docs/images/qq/remote_qq_3.png",
-        "https://loomy.xunfei.cn/docs/images/qq/remote_qq_4.png",
-        "https://loomy.xunfei.cn/docs/images/qq/remote_qq_5.png",
-        "https://loomy.xunfei.cn/docs/images/qq/Q1.png",
-        "https://loomy.xunfei.cn/docs/images/qq/Q3.png"
-      ],
-      "textHash": "2fdabec46a148808",
-      "textLen": 1092
-    },
-    "https://loomy.xunfei.cn/docs/user-guide/remote-control": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/remote-control",
-      "title": "远程控制 | Loomy",
-      "headings": [
-        "h1:远程控制",
-        "h2:适合什么场景",
-        "h2:基本使用方式",
-        "h2:使用前提",
-        "h2:注意事项",
-        "h2:相关设置指南",
-        "h2:常见问题",
-        "h3:远程控制一定要在电脑前确认吗？",
-        "h3:支持哪些远程控制方式？"
-      ],
-      "images": [],
-      "textHash": "0fdbdcbd119d88e8",
-      "textLen": 678
+      "textHash": "bcaaec7f360c10e7",
+      "textLen": 1176
     },
     "https://loomy.xunfei.cn/docs/user-guide/scheduled-tasks": {
       "url": "https://loomy.xunfei.cn/docs/user-guide/scheduled-tasks",
       "title": "定时任务 | Loomy",
       "headings": [
         "h1:定时任务",
-        "h2:适合什么任务",
-        "h2:基本能力",
-        "h2:使用建议",
-        "h2:注意事项",
-        "h2:常见问题",
-        "h3:定时任务适合处理复杂流程吗？",
-        "h3:定时任务失败后怎么办？",
-        "h3:为什么到了时间没有自动执行？"
+        "h2:创建定时任务",
+        "h3:通过表单创建",
+        "h3:通过对话创建",
+        "h3:用模板创建",
+        "h2:选择对话模式",
+        "h3:沿用同一个对话",
+        "h3:每次新建对话",
+        "h2:把定时任务结果发到微信",
+        "h2:查看结果与排查失败"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/mission.png"
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule-create-menu.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule-templates.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule-continuous.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule-run-same.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule-separate.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule-run-separate.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule-send-to-wechat.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule-wechat-result.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/schedule-records.webp"
       ],
-      "textHash": "83fce3b467e4aa24",
-      "textLen": 775
+      "textHash": "a96d0f2ca24acc50",
+      "textLen": 2528
     },
-    "https://loomy.xunfei.cn/docs/user-guide/toolbox": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/toolbox",
-      "title": "工具箱 | Loomy",
+    "https://loomy.xunfei.cn/docs/user-guide/skills": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/skills",
+      "title": "技能 | Loomy",
       "headings": [
-        "h1:工具箱",
-        "h2:什么是 MCP？",
-        "h2:访问工具箱设置",
-        "h2:内置 MCP 服务",
-        "h2:添加外部 MCP",
-        "h2:配置示例：QQ 邮箱 MCP",
-        "h3:1. 配置邮箱信息",
-        "h3:2. 使用场景示例",
+        "h1:技能",
+        "h2:什么是技能？",
+        "h2:查找、安装和使用技能",
+        "h2:设置技能权限",
+        "h2:添加自己的技能",
+        "h3:通过对话创建技能",
+        "h3:上传技能文件",
+        "h3:录制浏览器操作",
         "h2:常见问题",
-        "h3:QQ 邮箱授权码怎么获取？",
-        "h3:配置信息安全吗？",
-        "h3:可以同时配置多个 MCP 吗？",
-        "h3:如何禁用某个 MCP？"
+        "h3:如何知道 Loomy 使用了哪个技能？",
+        "h3:可以禁用已安装的技能吗？",
+        "h3:技能会额外收费吗？"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/toolbox/mcp.png",
-        "https://loomy.xunfei.cn/docs/images/toolbox/qmail.png",
-        "https://loomy.xunfei.cn/docs/images/toolbox/toolbox-email-read.png",
-        "https://loomy.xunfei.cn/docs/images/toolbox/toolbox-email-send.png",
-        "https://loomy.xunfei.cn/docs/images/toolbox/toolbox-qq-step1.png",
-        "https://loomy.xunfei.cn/docs/images/toolbox/toolbox-qq-step2.png",
-        "https://loomy.xunfei.cn/docs/images/toolbox/toolbox-qq-step3.png",
-        "https://loomy.xunfei.cn/docs/images/toolbox/toolbox-qq-step4.png"
+        "https://loomy.xunfei.cn/docs/images/handbook/skills-catalog-real.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/skill-detail-install-real.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/skill-detail-installed-real.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/skills-compose-menu-real.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/skills-add.webp"
       ],
-      "textHash": "ec9aa465f94d5824",
-      "textLen": 1498
+      "textHash": "16c0cdbce3301daa",
+      "textLen": 1800
     },
-    "https://loomy.xunfei.cn/docs/user-guide/wechat-bot": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/wechat-bot",
-      "title": "设置微信机器人 | Loomy",
+    "https://loomy.xunfei.cn/docs/user-guide/system-tools": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/system-tools",
+      "title": "系统工具 | Loomy",
       "headings": [
-        "h1:设置微信机器人",
-        "h2:适合什么场景",
-        "h2:配置前准备",
-        "h2:基本配置流程",
-        "h3:1. 进入远程控制设置",
-        "h3:2. 选择微信机器人",
-        "h3:3. 扫码绑定设备",
-        "h3:4. 确认连接状态",
-        "h3:5. 开始使用",
-        "h2:配置完成后可以做什么",
-        "h2:注意事项",
-        "h2:常见问题",
-        "h3:为什么微信里发了消息但 Loomy 没有执行？",
-        "h3:微信机器人更适合个人还是团队？",
-        "h3:可以同时绑定多个设备吗？"
+        "h1:系统工具",
+        "h2:先理解系统工具",
+        "h2:联网搜索",
+        "h2:图片工具",
+        "h2:视频工具",
+        "h2:计算机控制",
+        "h2:浏览器控制",
+        "h3:使用 Loomy 内置浏览器",
+        "h3:在 Chrome 或 Edge 安装扩展",
+        "h3:商店打不开时手动安装",
+        "h3:在任务里使用已连接的网页"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/wechat/wechat-1.png",
-        "https://loomy.xunfei.cn/docs/images/wechat/wechat-2.png",
-        "https://loomy.xunfei.cn/docs/images/wechat/wechat-3.png",
-        "https://loomy.xunfei.cn/docs/images/wechat/wechat-4.png"
+        "https://loomy.xunfei.cn/docs/images/handbook/system-tools.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-search.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-search-options.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-image.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-video.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-desktop.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-install-entry.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-chrome-store.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-chrome-confirm.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-allow-connection.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-chrome-connected.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-chrome-install.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-chrome-extensions.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-edge-install.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-edge-extensions.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-extension-folder.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/tool-browser-chrome-installed.webp"
       ],
-      "textHash": "57e9e25e4df90cf7",
-      "textLen": 1039
+      "textHash": "02480946d45b25b9",
+      "textLen": 3788
     },
-    "https://loomy.xunfei.cn/docs/user-guide/wecom-cli": {
-      "url": "https://loomy.xunfei.cn/docs/user-guide/wecom-cli",
-      "title": "配置企业微信 CLI | Loomy",
+    "https://loomy.xunfei.cn/docs/user-guide/workspace-data": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/workspace-data",
+      "title": "工作区与数据 | Loomy",
       "headings": [
-        "h1:配置企业微信 CLI",
-        "h2:配置步骤",
-        "h2:使用前检查",
-        "h2:开始使用"
+        "h1:工作区与数据",
+        "h2:先理解工作区和本地数据"
       ],
       "images": [
-        "https://loomy.xunfei.cn/docs/images/wecom-cli/toolbox-config.png",
-        "https://loomy.xunfei.cn/docs/images/wecom-cli/toolbox-open.png",
-        "https://loomy.xunfei.cn/docs/images/wecom-cli/terminal-init.png"
+        "https://loomy.xunfei.cn/docs/images/handbook/workspace.webp"
       ],
-      "textHash": "b496b91108e03df4",
-      "textLen": 462
+      "textHash": "d45ae4a1c6aa9e8a",
+      "textLen": 526
+    },
+    "https://loomy.xunfei.cn/docs/user-guide/workspace-directory": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/workspace-directory",
+      "title": "设置默认工作区与打开数据目录 | Loomy",
+      "headings": [
+        "h1:设置默认工作区与打开数据目录",
+        "h2:先理解默认工作区"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/handbook/workspace.webp"
+      ],
+      "textHash": "3408de347ff97651",
+      "textLen": 553
+    },
+    "https://loomy.xunfei.cn/docs/user-guide/workspace-import": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/workspace-import",
+      "title": "仅导入旧版对话 | Loomy",
+      "headings": [
+        "h1:仅导入旧版对话",
+        "h2:先理解仅导入旧版对话"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/handbook/workspace-import.webp"
+      ],
+      "textHash": "94032904094da4f0",
+      "textLen": 475
+    },
+    "https://loomy.xunfei.cn/docs/user-guide/workspace-migrate": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/workspace-migrate",
+      "title": "迁移旧版数据 | Loomy",
+      "headings": [
+        "h1:迁移旧版数据",
+        "h2:先理解完整迁移"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/handbook/workspace-migration.webp"
+      ],
+      "textHash": "0878fb2aaf04fa00",
+      "textLen": 521
+    },
+    "https://loomy.xunfei.cn/docs/user-guide/wow": {
+      "url": "https://loomy.xunfei.cn/docs/user-guide/wow",
+      "title": "Wow：超级 Agent | Loomy",
+      "headings": [
+        "h1:Wow：超级 Agent",
+        "h2:打开 Wow，先试一条简单消息",
+        "h2:给 Wow 换个形象",
+        "h2:把周报交给一个新任务",
+        "h2:看进度，打开任务核对细节",
+        "h2:把新要求发给原任务",
+        "h2:查看回报和交付文件",
+        "h2:远程控制",
+        "h3:在电脑上连接聊天渠道",
+        "h3:连接微信",
+        "h3:连接 QQ",
+        "h3:连接飞书",
+        "h3:连接钉钉",
+        "h3:连接企业微信",
+        "h2:在手机上继续之前的任务",
+        "h3:看 Wow 把要求交给了哪个任务",
+        "h3:在微信里收文件",
+        "h2:连不上或收不到结果时"
+      ],
+      "images": [
+        "https://loomy.xunfei.cn/docs/images/interface/wow.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/direct.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/appearance-entry.png",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/appearance-edit.png",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/appearance-saved.png",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/delegate.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/ask-progress.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/progress.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/recent-tasks.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/continue.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/result.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/preview.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/channels.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/wechat.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/qq.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/feishu.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/dingding.webp",
+        "https://loomy.xunfei.cn/docs/images/handbook/wow/wecom.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-mobile.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-desktop.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-task-preview.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-task-conversation.webp",
+        "https://loomy.xunfei.cn/docs/images/case/remote-follow-up-wechat-files.webp"
+      ],
+      "textHash": "bf80de00a83c89e6",
+      "textLen": 3608
     }
   }
 }

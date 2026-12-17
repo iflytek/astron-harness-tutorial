@@ -114,3 +114,7 @@ Yes. Loomy provides a point balance and related change records, making it easy f
 
 **Will using my own API Key deduct points?**
 No. When you use your own configured AI model service provider API Key, related model calls will not deduct Loomy points, but please refer to current product rules and function descriptions.
+
+## Choose a conversation and delivery path
+
+The [current scheduled-task guide](https://loomy.xunfei.cn/docs/user-guide/scheduled-tasks) shows how to create tasks from a form, conversation, or template. Reuse a conversation when context should carry over, or start a new one for isolated runs. Check results and failures in the run history. The official guide also covers delivery through WeChat.

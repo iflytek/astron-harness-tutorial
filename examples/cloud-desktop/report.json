@@ -1,0 +1,13 @@
+{
+  "title": "Illustrative market-research brief",
+  "findings": [
+    {
+      "claim": "Start the research by reviewing the published domestic indicators and their release dates.",
+      "source_url": "https://data.stats.gov.cn/english/"
+    },
+    {
+      "claim": "Use the World Bank indicator definitions when checking whether international figures are comparable.",
+      "source_url": "https://data.worldbank.org/indicator"
+    }
+  ]
+}

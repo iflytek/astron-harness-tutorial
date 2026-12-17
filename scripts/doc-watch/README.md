@@ -7,7 +7,7 @@
 | 源 | 地址 | 抓取方式 |
 |---|---|---|
 | AStudio 指南与协议 | https://agent.xfyun.cn/studio-guide/intro | 15 个 SSR 页面与全部正文图片内容校验 |
-| Loomy Docs | https://loomy.xunfei.cn/docs | VitePress SSG，自动从侧边栏发现全部页面 |
+| Loomy Docs | https://loomy.xunfei.cn/docs/introduction | 从介绍页的 VitePress 侧边栏发现页面，同时检查帮助中心首页 |
 | AstronClaw 使用指南 | https://www.xfyun.cn/doc/spark/Agent-AstronClaw使用指南.html | 单页 SSR |
 
 AStudio 覆盖 `intro`、`quickstart`、`features`、`cases`、`tips`、`pricing`、`faq`，以及 `agreements/` 下的 `user-service-web`、`privacy-web`、`user-service-client`、`privacy-client`、`personal-information-collection-list-zh-CN`、`third-party-sharing-list-zh-CN`、`product-subscription-service`、`auto-renewal-service`。
@@ -64,7 +64,7 @@ node scripts/doc-watch/check-updates.mjs --source astudio --update
 
 ## 工作机制
 
-1. Loomy 站点是 VitePress，HTML 里直接含侧边栏全部页面链接 → 自动发现页面清单，无需浏览器。
+1. Loomy 介绍页的 VitePress 侧边栏含文档目录，帮助中心首页单独抓取。目录缺失时停止提交候选基线。目录不再列出的地址可能仍可访问。
 2. 每页提取：标题、各级小节标题（h1–h4）、正文图片 URL（已绝对化，过滤站点 logo）、正文文本哈希。
 3. 与 `baseline/*.json` 对比，输出：🆕 新增页面 / ✏️ 内容变化（含新增小节、新增图片）/ 🗑️ 下线页面。
 4. 基线提交在仓库里；补全内容的 PR 顺带 `--update` 刷新基线，避免重复告警。
@@ -85,7 +85,7 @@ node scripts/doc-watch/check-updates.mjs --source astudio --update
 
 仓库 Secret `OPENAI_API_KEY` 用于生成内容，可用 `OPENAI_MODEL` 选择模型。专用分支 doc-watch/sync-upstream 在重试时复用同一条开放 PR，GitHub Actions 机器人提交并请求 `DOC_WATCH_REVIEWER` 审阅（默认 dongjiang1989）。随后在该分支运行 CI，确认 PR 检查、审阅请求和提交 SHA，再合并并触发 Pages 部署。受保护分支仍按仓库规则执行。
 
-无变化时跳过 PR。采集、模型、构建、审阅设置或检查失败时，失败步骤留在 Actions 日志中，main 保留上次成功版本。手动选择 `dry_run=true` 只采集并上传报告，不发布内容。
+无变化时跳过 PR。采集、模型、构建、审阅设置或检查失败时，查看 Actions 日志和巡检报告。起草请求返回 HTTP 401 或 403 时，检查仓库 `OPENAI_API_KEY` 与项目访问权限，再重跑 doc-watch。手动选择 `dry_run=true` 只采集并上传报告，不发布内容。
 
 ### 第二层 B：Claude 定时云 agent（备选，消耗 Claude 额度）
 

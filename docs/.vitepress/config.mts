@@ -164,6 +164,10 @@ export default defineConfig({
                 "link": "/guide/loomy/personal-companion"
               },
               {
+                "text": "云端到桌面：市场简报",
+                "link": "/guide/loomy/cloud-desktop-workflow"
+              },
+              {
                 "text": "常见问题",
                 "link": "/guide/loomy/faq"
               }
@@ -367,6 +371,10 @@ export default defineConfig({
               {
                 "text": "Build a Personal AI Companion",
                 "link": "/en/guide/loomy/personal-companion"
+              },
+              {
+                "text": "Cloud to desktop: market brief",
+                "link": "/en/guide/loomy/cloud-desktop-workflow"
               },
               {
                 "text": "FAQ",

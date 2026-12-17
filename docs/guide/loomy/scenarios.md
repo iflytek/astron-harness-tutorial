@@ -75,3 +75,7 @@ Loomy 会帮你：
 *   **话术生成**：基于商品特点和销量数据，为每个商品生成吸引人的直播话术
 
 ![电商直播助手](/loomy/scenarios/case5.png)
+
+## 官方实战案例目录
+
+从[办公文档](https://loomy.xunfei.cn/docs/cases/office-toolkit)、[制作并分享网页](https://loomy.xunfei.cn/docs/cases/hometown-website)、[整理下载目录](https://loomy.xunfei.cn/docs/cases/organize-downloads)、[图片](https://loomy.xunfei.cn/docs/cases/image-generation)和[视频](https://loomy.xunfei.cn/docs/cases/video-generation)案例选择练习。完整目录见[官方介绍](https://loomy.xunfei.cn/docs/introduction)的侧边栏。

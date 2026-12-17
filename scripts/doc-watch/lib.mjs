@@ -30,6 +30,8 @@ export const SOURCES = [
     type: 'vitepress',
     origin: 'https://loomy.xunfei.cn',
     index: 'https://loomy.xunfei.cn/docs',
+    navigation: 'https://loomy.xunfei.cn/docs/introduction',
+    minTextLength: 50,
   },
   {
     id: 'astronclaw',
@@ -161,8 +163,8 @@ export function extractSidebarLinks(html, origin, indexUrl) {
   let m;
   while ((m = re.exec(html))) {
     let href = m[1];
-    if (!href.startsWith('/docs')) continue;
-    href = href.replace(/#.*$/, '').replace(/\/$/, '');
+    if (!/^\/docs(?:[/?#]|$)/.test(href)) continue;
+    href = href.replace(/[?#].*$/, '').replace(/\/$/, '');
     links.add(absolutize(href, origin));
   }
   links.add(indexUrl.replace(/\/$/, ''));
@@ -190,8 +192,11 @@ export async function capturePage(url, origin, minTextLength = 0) {
 export async function captureSource(src) {
   let pageUrls;
   if (src.type === 'vitepress') {
-    const indexHtml = await fetchText(src.index);
+    const indexHtml = await fetchText(src.navigation);
     pageUrls = extractSidebarLinks(indexHtml, src.origin, src.index);
+    if (pageUrls.length <= 2 || !pageUrls.includes(src.navigation)) {
+      throw new Error(`Incomplete documentation navigation at ${src.navigation}`);
+    }
   } else {
     pageUrls = src.pages;
   }
