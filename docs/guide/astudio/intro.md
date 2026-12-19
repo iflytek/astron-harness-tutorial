@@ -1,10 +1,32 @@
 # AStudio 介绍与定位
 
-> 来源：[AStudio 官方文档](https://agent.xfyun.cn/studio-guide/intro) · 核对日期：2026-10-27。功能与可用性可能调整，请以官方当前页面为准。
+> 来源：[AStudio 官方文档](https://agent.xfyun.cn/studio-guide/intro) · 核对日期：2026-12-19。功能与可用性可能调整，请以官方当前页面为准。
 
 ## AStudio 是什么
 
 AStudio 是面向多类工作任务的 AI 生产力工作台。你提出目标并补充资料，它可以规划步骤、使用工具并交付文档、表格、网页、图片或代码。成果出现在预览区后，还可以继续对话或针对具体位置修改。
+
+<div class="guide-shots">
+
+<figure>
+<img src="/astudio/images/01-boxrztiI9BC2rLvpT1zaeA9NpAc.png" alt="协作流程示例" loading="lazy" />
+<figcaption>协作流程示例</figcaption>
+</figure>
+
+</div>
+
+## 从问答到交付
+
+例如，把本周各组周报和项目计划交给 AStudio，请它找出可能推迟交付的环节，逐项附上原文和受影响的团队，再起草一封跟进邮件。你可以先核对引用、修改草稿，再决定是否发送。涉及浏览器或本地文件操作时，先确认授权范围。
+
+<div class="guide-shots">
+
+<figure>
+<img src="/astudio/images/02-boxrzOXqW0io4nYhGs8ELWwBUnh.png" alt="和常见的网页在线 AI 的区别" loading="lazy" />
+<figcaption>和常见的网页在线 AI 的区别</figcaption>
+</figure>
+
+</div>
 
 ## 从哪里开始
 
