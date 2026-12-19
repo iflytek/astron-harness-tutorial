@@ -1,8 +1,10 @@
 # AStudio 使用技巧
 
-> 来源：[AStudio 官方文档](https://agent.xfyun.cn/studio-guide/tips) · 核对日期：2026-11-25。功能与可用性可能调整，请以官方当前页面为准。
+> 来源：[AStudio 官方文档](https://agent.xfyun.cn/studio-guide/tips) · 核对日期：2026-12-19。功能与可用性可能调整，请以官方当前页面为准。
 
 > 下方配图来自官方文档，已保存到本站。点击图片可放大查看操作细节。
+
+以修改首页为例，先圈定一处变化：“缩小右侧卡片，保留标题和按钮的尺寸。”拿到新版后，对照原图逐项检查。
 
 ## 先把方向聊清楚
 
@@ -11,8 +13,8 @@
 <div class="guide-shots">
 
 <figure>
-<img src="/astudio/images/guide-img-50-CFRtag.png" alt="理清需求对话示意" loading="lazy" />
-<figcaption>理清需求对话示意</figcaption>
+<img src="/astudio/images/73-boxrz1iLfhs21EcqPwqWj6F5I6d.png" alt="想法还不清楚时，先聊明白再开始" loading="lazy" />
+<figcaption>想法还不清楚时，先聊明白再开始</figcaption>
 </figure>
 
 </div>
@@ -24,8 +26,8 @@
 <div class="guide-shots">
 
 <figure>
-<img src="/astudio/images/guide-img-51-DFdRFb.png" alt="提供参考资料" loading="lazy" />
-<figcaption>提供参考资料</figcaption>
+<img src="/astudio/images/74-boxrzcjKe53EKSF3wKYArPDeZqc.png" alt="有参考，就直接给 AStudio 看" loading="lazy" />
+<figcaption>有参考，就直接给 AStudio 看</figcaption>
 </figure>
 
 </div>
@@ -37,8 +39,8 @@
 <div class="guide-shots">
 
 <figure>
-<img src="/astudio/images/guide-img-52-lMxxh7.png" alt="规划模式计划确认" loading="lazy" />
-<figcaption>规划模式计划确认</figcaption>
+<img src="/astudio/images/75-boxrzUgGga8pZNsS5tdjKektdkg.png" alt="改动范围大时，先看计划再执行" loading="lazy" />
+<figcaption>改动范围大时，先看计划再执行</figcaption>
 </figure>
 
 </div>
@@ -50,8 +52,8 @@
 <div class="guide-shots">
 
 <figure>
-<img src="/astudio/images/guide-img-53-MXabZc.png" alt="点选修改与效果反馈" loading="lazy" />
-<figcaption>点选修改与效果反馈</figcaption>
+<img src="/astudio/images/76-boxrzU1KHjjYtqELqoG9qxql8cc.png" alt="从初版开始，边看边改" loading="lazy" />
+<figcaption>从初版开始，边看边改</figcaption>
 </figure>
 
 </div>
@@ -63,8 +65,8 @@
 <div class="guide-shots">
 
 <figure>
-<img src="/astudio/images/guide-img-54-G2mqNf.png" alt="整理交接文档" loading="lazy" />
-<figcaption>整理交接文档</figcaption>
+<img src="/astudio/images/77-boxrzt4K5iw4hCLcPeev7YF7nKe.png" alt="对话变长时，先整理一份交接文档" loading="lazy" />
+<figcaption>对话变长时，先整理一份交接文档</figcaption>
 </figure>
 
 </div>
@@ -76,8 +78,8 @@
 <div class="guide-shots">
 
 <figure>
-<img src="/astudio/images/guide-img-55-B7o4nc.png" alt="自动化任务运行检查" loading="lazy" />
-<figcaption>自动化任务运行检查</figcaption>
+<img src="/astudio/images/78-boxrzEkEizt3HmbeJYWjQRkGrHd.png" alt="自动化创建后，先手动运行一次" loading="lazy" />
+<figcaption>自动化创建后，先手动运行一次</figcaption>
 </figure>
 
 </div>
@@ -89,8 +91,8 @@
 <div class="guide-shots">
 
 <figure>
-<img src="/astudio/images/guide-img-56-52tiYb.png" alt="沉淀个人技能" loading="lazy" />
-<figcaption>沉淀个人技能</figcaption>
+<img src="/astudio/images/79-boxrzKUWC6fLVn7NHhSMipWIorb.png" alt="把踩过的坑，沉淀成个人技能" loading="lazy" />
+<figcaption>把踩过的坑，沉淀成个人技能</figcaption>
 </figure>
 
 </div>

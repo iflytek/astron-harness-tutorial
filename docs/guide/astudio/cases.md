@@ -1,6 +1,6 @@
 # AStudio 实践案例
 
-> [AStudio 官方案例](https://agent.xfyun.cn/studio-guide/cases) · 2026-11-25。下列配图为官方案例原图。
+> [AStudio 官方案例](https://agent.xfyun.cn/studio-guide/cases) · 2026-12-19。下列配图为官方案例原图。
 
 ## 苹果公司深度研报
 
@@ -126,6 +126,19 @@
 <figure>
 <img src="/astudio/images/paper-reading-preview.png" alt="双栏 PDF 论文精讲与交互式跟读原图" loading="lazy" />
 <figcaption>双栏 PDF 论文精讲与交互式跟读原图</figcaption>
+</figure>
+
+</div>
+
+## 做一个每日更新的技能目录
+
+在规划模式中给出要追踪的公开来源，请 AStudio 先确认分类、搜索字段和更新频率，再生成网站与更新脚本。在侧边面板用一个已知技能测试搜索和筛选。手动执行一次更新，核对来源、页面上的更新时间和新增条目，再启用每日计划。
+
+<div class="guide-shots">
+
+<figure>
+<img src="/astudio/images/personal-website-preview.png" alt="AI Agent Skill 发现个人网站成品预览" loading="lazy" />
+<figcaption>AI Agent Skill 发现个人网站成品预览</figcaption>
 </figure>
 
 </div>

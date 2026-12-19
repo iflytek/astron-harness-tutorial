@@ -1,18 +1,19 @@
 # AStudio 快速上手
 
-> 来源：[AStudio 官方文档](https://agent.xfyun.cn/studio-guide/quickstart) · 核对日期：2026-10-27。功能与可用性可能调整，请以官方当前页面为准。
+> 来源：[AStudio 官方文档](https://agent.xfyun.cn/studio-guide/quickstart) · 核对日期：2026-12-19。功能与可用性可能调整，请以官方当前页面为准。
 
 ## 安装与登录
 
 从[官方快速上手页](https://agent.xfyun.cn/studio-guide/quickstart)进入客户端下载入口。官方列出的环境为 Apple 芯片 Mac，以及 Windows 10 / 11 64 位系统。安装后登录账号。
 
+首次登录后可查看新用户积分。体验版每日登录可领取 100 积分，具体活动以客户端为准。
 
 > 下方配图来自官方文档，已保存到本站。点击图片可放大查看操作细节。
 
 <div class="guide-shots">
 
 <figure>
-<img src="/astudio/images/guide-img-01-RhqrKG.png" alt="新用户福利" loading="lazy" />
+<img src="/astudio/images/03-boxrzD0QycblXOPzPM5uxQc2qOc.png" alt="新用户福利" loading="lazy" />
 <figcaption>新用户福利</figcaption>
 </figure>
 
@@ -34,8 +35,8 @@
 <div class="guide-shots">
 
 <figure>
-<img src="/astudio/images/guide-img-02-mXA0XE.png" alt="工作界面布局" loading="lazy" />
-<figcaption>工作界面布局</figcaption>
+<img src="/astudio/images/04-boxrzTyXi6ubDRqMBrkPNuPPzub.png" alt="开启第一个任务" loading="lazy" />
+<figcaption>开启第一个任务</figcaption>
 </figure>
 
 </div>

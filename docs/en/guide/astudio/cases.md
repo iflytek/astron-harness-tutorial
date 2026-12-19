@@ -1,6 +1,6 @@
-# AStudio research examples
+# AStudio worked examples
 
-> [Official AStudio examples](https://agent.xfyun.cn/studio-guide/cases) · November 25, 2026. Screenshots show the Chinese interface.
+> [Official AStudio examples](https://agent.xfyun.cn/studio-guide/cases) · 2026-12-19. Screenshots show the Chinese interface.
 
 ## Apple company research
 
@@ -126,6 +126,19 @@ Upload a complete PDF with selectable text to the paper-reading tool. Specify yo
 <figure>
 <img src="/astudio/images/paper-reading-preview.png" alt="Explanation alongside the source PDF" loading="lazy" />
 <figcaption>Explanation alongside the source PDF</figcaption>
+</figure>
+
+</div>
+
+## Build a skill directory that updates daily
+
+In Plan mode, list the public sources to track. Agree on categories, searchable fields and update frequency before generating the site and its update script. Search for a known skill and test its category filter in the side panel. Run the update once and compare the timestamp and new entries with the source before enabling the daily schedule.
+
+<div class="guide-shots">
+
+<figure>
+<img src="/astudio/images/personal-website-preview.png" alt="Preview of the agent skill directory" loading="lazy" />
+<figcaption>Preview of the agent skill directory</figcaption>
 </figure>
 
 </div>

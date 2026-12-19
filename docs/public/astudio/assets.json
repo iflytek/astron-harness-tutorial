@@ -1,6 +1,558 @@
 {
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-19",
   "images": [
+    {
+      "page": "intro",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/01-boxrztiI9BC2rLvpT1zaeA9NpAc.png",
+      "alt": "协作流程示例",
+      "local": "/astudio/images/01-boxrztiI9BC2rLvpT1zaeA9NpAc.png",
+      "altEn": "How a request becomes a deliverable",
+      "sha256": "1e19b974b5a1e4c336294022cf9fd3ceb1f6198f45fb01d99e664b490e1f0b70"
+    },
+    {
+      "page": "intro",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/02-boxrzOXqW0io4nYhGs8ELWwBUnh.png",
+      "alt": "和常见的网页在线 AI 的区别",
+      "local": "/astudio/images/02-boxrzOXqW0io4nYhGs8ELWwBUnh.png",
+      "altEn": "AStudio and web-based assistants compared",
+      "sha256": "dd0e688da023b0f6ae649f95bac92c19cf75889d62cc879f03ee33c0d17eae36"
+    },
+    {
+      "page": "intro",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-58-dMj2Xf.png",
+      "alt": "扫码加入AStudio微信交流群",
+      "local": "/astudio/images/guide-img-58-dMj2Xf.png",
+      "altEn": "Join the AStudio WeChat community",
+      "sha256": "3d7b7cb381bb74d7d277f960ce7ed9b2e81b161e1a0d7b58ef0a6d2496382187"
+    },
+    {
+      "page": "intro",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/feishu-group-qr-20260902.png",
+      "alt": "扫码加入AStudio飞书交流群",
+      "local": "/astudio/images/feishu-group-qr-20260902.png",
+      "altEn": "Join the AStudio Feishu community",
+      "sha256": "ed13a001f009a0f5147ddcf8b2610e4a3596712023879f473931e282cc3049ec"
+    },
+    {
+      "page": "quickstart",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/03-boxrzD0QycblXOPzPM5uxQc2qOc.png",
+      "alt": "新用户福利",
+      "local": "/astudio/images/03-boxrzD0QycblXOPzPM5uxQc2qOc.png",
+      "altEn": "New user rewards",
+      "sha256": "f48b3aa07352ad8866fa148c18ad7f4cc6029de6b35c9e224659a374bfe9e7cd"
+    },
+    {
+      "page": "quickstart",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/04-boxrzTyXi6ubDRqMBrkPNuPPzub.png",
+      "alt": "开启第一个任务",
+      "local": "/astudio/images/04-boxrzTyXi6ubDRqMBrkPNuPPzub.png",
+      "altEn": "Start your first task",
+      "sha256": "2344277f2cd0cd687283b922517c56788e1e97f2c83effdba91791ee60c71776"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/05-boxrzmWwKpT0sJ6HBQ1oWiD1kxf.png",
+      "alt": "日常新建任务",
+      "local": "/astudio/images/05-boxrzmWwKpT0sJ6HBQ1oWiD1kxf.png",
+      "altEn": "Create a task in Daily",
+      "sha256": "6b55ddbfd2ba04fb93a7b5e83442127237e40d717d01063a0065aec452629452"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/06-boxrzLATxvIu0Z2j5L6LmQpIazf.png",
+      "alt": "添加参考文件",
+      "local": "/astudio/images/06-boxrzLATxvIu0Z2j5L6LmQpIazf.png",
+      "altEn": "Attach reference files",
+      "sha256": "8784f3b79c4783087b12af73ad153885ab58b89b6de0b6ef4633483ddc017abe"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/07-boxrz7qT3FLToeQlpj8rrbm4wdc.png",
+      "alt": "附件卡片确认",
+      "local": "/astudio/images/07-boxrz7qT3FLToeQlpj8rrbm4wdc.png",
+      "altEn": "Check attachment cards before sending",
+      "sha256": "859f6941c46f27a2d61275597f9db746ab3f6d4ded14cb32bfd82db8d4e1352f"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/08-boxrz5ynUH4jYnJo74Sr483cfuf.png",
+      "alt": "日常任务列表",
+      "local": "/astudio/images/08-boxrz5ynUH4jYnJo74Sr483cfuf.png",
+      "altEn": "Daily task list",
+      "sha256": "648c6ebbcf485ca8cd7bf32edbd8768f3b72e0b8548c80e1e31c5992f2ea7f05"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/09-boxrzcoPkEoDyoOQqAVcHorFyfd.png",
+      "alt": "添加项目",
+      "local": "/astudio/images/09-boxrzcoPkEoDyoOQqAVcHorFyfd.png",
+      "altEn": "Add a project",
+      "sha256": "e217c251e270de1007a6b77ef680c954b2d98bd4a466d6b715a3dbc913f361fd"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/10-boxrz7sWwNzD78a3gQUPsjgy9Ff.png",
+      "alt": "选择本地文件夹",
+      "local": "/astudio/images/10-boxrz7sWwNzD78a3gQUPsjgy9Ff.png",
+      "altEn": "Select the local folder",
+      "sha256": "863238b8fbdbe357b408ba69578e08449ea2bbe2271944af06f021209a7e13d3"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/11-boxrzjSQv23f41FfgztBOw3WeWe.png",
+      "alt": "在项目中新建任务",
+      "local": "/astudio/images/11-boxrzjSQv23f41FfgztBOw3WeWe.png",
+      "altEn": "Start a task inside a project",
+      "sha256": "7bcf6b2ce2884300b48ded33a01954156e3263fc391d5fc0d86d1b22318065c3"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/12-boxrzDRNlD8UmtUBaLmYIx3ms5f.png",
+      "alt": "开启临时任务",
+      "local": "/astudio/images/12-boxrzDRNlD8UmtUBaLmYIx3ms5f.png",
+      "altEn": "Enable a temporary task",
+      "sha256": "f2eaceaddb1c1ab67e899c4759085b04d49d288be2d8114cffd2e5c1c518fd44"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/13-boxrzOSYhGwdynuCGy481QK1rPe.png",
+      "alt": "临时任务提示",
+      "local": "/astudio/images/13-boxrzOSYhGwdynuCGy481QK1rPe.png",
+      "altEn": "Temporary task indicator",
+      "sha256": "acab94675591dc6079edb0b53a9f735c03c6c3d4b7a43d8e35e22da440e7f85a"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/14-boxrzzHJsIvVUXxtHlOQCAAV4fd.png",
+      "alt": "离开临时任务确认",
+      "local": "/astudio/images/14-boxrzzHJsIvVUXxtHlOQCAAV4fd.png",
+      "altEn": "Options when leaving a temporary task",
+      "sha256": "e07d89aceaa5745a61b3b3f1a2177c816d9a7732ea86f57c05db0b068c81d0dd"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/15-boxrzdyJU8j4UAlki24F7vdCG2k.png",
+      "alt": "全局搜索",
+      "local": "/astudio/images/15-boxrzdyJU8j4UAlki24F7vdCG2k.png",
+      "altEn": "Open global search",
+      "sha256": "78f6211ecf955a1936b9a9ce736ca1f73cc417d475fe54021f05fcb3f16c9ed2"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/16-boxrz50HR80pXX5yPdszLh2qumh.png",
+      "alt": "搜索结果与操作",
+      "local": "/astudio/images/16-boxrz50HR80pXX5yPdszLh2qumh.png",
+      "altEn": "Search results and actions",
+      "sha256": "b80b0c754d9a49630129b1b004d4c38b18579f2aaf9f9408b521f5ee45b20fd3"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/17-boxrzsQUakZuAp1ZOQOK1HpzZMh.png",
+      "alt": "快捷新建与设置",
+      "local": "/astudio/images/17-boxrzsQUakZuAp1ZOQOK1HpzZMh.png",
+      "altEn": "Shortcuts for new tasks and settings",
+      "sha256": "2d6bd35a5bdd938b72e972f77454cfae87931fd9a1f5d07a594b55233769c675"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/18-boxrzczeuPViNkacnZPQK1Ccgve.png",
+      "alt": "任务排序入口",
+      "local": "/astudio/images/18-boxrzczeuPViNkacnZPQK1Ccgve.png",
+      "altEn": "Open task sorting",
+      "sha256": "722d490f05c298806000cf5d201013326c6811bc431b878d99423f3984b5c4b5"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/19-boxrzipQotDLSmZLfMDIxPordEb.png",
+      "alt": "独立任务排序",
+      "local": "/astudio/images/19-boxrzipQotDLSmZLfMDIxPordEb.png",
+      "altEn": "Sort independent tasks",
+      "sha256": "af45c5486130c7d7f57983fec8aaf128c1d5fded1cf9db85ea3c687f5cb387d6"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/20-boxrzD67ME8jWJkkUYNdHwpa3nc.png",
+      "alt": "项目排序",
+      "local": "/astudio/images/20-boxrzD67ME8jWJkkUYNdHwpa3nc.png",
+      "altEn": "Sort projects",
+      "sha256": "5acae5198fcfcb4a0e75d79cc50b16c9772596ae76531bf476ec21241e1896ad"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/21-boxrzibms3ZolPFgYqszWutI05f.png",
+      "alt": "任务置顶与归档",
+      "local": "/astudio/images/21-boxrzibms3ZolPFgYqszWutI05f.png",
+      "altEn": "Pin or archive a task",
+      "sha256": "5f5d2c7abbecd6e2c2ac52ba7da823f9fdc70f455e13c592d86fcea59e56001c"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/22-boxrzXHSTsozGItnPmBcnziSUqZ.png",
+      "alt": "从整个任务创建分支",
+      "local": "/astudio/images/22-boxrzXHSTsozGItnPmBcnziSUqZ.png",
+      "altEn": "Branch from the entire task",
+      "sha256": "92b4dd26d81ce7e1e475327cdeb67ad86a492c8b4b510ddc2c1b42eb86d1270c"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/23-boxrzp4xJjd459vuOt7CTX6IVwb.png",
+      "alt": "从指定消息创建分支",
+      "local": "/astudio/images/23-boxrzp4xJjd459vuOt7CTX6IVwb.png",
+      "altEn": "Branch from a selected message",
+      "sha256": "514f8472831fd61850510ae3993f38f1b00894a6dd3a31d245bc9a5a9b20e948"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/24-boxrzQWQTXIseElNwI8yPSl4K1e.png",
+      "alt": "已归档对话入口",
+      "local": "/astudio/images/24-boxrzQWQTXIseElNwI8yPSl4K1e.png",
+      "altEn": "Open archived conversations",
+      "sha256": "de8033e3bc05680490a5883f6eea5c58a699024d14372636df3e25a891662b30"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/25-boxrzqRKgsWgeLFxkyoTPo38xvg.png",
+      "alt": "已归档对话列表",
+      "local": "/astudio/images/25-boxrzqRKgsWgeLFxkyoTPo38xvg.png",
+      "altEn": "Archived conversations",
+      "sha256": "260d5eedf8f40c1247cc39e2daece7655bc9e91d65f5facd2d89bc761219c87b"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/26-boxrzlDVc1cLaYDnlTtRSTjKgyd.png",
+      "alt": "批量管理已归档对话",
+      "local": "/astudio/images/26-boxrzlDVc1cLaYDnlTtRSTjKgyd.png",
+      "altEn": "Manage multiple archived conversations",
+      "sha256": "41b35d87ac3b52ca94f04be9b50b4da0a4add7f37e837c47cbf7698ed1ce0d6a"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/27-boxrzHwJAYAlHEezSU79v0DLx7g.png",
+      "alt": "开启规划模式",
+      "local": "/astudio/images/27-boxrzHwJAYAlHEezSU79v0DLx7g.png",
+      "altEn": "Enable Plan mode",
+      "sha256": "a797319b0ef1a32a9849200e7c5910785d6c22de11b0355921730fea4df74610"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/28-boxrzy6J5DtDfE9waFvaYfHKqUc.png",
+      "alt": "规划模式提问确认",
+      "local": "/astudio/images/28-boxrzy6J5DtDfE9waFvaYfHKqUc.png",
+      "altEn": "Answer planning questions",
+      "sha256": "febd4f4f03a5f9a542648a2be8b1429b1cf0ca87558d207ec8dd3f64deb1da9d"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/29-boxrzQla1bcA4Hl5jazTHADsy2d.png",
+      "alt": "查看计划并开始实现",
+      "local": "/astudio/images/29-boxrzQla1bcA4Hl5jazTHADsy2d.png",
+      "altEn": "Review the plan and start implementation",
+      "sha256": "17af4bf7c56cddd53021c7ad89b5c453b52e455b53acf6242b10184d0a7b275c"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/30-boxrzdqzyBwlPklwzwWsxKrKrVd.png",
+      "alt": "任务检查器进度",
+      "local": "/astudio/images/30-boxrzdqzyBwlPklwzwWsxKrKrVd.png",
+      "altEn": "Follow progress in the task inspector",
+      "sha256": "e3b9f1dcb7b97d9af3fe233dad2b2f8c2650d807148f625f984d1c1124389e79"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/31-boxrzJw3YyYataa8XBjsaGlTdSg.png",
+      "alt": "开启目标模式",
+      "local": "/astudio/images/31-boxrzJw3YyYataa8XBjsaGlTdSg.png",
+      "altEn": "Enable Goal mode",
+      "sha256": "04955bb066bfa3cd28b98aac47c56d4ca82c5ea95c2690bfa7236e796823e4ed"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/32-boxrzOi09nTzan5KlwD67HlkQnb.png",
+      "alt": "目标模式执行进度",
+      "local": "/astudio/images/32-boxrzOi09nTzan5KlwD67HlkQnb.png",
+      "altEn": "Track an active goal",
+      "sha256": "94626569eb68f8f529e177568067544bbda4053a84be5745505390911f2ebbf0"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/33-boxrzozdgDPQ1J0ex6UHRDmbPRf.png",
+      "alt": "点击麦克风开始语音输入",
+      "local": "/astudio/images/33-boxrzozdgDPQ1J0ex6UHRDmbPRf.png",
+      "altEn": "Start dictation with the microphone",
+      "sha256": "6c77c16ceb94d79c28f5a78cce519672f2387034ad3f77f0696fd521fa0debb3"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/34-boxrzEvdTFjnycxRLxH1cfNkoTb.png",
+      "alt": "语音实时识别中",
+      "local": "/astudio/images/34-boxrzEvdTFjnycxRLxH1cfNkoTb.png",
+      "altEn": "Live transcription",
+      "sha256": "b951dd0602b837bf39847c01d56861e4bf930bfa54fd7145bc054ce80b303ef4"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/35-boxrz7pzyQJX1uC955ZMIxG8RPc.png",
+      "alt": "语音识别结果整理",
+      "local": "/astudio/images/35-boxrz7pzyQJX1uC955ZMIxG8RPc.png",
+      "altEn": "Review the cleaned transcript",
+      "sha256": "5518454baaf40e1947d1547527eff16d6709070f02f06ab4707fb42eb464ef12"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/36-boxrz9RaEXcGddTTvIeIqrW1zqd.png",
+      "alt": "语音输入设置",
+      "local": "/astudio/images/36-boxrz9RaEXcGddTTvIeIqrW1zqd.png",
+      "altEn": "Voice input settings",
+      "sha256": "ba7761195ee7d3ed0e11cf6907ec42e4de21cbb687e6c90350352b9d91139470"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/37-boxrzJCzdoeLRZ3fpKX6mUOu7nd.png",
+      "alt": "个人词典设置",
+      "local": "/astudio/images/37-boxrzJCzdoeLRZ3fpKX6mUOu7nd.png",
+      "altEn": "Personal dictionary",
+      "sha256": "20b2dfb7e22c19b52f8b29d8702846661f449724c9fb04a19c7eb0bdb5ea8d27"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/38-boxrzQcMfOYl8rNbHiuzDadI7MV.png",
+      "alt": "最近识别记录",
+      "local": "/astudio/images/38-boxrzQcMfOYl8rNbHiuzDadI7MV.png",
+      "altEn": "Recent transcriptions",
+      "sha256": "d6db97369ff5a953930cc9729f157d53e59946727598ff0438a5262d8af06153"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/39-boxrzsKJp3P1wwvxgTA69FqLh5g.png",
+      "alt": "语音键盘快捷键设置",
+      "local": "/astudio/images/39-boxrzsKJp3P1wwvxgTA69FqLh5g.png",
+      "altEn": "Voice keyboard shortcuts",
+      "sha256": "3bf26642e4272b4d1749d4a6dadff6e9de0d8a5dbe09aedb410f50ad41681068"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/40-boxrzJm9mSXH6C9yyZs8xNwuVBh.png",
+      "alt": "模型选择器",
+      "local": "/astudio/images/40-boxrzJm9mSXH6C9yyZs8xNwuVBh.png",
+      "altEn": "Select a model",
+      "sha256": "e25666de8160bf86e80c652322c062a2398e461ed3dab716f76d8be06b06e25b"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/41-boxrzHqsDwqabXxmbR9WkXGsb5R.png",
+      "alt": "本地模型设备检测",
+      "local": "/astudio/images/41-boxrzHqsDwqabXxmbR9WkXGsb5R.png",
+      "altEn": "Check hardware for a local model",
+      "sha256": "e50bd8feee3eb87404d44493130df62008769eae7d9ec428404d6aba3513063f"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/42-boxrz1zkb4cjz0478eOk4slOQPc.png",
+      "alt": "对话框权限策略切换",
+      "local": "/astudio/images/42-boxrz1zkb4cjz0478eOk4slOQPc.png",
+      "altEn": "Switch permissions for a conversation",
+      "sha256": "f9e0c47ac7292547d99fbda96b06a9e20e8f2d61703b5fa1b17a1802a8b029f2"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/43-boxrzunk928UKEEKmJmUn8dACte.png",
+      "alt": "设置中的默认权限策略",
+      "local": "/astudio/images/43-boxrzunk928UKEEKmJmUn8dACte.png",
+      "altEn": "Set the default permission policy",
+      "sha256": "a003922f0df6cb208baaa8f7edf239997f2fc2d101e0e37a62c5ced99ee728c4"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/44-boxrzKU6WtDRuGkxA3t1Zzhdbyg.png",
+      "alt": "运行行为网络代理设置",
+      "local": "/astudio/images/44-boxrzKU6WtDRuGkxA3t1Zzhdbyg.png",
+      "altEn": "Network proxy in runtime settings",
+      "sha256": "b821666235fa86aafd8fb090ca3d67e2fe54d16e55206a74d6894492b7eebee6"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/45-boxrzWTtDphNCwXoDyHumnR5VGc.png",
+      "alt": "网络代理配置窗口",
+      "local": "/astudio/images/45-boxrzWTtDphNCwXoDyHumnR5VGc.png",
+      "altEn": "Enter proxy details",
+      "sha256": "a5e9666e640b2f39eddeed84f914a98947da7621c4bfa0a696afb0e815d97cd8"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/46-boxrzbWc4YyrTcs67cAPHtkuR3z.png",
+      "alt": "网络代理连接测试",
+      "local": "/astudio/images/46-boxrzbWc4YyrTcs67cAPHtkuR3z.png",
+      "altEn": "Check the proxy connection",
+      "sha256": "3bcdae6027fefcbb0956f62bd3df16bb09b50a553f5cb9721584f95e71444a31"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/47-boxrzG5q0fGInGq3eYCZNYo5JQf.png",
+      "alt": "侧边面板打开和切换工具",
+      "local": "/astudio/images/47-boxrzG5q0fGInGq3eYCZNYo5JQf.png",
+      "altEn": "Switch tools in the side panel",
+      "sha256": "4d666fc3c0da9717ed0f615918529f1fb96e43fe2857c94d468dc0dcf199914e"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/48-boxrzsLpeAtHdxzZ29D3POnwGFe.png",
+      "alt": "直接编辑文本与 Markdown",
+      "local": "/astudio/images/48-boxrzsLpeAtHdxzZ29D3POnwGFe.png",
+      "altEn": "Edit text and Markdown files",
+      "sha256": "a562d8280819acda3752018d7f57c5bac4cab4cc48cebc015d2b011fde7e1ebe"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/49-boxrzDlYxeT8128keQK6CuOXlFh.png",
+      "alt": "行内评论",
+      "local": "/astudio/images/49-boxrzDlYxeT8128keQK6CuOXlFh.png",
+      "altEn": "Add an inline comment",
+      "sha256": "94bb9a68c1e5ba4e2fff02c974636f87561595027f38a1554dc7e0f306a78b49"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/50-boxrzsBWsOf5WC2QPhVbM0iYsZc.png",
+      "alt": "引用选中文本加入聊天",
+      "local": "/astudio/images/50-boxrzsBWsOf5WC2QPhVbM0iYsZc.png",
+      "altEn": "Send selected text to chat",
+      "sha256": "72aaf23207ed7423e0a3f3105a2714c03f8ab925c8f58d68388698f3ad88ad95"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/51-boxrzZvLFT2SualxazglbwPC9xL.png",
+      "alt": "查看版本历史",
+      "local": "/astudio/images/51-boxrzZvLFT2SualxazglbwPC9xL.png",
+      "altEn": "Compare saved versions",
+      "sha256": "66648d48c7aa910ba968bc2216c119ecf2aefd620b99a64ebc1956d19a737822"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/52-boxrzQbVD8TCCbLEepTgS62CNJh.png",
+      "alt": "Office 文档 AI 批注",
+      "local": "/astudio/images/52-boxrzQbVD8TCCbLEepTgS62CNJh.png",
+      "altEn": "AI comments in Office documents",
+      "sha256": "44192accb8a904de703c48c5731deb6daad30af62e6a65294d14576c22d0339b"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/53-boxrzu75xe37QmOZxQmYCQ4e6pc.png",
+      "alt": "H5 网页点选元素修改",
+      "local": "/astudio/images/53-boxrzu75xe37QmOZxQmYCQ4e6pc.png",
+      "altEn": "Select a web page element for revision",
+      "sha256": "a20482375ef6520bae44b68fe4180b47385e4b0ae397b9711e0c3f1f0e973ab6"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/54-boxrzWZz2hRqodY9ah5Dtyb2hNb.png",
+      "alt": "分享成果入口",
+      "local": "/astudio/images/54-boxrzWZz2hRqodY9ah5Dtyb2hNb.png",
+      "altEn": "Open sharing options",
+      "sha256": "e8466700f247313394959dcb69781813b6320a8bdc02828be6cc8df0ea659b57"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/55-boxrzMX8poPRqMv21OMjOiCuzsb.png",
+      "alt": "自动化入口",
+      "local": "/astudio/images/55-boxrzMX8poPRqMv21OMjOiCuzsb.png",
+      "altEn": "Open Automation",
+      "sha256": "f2867a1144b0b9cf95f5ba9f483e20a725d782cc38358e211b9612d674181e84"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/56-boxrz2oDuuO5tHKvQ0RXKQakwl2.png",
+      "alt": "新建自动化配置",
+      "local": "/astudio/images/56-boxrz2oDuuO5tHKvQ0RXKQakwl2.png",
+      "altEn": "Configure a scheduled task",
+      "sha256": "b2508af9b389b4760f8042f8e9d1beccc5b20ee9931adca9b218399085c9db5a"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/57-boxrzLksPfRsriEJrdESeBiS0ig.png",
+      "alt": "通过对话创建自动化草稿",
+      "local": "/astudio/images/57-boxrzLksPfRsriEJrdESeBiS0ig.png",
+      "altEn": "Review a schedule drafted in chat",
+      "sha256": "471e4d9585f3dd69f7104f8a4a7b5a05844f67bfe13a209f01cb3cdb1ebde89b"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/58-boxrzgLsJAb3LYBz2KMxUqwF0Qb.png",
+      "alt": "插件中心市场与添加入口",
+      "local": "/astudio/images/58-boxrzgLsJAb3LYBz2KMxUqwF0Qb.png",
+      "altEn": "Marketplace and plugin installation",
+      "sha256": "66621fd84052b1572e1a43948fe19a842617cecd3f9b6b4e7f1f70f5f05879cc"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/59-boxrzwSTqjFwqxt4kZxK3PehIuh.png",
+      "alt": "任务中通过 @ 调用插件",
+      "local": "/astudio/images/59-boxrzwSTqjFwqxt4kZxK3PehIuh.png",
+      "altEn": "Choose a plugin with @",
+      "sha256": "650c7539ae2b3a5bfd4af28519eafa13c76fbcbf65259f803383c9548be66af8"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/60-boxrzW11qVM6sHjwSEBiKIa9rDb.png",
+      "alt": "管理已安装插件",
+      "local": "/astudio/images/60-boxrzW11qVM6sHjwSEBiKIa9rDb.png",
+      "altEn": "Manage installed plugins",
+      "sha256": "9648a61c1341c54336e82be34d0e16fab88f5f1ac876a0cb828cc25a9d193817"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/61-boxrzOjoUy858gOB53erw8eWH9i.png",
+      "alt": "金融工作台入口",
+      "local": "/astudio/images/61-boxrzOjoUy858gOB53erw8eWH9i.png",
+      "altEn": "Open the financial workspace",
+      "sha256": "24df84b049121126baf1f6a58442364a502589f580e5211bb7eb6f58640694d4"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/62-boxrzJ2nG1lhdCE9wCyGGx3jMNd.png",
+      "alt": "金融工作台行情与分析",
+      "local": "/astudio/images/62-boxrzJ2nG1lhdCE9wCyGGx3jMNd.png",
+      "altEn": "Market data and analysis",
+      "sha256": "abe9f68523f94a176d6d4231b77f51905538fa7b7ad1b2defa68dfe7c1ac989e"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/63-boxrzGwJKXmszvFgzKUUtCTbRTc.png",
+      "alt": "侧栏金融工作台开关",
+      "local": "/astudio/images/63-boxrzGwJKXmszvFgzKUUtCTbRTc.png",
+      "altEn": "Toggle Finance in the sidebar",
+      "sha256": "2378f78c08f6f8a3d4c6f428cde2f0a4093281ea5366d805cafe36090146cd9f"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/64-boxrzCMUl3zz3eOPgt31yYYCInd.png",
+      "alt": "记忆设置界面",
+      "local": "/astudio/images/64-boxrzCMUl3zz3eOPgt31yYYCInd.png",
+      "altEn": "Memory settings",
+      "sha256": "899464a2bfc961c00d5f7d5e825eae79e612909c9a0385c733c998eae7c18038"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/65-boxrz3cDHvcrSYGmsczeFS6pfId.png",
+      "alt": "数据导入设置入口",
+      "local": "/astudio/images/65-boxrz3cDHvcrSYGmsczeFS6pfId.png",
+      "altEn": "Open Data Import",
+      "sha256": "6835b020c10b521e2b93fcbeaed93ff2cc9db9e161ccc16e65fe33d475f21171"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/66-boxrzsYNEl84RSIHhzccPBnPLyf.png",
+      "alt": "选择导入数据范围",
+      "local": "/astudio/images/66-boxrzsYNEl84RSIHhzccPBnPLyf.png",
+      "altEn": "Choose which data to import",
+      "sha256": "ac75fdd03d28140a430c051bb6c04127fa177966db6d8a848ec718ff4a6874c9"
+    },
+    {
+      "page": "features",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/67-boxrziDa0xHS7zg0Kc2Dn3TsJkf.png",
+      "alt": "从 DeepSeek 网页端导入",
+      "local": "/astudio/images/67-boxrziDa0xHS7zg0Kc2Dn3TsJkf.png",
+      "altEn": "Import DeepSeek web conversations",
+      "sha256": "0ed3b4404ded21e89fd0ff5ff6fd2bd945722eccc47513831874de4990f2565d"
+    },
     {
       "page": "cases",
       "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/cases/clean/case1_apple_cover_toc.png",
@@ -130,436 +682,84 @@
       "sha256": "69be1870fe9bb8ba0f168ead56acabbf907c3b99844570f2010694eb5b1d15de"
     },
     {
-      "page": "faq",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-57-UMikYg.png",
-      "alt": "提交建议反馈",
-      "local": "/astudio/images/guide-img-57-UMikYg.png",
-      "altEn": "Submit feedback",
-      "sha256": "35ce42fe0d213c92afaa07382669772f6b65fc20be9e21c117a94277b1be4248"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-03-yhme0Y.png",
-      "alt": "新建日常任务",
-      "local": "/astudio/images/guide-img-03-yhme0Y.png",
-      "altEn": "Create a daily task",
-      "sha256": "88be39f907d0df478d8f9a44bd34d0a9e79316d4536c56bd9cc10f171fb3022e"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-04-Js8Aub.png",
-      "alt": "添加附件与描述需求",
-      "local": "/astudio/images/guide-img-04-Js8Aub.png",
-      "altEn": "Attach files and describe the task",
-      "sha256": "50c644eee9ac764098274ada27a0b262be0430fa6abe57652d60c90dccc5e95e"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-05-TyLOgg.png",
-      "alt": "文件拖拽输入",
-      "local": "/astudio/images/guide-img-05-TyLOgg.png",
-      "altEn": "Drag files into a conversation",
-      "sha256": "4024c43b24dde3ff8624a10bec5762ee39849607abd3b93470bb52bd219f32eb"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-06-ZIGwcb.png",
-      "alt": "任务列表展示",
-      "local": "/astudio/images/guide-img-06-ZIGwcb.png",
-      "altEn": "Find a task in the list",
-      "sha256": "ba77935fadac70c6d4ec738f45b8be8273b0119adb25d56449fa4ad4d5510cec"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-07-AQvvZe.png",
-      "alt": "添加项目",
-      "local": "/astudio/images/guide-img-07-AQvvZe.png",
-      "altEn": "Add a project",
-      "sha256": "776fb4393e5aeaf13db06bc1dd386a337774528ba13c495165b6cbb2f25fff27"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-08-LqfQzh.png",
-      "alt": "选择项目路径",
-      "local": "/astudio/images/guide-img-08-LqfQzh.png",
-      "altEn": "Select the project folder",
-      "sha256": "300aa306159ba78c7c3d4e3e3414c3d7104afa0d411b8afc233a88ceb1a89222"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-09-p7gLWg.png",
-      "alt": "在项目中新建任务",
-      "local": "/astudio/images/guide-img-09-p7gLWg.png",
-      "altEn": "Start a task in a project",
-      "sha256": "8da636bf916a37aaa573184f2492de6ffedfed4149ddf678a878b07d44c7407c"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-10-jo87Qb.png",
-      "alt": "日常新建",
-      "local": "/astudio/images/guide-img-10-jo87Qb.png",
-      "altEn": "Create a task from Daily",
-      "sha256": "94055c989107803c4b2333788f7b5103107e3277d74057986fde684f21929a98"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-11-nDvulf.png",
-      "alt": "独立任务新建",
-      "local": "/astudio/images/guide-img-11-nDvulf.png",
-      "altEn": "Create an independent task",
-      "sha256": "cd611c68f33c7a181d642d6686e3774f7166b408e4ac6ec06db42d1886074369"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-12-unqMyc.png",
-      "alt": "搜索弹窗新建空白",
-      "local": "/astudio/images/guide-img-12-unqMyc.png",
-      "altEn": "Create a blank task from Search",
-      "sha256": "f3d910fd94b7a0413cf947f8938991bcb63afa790d834500953616f87979f255"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-13-HGZ7Gd.png",
-      "alt": "项目内新建任务",
-      "local": "/astudio/images/guide-img-13-HGZ7Gd.png",
-      "altEn": "Create a project task",
-      "sha256": "b03afc287a53a69bd3eeaacd72aa611e859185ada076f616c883b4df484df70e"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-14-KSgTJh.png",
-      "alt": "项目视图新建",
-      "local": "/astudio/images/guide-img-14-KSgTJh.png",
-      "altEn": "Start from the project view",
-      "sha256": "f87b49c88b6bd120dd14ee13df80c49b2ecd6d61addd31406d828df50c4063b3"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-15-tOJjof.png",
-      "alt": "项目上下文新建",
-      "local": "/astudio/images/guide-img-15-tOJjof.png",
-      "altEn": "Check the current project context",
-      "sha256": "81ff7297d7c714ac030d9ef91885987dd71e141d8f7bcf5e50829d8e40e33cd0"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-16-A7GZBf.png",
-      "alt": "全局搜索界面",
-      "local": "/astudio/images/guide-img-16-A7GZBf.png",
-      "altEn": "Global search",
-      "sha256": "7e00cc609d48a79423f8fa336bc7521250d8683dd1bfae67017c3611dc240b46"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-17-X1sLcc.png",
-      "alt": "搜索功能指引",
-      "local": "/astudio/images/guide-img-17-X1sLcc.png",
-      "altEn": "Search shortcuts and actions",
-      "sha256": "dcd26fbecd7796eea31809dcdd27c5712d6cae2c5b2c35a5df73d442b773361e"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-18-Z72Cod.png",
-      "alt": "任务列表排序",
-      "local": "/astudio/images/guide-img-18-Z72Cod.png",
-      "altEn": "Sort the task list",
-      "sha256": "13d6e87745af389cda3bd01bac5cca33615e0fb49a0d8d1e63f95476bcc6e9f9"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-19-2T4umh.png",
-      "alt": "排序操作详情",
-      "local": "/astudio/images/guide-img-19-2T4umh.png",
-      "altEn": "Choose a task ordering",
-      "sha256": "bfefe85d901c3af92fe42ad9ebeaae953f748b85666a8d04a79b7c5aa0c41cbf"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-20-eo0Bvd.png",
-      "alt": "项目排序管理",
-      "local": "/astudio/images/guide-img-20-eo0Bvd.png",
-      "altEn": "Sort projects",
-      "sha256": "89de462f17833dd28ba1fa387a37ac830a9fb5761ba23070e8d65dc3b0f3da64"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-21-284rPu.png",
-      "alt": "任务置顶",
-      "local": "/astudio/images/guide-img-21-284rPu.png",
-      "altEn": "Pin a task",
-      "sha256": "4eee2df5f8b7efb91a688ea94893ab6c44a3f199f607caa00e3adf6058c2642a"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-22-wuXZse.png",
-      "alt": "任务归档",
-      "local": "/astudio/images/guide-img-22-wuXZse.png",
-      "altEn": "Archive a task",
-      "sha256": "6dc9d25f2382c44ac436bf5e45980c5b06f579225004d9eb10312e23201c335d"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-23-LZxfkd.png",
-      "alt": "归档任务列表",
-      "local": "/astudio/images/guide-img-23-LZxfkd.png",
-      "altEn": "Open archived tasks",
-      "sha256": "b005aa87e40cc3d908c1a848bd6df0f7f2c1d4575e2bf7eecb3020c5cf9ba3ae"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-24-ps9Xzd.png",
-      "alt": "恢复与删除操作",
-      "local": "/astudio/images/guide-img-24-ps9Xzd.png",
-      "altEn": "Restore or delete an archived task",
-      "sha256": "99b58c0d265de04224cf094b7c494dc8de9732939df20ab29ca494f91c08e834"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-25-lEzgff.png",
-      "alt": "开启规划模式",
-      "local": "/astudio/images/guide-img-25-lEzgff.png",
-      "altEn": "Enable Plan mode",
-      "sha256": "253c91d6cfc29af239d4157245c620892ae2878ca58ec01a8e59fd1a218043f6"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-26-MwVPze.png",
-      "alt": "分析与提问确认",
-      "local": "/astudio/images/guide-img-26-MwVPze.png",
-      "altEn": "Clarify requirements before execution",
-      "sha256": "5616e5978d7abc708169ee42a01d065ec8449834a5326e8c1a07a7b7b9267cb8"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-27-JKuBsc.png",
-      "alt": "计划审阅",
-      "local": "/astudio/images/guide-img-27-JKuBsc.png",
-      "altEn": "Review the proposed plan",
-      "sha256": "69e0f699a7ea25b60e48251399bf835624ef2b717b4188ed4cb03b78fc1ca44d"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-28-usx7sf.png",
-      "alt": "开始实现计划",
-      "local": "/astudio/images/guide-img-28-usx7sf.png",
-      "altEn": "Start implementing the plan",
-      "sha256": "9e4b42d9e71f92f1ef7e2e19db0626455494003ed849ba58442aa121946f8826"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-29-XIocye.png",
-      "alt": "开启目标模式",
-      "local": "/astudio/images/guide-img-29-XIocye.png",
-      "altEn": "Enable Goal mode",
-      "sha256": "774785a632c8d3bb1e0533386cfbb1073f866a74a01f87623b3247e6a83747ea"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-30-yTTtHb.png",
-      "alt": "目标执行与进度",
-      "local": "/astudio/images/guide-img-30-yTTtHb.png",
-      "altEn": "Track goal execution",
-      "sha256": "5c9ddfa28b65a1b22b469d5b10b4bf1345e536addab29c65546e9106eea6cb20"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-31-Wskfpf.png",
-      "alt": "直接编辑文本",
-      "local": "/astudio/images/guide-img-31-Wskfpf.png",
-      "altEn": "Edit text directly",
-      "sha256": "07391e5dadc533470d0e98730d559dfc8da66e251974645387ed81a2db0ca087"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-32-EMdCtf.png",
-      "alt": "添加行内评论",
-      "local": "/astudio/images/guide-img-32-EMdCtf.png",
-      "altEn": "Add an inline comment",
-      "sha256": "4dc79448d16bf08d3f8c532fbc548a7693ae7dab50b32ed1850b1129f9253e49"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-33-nA1NLe.png",
-      "alt": "引用划选文本",
-      "local": "/astudio/images/guide-img-33-nA1NLe.png",
-      "altEn": "Quote selected text",
-      "sha256": "83027e3683fecc4f8ea6063a5ada4b21939607a15e71b109167af4bba289d47b"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-34-SiYv4c.png",
-      "alt": "版本历史对比",
-      "local": "/astudio/images/guide-img-34-SiYv4c.png",
-      "altEn": "Compare saved versions",
-      "sha256": "37c191b98ad5284886d76c43524b9217000709827eb7407a505d31153c94e06a"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-35-xYf5if.png",
-      "alt": "Markdown源码与预览",
-      "local": "/astudio/images/guide-img-35-xYf5if.png",
-      "altEn": "Markdown source and preview",
-      "sha256": "18eb40f13edc785f8a26840b57bf91357704917f6436ecd89d9234ef54c5550d"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-36-KFnXbe.png",
-      "alt": "点选元素修改",
-      "local": "/astudio/images/guide-img-36-KFnXbe.png",
-      "altEn": "Select a website element for changes",
-      "sha256": "7c482bb3cecc2e7a7650d34f8af669cac12aa12ab07317c7ee1be1f355f1caea"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-37-C1BuFe.png",
-      "alt": "项目工具概览",
-      "local": "/astudio/images/guide-img-37-C1BuFe.png",
-      "altEn": "Project tools",
-      "sha256": "e4e75e364f4b96e0e91b89aabe12010e29f9b18ffb92e78e1f57b78a23ce85eb"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-38-ys3aDg.png",
-      "alt": "权限选择",
-      "local": "/astudio/images/guide-img-38-ys3aDg.png",
-      "altEn": "Choose an approval policy",
-      "sha256": "98b1244d9b49266be3c14c3084676600ef97621879d9255ef2715f9aab6b83fb"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-39-XyNfec.png",
-      "alt": "权限配置详情",
-      "local": "/astudio/images/guide-img-39-XyNfec.png",
-      "altEn": "Configure permissions",
-      "sha256": "2ba5f976ed190fa4d6071f0946ddbe44afd119e958d149801f747d8f415d2e98"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-40-voTarf.png",
-      "alt": "自动化列表",
-      "local": "/astudio/images/guide-img-40-voTarf.png",
-      "altEn": "View automations",
-      "sha256": "7ead7e1ec85214fea125c825af088318ac1f1043bb720dc211bd8d91f7733d0b"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-41-5Pp1Mf.png",
-      "alt": "新建自动化配置",
-      "local": "/astudio/images/guide-img-41-5Pp1Mf.png",
-      "altEn": "Configure a new automation",
-      "sha256": "91670dd241bac5b666cf00d536d035f6601a33d8c4a5c9816d10a0de48b21292"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-42-n0wXPe.png",
-      "alt": "自动化规则确认",
-      "local": "/astudio/images/guide-img-42-n0wXPe.png",
-      "altEn": "Confirm automation rules",
-      "sha256": "08397fb5dfa9be747b256f0b92f90e27139a8f0862ad773259b1b31a5b317a7a"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-43-fZ75ph.png",
-      "alt": "插件市场",
-      "local": "/astudio/images/guide-img-43-fZ75ph.png",
-      "altEn": "Discover plugins",
-      "sha256": "225ff627ecd6377e62128fc89da6e5d8110e13cda48c0a5cf793c7aa3f9ec40b"
-    },
-    {
-      "page": "features",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-44-5spzxe.png",
-      "alt": "插件管理",
-      "local": "/astudio/images/guide-img-44-5spzxe.png",
-      "altEn": "Manage installed plugins",
-      "sha256": "0b690273493dc95a7c0baf701421a667592c223c5d96ce42b4f14a975627e169"
-    },
-    {
-      "page": "intro",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-58-dMj2Xf.png",
-      "alt": "扫码加入AStudio微信交流群",
-      "local": "/astudio/images/guide-img-58-dMj2Xf.png",
-      "altEn": "Join the AStudio WeChat community",
-      "sha256": "3d7b7cb381bb74d7d277f960ce7ed9b2e81b161e1a0d7b58ef0a6d2496382187"
-    },
-    {
-      "page": "intro",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/feishu-group-qr-20260902.png",
-      "alt": "扫码加入AStudio飞书交流群",
-      "local": "/astudio/images/feishu-group-qr-20260902.png",
-      "altEn": "Join the AStudio Feishu community",
-      "sha256": "ed13a001f009a0f5147ddcf8b2610e4a3596712023879f473931e282cc3049ec"
-    },
-    {
-      "page": "quickstart",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-01-RhqrKG.png",
-      "alt": "新用户福利",
-      "local": "/astudio/images/guide-img-01-RhqrKG.png",
-      "altEn": "New-user benefits",
-      "sha256": "31225649ea1a1f5e3280d37a30e62d5669107f8d45ba3498275a7ba782381c4a"
-    },
-    {
-      "page": "quickstart",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-02-mXA0XE.png",
-      "alt": "工作界面布局",
-      "local": "/astudio/images/guide-img-02-mXA0XE.png",
-      "altEn": "Workspace layout",
-      "sha256": "f03607400fb3f7a75c9747aa2f5b440ac144f48bc604ab91e41fb4c8462cbe0d"
+      "page": "cases",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/cases/personal-website-preview.png",
+      "alt": "AI Agent Skill 发现个人网站成品预览",
+      "local": "/astudio/images/personal-website-preview.png",
+      "altEn": "Preview of the agent skill directory",
+      "sha256": "d76dfc63246699ad709be7288cf99c962ebe9b5ad51a9e7b2f3f2dee1abca3e4"
     },
     {
       "page": "tips",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-50-CFRtag.png",
-      "alt": "理清需求对话示意",
-      "local": "/astudio/images/guide-img-50-CFRtag.png",
-      "altEn": "Clarify a task through conversation",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/73-boxrz1iLfhs21EcqPwqWj6F5I6d.png",
+      "alt": "想法还不清楚时，先聊明白再开始",
+      "local": "/astudio/images/73-boxrz1iLfhs21EcqPwqWj6F5I6d.png",
+      "altEn": "Clarify the brief before starting",
       "sha256": "4086d92e3f82b9c9c5cbcc74418d3b65647753ea53242550b51a918cbb2b3661"
     },
     {
       "page": "tips",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-51-DFdRFb.png",
-      "alt": "提供参考资料",
-      "local": "/astudio/images/guide-img-51-DFdRFb.png",
-      "altEn": "Provide reference material",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/74-boxrzcjKe53EKSF3wKYArPDeZqc.png",
+      "alt": "有参考，就直接给 AStudio 看",
+      "local": "/astudio/images/74-boxrzcjKe53EKSF3wKYArPDeZqc.png",
+      "altEn": "Provide a concrete reference",
       "sha256": "17da74ce362e69813e16493e42621c94b133405cb16d24e8d6fce860a41701d9"
     },
     {
       "page": "tips",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-52-lMxxh7.png",
-      "alt": "规划模式计划确认",
-      "local": "/astudio/images/guide-img-52-lMxxh7.png",
-      "altEn": "Review a plan before changes",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/75-boxrzUgGga8pZNsS5tdjKektdkg.png",
+      "alt": "改动范围大时，先看计划再执行",
+      "local": "/astudio/images/75-boxrzUgGga8pZNsS5tdjKektdkg.png",
+      "altEn": "Review a plan before large edits",
       "sha256": "d2fbaa1b7df48665c4250e56348950e41f0ebc65fe395641104a61b55af7c6d4"
     },
     {
       "page": "tips",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-53-MXabZc.png",
-      "alt": "点选修改与效果反馈",
-      "local": "/astudio/images/guide-img-53-MXabZc.png",
-      "altEn": "Give targeted feedback",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/76-boxrzU1KHjjYtqELqoG9qxql8cc.png",
+      "alt": "从初版开始，边看边改",
+      "local": "/astudio/images/76-boxrzU1KHjjYtqELqoG9qxql8cc.png",
+      "altEn": "Give feedback on a first draft",
       "sha256": "ab72c810e0a94e5aeb25b06b87b4b5d2cbaa138278836780b7743a902e0c98bd"
     },
     {
       "page": "tips",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-54-G2mqNf.png",
-      "alt": "整理交接文档",
-      "local": "/astudio/images/guide-img-54-G2mqNf.png",
-      "altEn": "Create a handover document",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/77-boxrzt4K5iw4hCLcPeev7YF7nKe.png",
+      "alt": "对话变长时，先整理一份交接文档",
+      "local": "/astudio/images/77-boxrzt4K5iw4hCLcPeev7YF7nKe.png",
+      "altEn": "Hand over a long conversation",
       "sha256": "c9e5bd0e4601354bda63bf473fa7ae5965bb9cf0af28f41d334d36e48add79d2"
     },
     {
       "page": "tips",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-55-B7o4nc.png",
-      "alt": "自动化任务运行检查",
-      "local": "/astudio/images/guide-img-55-B7o4nc.png",
-      "altEn": "Test an automation manually",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/78-boxrzEkEizt3HmbeJYWjQRkGrHd.png",
+      "alt": "自动化创建后，先手动运行一次",
+      "local": "/astudio/images/78-boxrzEkEizt3HmbeJYWjQRkGrHd.png",
+      "altEn": "Run a scheduled task manually",
       "sha256": "9011cc84bece40f387ae0db2d1c35d53fee03bbdfd71e0862781c27b571b64b8"
     },
     {
       "page": "tips",
-      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/guide-img-56-52tiYb.png",
-      "alt": "沉淀个人技能",
-      "local": "/astudio/images/guide-img-56-52tiYb.png",
-      "altEn": "Capture a reusable personal skill",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/79-boxrzKUWC6fLVn7NHhSMipWIorb.png",
+      "alt": "把踩过的坑，沉淀成个人技能",
+      "local": "/astudio/images/79-boxrzKUWC6fLVn7NHhSMipWIorb.png",
+      "altEn": "Turn lessons into a personal skill",
       "sha256": "4cd75141e20f9d549ed747746ec377f031041886a7591aac6ede48a621cc427d"
+    },
+    {
+      "page": "pricing",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/80-boxrzei4mefNp6yIVNMrDoFC6Wg.png",
+      "alt": "查看套餐和积分",
+      "local": "/astudio/images/80-boxrzei4mefNp6yIVNMrDoFC6Wg.png",
+      "altEn": "Check your plan and point balances",
+      "sha256": "6a84aad52f0d51edc749849edd3f40b2811e21c81b5255bce1b7f3c1cf09b8b6"
+    },
+    {
+      "page": "faq",
+      "url": "https://agent.xfyun.cn/studio-guide/astudio-guide/v375/81-boxrzi8bGknGCBIW4BsGexRLo7g.png",
+      "alt": "提交有效反馈",
+      "local": "/astudio/images/81-boxrzi8bGknGCBIW4BsGexRLo7g.png",
+      "altEn": "Submit a reproducible issue report",
+      "sha256": "1065504d7e8aab4779dff75cbc8267467eab63d2306765175425840b58c9ae8f"
     }
   ],
   "brands": [

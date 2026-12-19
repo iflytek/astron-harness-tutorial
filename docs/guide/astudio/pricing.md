@@ -1,12 +1,27 @@
 # AStudio 套餐与积分
 
-> 来源：[AStudio 官方文档](https://agent.xfyun.cn/studio-guide/pricing) · 核对日期：2026-10-26。功能与可用性可能调整，请以官方当前页面为准。
+> 来源：[AStudio 官方文档](https://agent.xfyun.cn/studio-guide/pricing) · 核对日期：2026-12-19。功能与可用性可能调整，请以官方当前页面为准。
 
 ## 套餐如何选择
 
 官方提供体验版、标准版与高级版。它们的月度积分、每日登录奖励、加购折扣和资源权益不同；单月购买、连续包月与连续包年的价格也不同。
 
 请在[官方价格页](https://agent.xfyun.cn/studio-guide/pricing)对照当前套餐表，并在付款页确认金额、周期及优惠条件。本教程不把限时促销价作为长期承诺。
+
+## 核对余额和扣费
+
+进入“设置 → 订阅和积分”，在当前套餐旁兑换活动码。查看“当前可用”时分开看两类余额。通用积分可支付模型和收费插件，星火专属积分只用于星火模型。即使星火专属积分还有余额，收费插件也需要足够的通用积分。
+
+<div class="guide-shots">
+
+<figure>
+<img src="/astudio/images/80-boxrzei4mefNp6yIVNMrDoFC6Wg.png" alt="查看套餐和积分" loading="lazy" />
+<figcaption>查看套餐和积分</figcaption>
+</figure>
+
+</div>
+
+从“明细 → 积分消耗记录”按时间核对每笔费用。本地推理免模型积分，收费工具、记忆导入和整理可能产生扣费。需要发票时，在“账单与发票”找到已支付订单，复制订单号并选择“开具发票”。
 
 ## 积分有效期
 
