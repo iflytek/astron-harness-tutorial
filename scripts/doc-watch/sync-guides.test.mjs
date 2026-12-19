@@ -70,12 +70,36 @@ test('the probe uses the selected Moark model even when OpenAI is configured', a
   assert.equal(fetch.mock.callCount(), 1);
 });
 
+test('retries a truncated Moark draft once with the complete input and validates the replacement', async t => {
+  const payloads = [];
+  t.mock.method(globalThis, 'fetch', async (url, options) => {
+    payloads.push(JSON.parse(options.body));
+    return payloads.length === 1 ? moarkResponse({zh: ['partial']}, 'length') : moarkResponse();
+  });
+  const request = createDraftClient({MOARK_API_KEY: 'backup'});
+  assert.deepEqual(await request(article, change, images), draft);
+  assert.deepEqual(payloads.map(p => p.max_tokens), [8192, 16384]);
+  assert.deepEqual(payloads[1], {...payloads[0], max_tokens: 16384});
+});
+
+test('rejects invalid captions on retry and never retries other finish reasons', async t => {
+  const fetch = t.mock.method(globalThis, 'fetch', async () => moarkResponse(draft, 'length'));
+  const request = createDraftClient({MOARK_API_KEY: 'backup'});
+  fetch.mock.mockImplementationOnce(async () => moarkResponse({...draft, captions: []}), 1);
+  await assert.rejects(request(article, change, images), /incomplete captions/);
+  assert.equal(fetch.mock.callCount(), 2);
+  fetch.mock.mockImplementation(async () => moarkResponse(draft, 'content_filter'));
+  await assert.rejects(request(article, change, images), /incomplete bilingual draft/);
+  assert.equal(fetch.mock.callCount(), 3);
+});
+
 test('reports missing credentials, truncated Moark output and mismatched captions', async t => {
   const missing = createDraftClient({});
   await assert.rejects(missing(article, change, images), /MOARK_API_KEY is required/);
   t.mock.method(globalThis, 'fetch', async () => moarkResponse(draft, 'length'));
   const request = createDraftClient({MOARK_API_KEY: 'backup'});
   await assert.rejects(request(article, change, images), /incomplete bilingual draft \(length\)/);
+  assert.equal(globalThis.fetch.mock.callCount(), 2);
   globalThis.fetch.mock.mockImplementation(async () => moarkResponse({...draft, captions: []}));
   await assert.rejects(request(article, change, images), /incomplete captions/);
   globalThis.fetch.mock.mockImplementation(async () => moarkResponse({...draft, zh: []}));

@@ -87,6 +87,8 @@ node scripts/doc-watch/check-updates.mjs --source astudio --update
 
 专用分支 doc-watch/sync-upstream 在重试时复用同一条开放 PR，GitHub Actions 机器人提交并请求 `DOC_WATCH_REVIEWER` 审阅（默认 dongjiang1989）。随后在该分支运行 CI，确认 PR 检查、审阅请求和提交 SHA，再合并并触发 Pages 部署。受保护分支仍按仓库规则执行。
 
+Moark 首次请求的输出上限为 8192 tokens。仅在返回 `finish_reason=length` 时，使用原始完整输入和 16384 tokens 上限再请求一次。重试仍截断、双语正文缺失或图注数量不符时，停止同步并保留失败记录。
+
 无变化时跳过 PR。采集、模型、构建、审阅设置或检查失败时，查看 Actions 日志和巡检报告。手动选择 `dry_run=true` 只采集并上传报告。选择 `probe_moark=true` 则单独抓取一篇官方指南，用当前 Moark 密钥生成并验证中英文段落和一条图注，工作流仅记录验收结果。
 
 ### 第二层 B：Claude 定时云 agent（备选，消耗 Claude 额度）

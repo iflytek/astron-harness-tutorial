@@ -66,13 +66,21 @@ export function createDraftClient(env = process.env) {
       console.error(`[doc-watch] ${fallbackReason}; switching this run to Moark (${moarkModel})`);
       loggedFallback = true;
     }
-    const response = await request(moarkUrl, moarkKey, {
-      model: moarkModel, max_tokens: 8192, stream: false,
-      messages: [{role: 'system', content: instructions}, {role: 'user', content: input}],
-    });
-    if (!response.ok) throw new Error(`Moark draft request failed (HTTP ${response.status})`);
-    const result = await response.json();
-    const choice = result.choices?.[0];
+    async function generate(maxTokens) {
+      const response = await request(moarkUrl, moarkKey, {
+        model: moarkModel, max_tokens: maxTokens, stream: false,
+        messages: [{role: 'system', content: instructions}, {role: 'user', content: input}],
+      });
+      if (!response.ok) throw new Error(`Moark draft request failed (HTTP ${response.status})`);
+      const result = await response.json();
+      return result.choices?.[0];
+    }
+
+    let choice = await generate(8192);
+    if (choice?.finish_reason === 'length') {
+      console.error('[doc-watch] Moark draft truncated; retrying once with max_tokens=16384');
+      choice = await generate(16384);
+    }
     if (choice?.finish_reason !== 'stop') {
       const reason = choice?.finish_reason === 'length' ? 'length' : 'incomplete';
       throw new Error(`Moark returned an incomplete bilingual draft (${reason})`);
