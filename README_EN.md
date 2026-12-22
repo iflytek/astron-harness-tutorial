@@ -6,7 +6,7 @@
 
 **AStudio → Loomy → AstronClaw.** Learn to turn a task into a useful deliverable, then build an AI workflow around your own work.
 
-[Read the tutorial](https://astronclaw-tutorial.space/en/) · [Start with AStudio](docs/en/guide/astudio/quickstart.md) · [简体中文](README.md)
+[Read the tutorial](https://astronclaw-tutorial.space/en/) · [Start with AStudio](docs/en/guide/astudio/quickstart.md) · [Spark-X2.6-4B case study](#bilingual-docs-with-spark-x26-4b) · [简体中文](README.md)
 
 <p align="center">
   <a href="https://github.com/iflytek/astron-harness-tutorial/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/iflytek/astron-harness-tutorial/deploy.yml?branch=main" alt="Build status"></a>
@@ -44,6 +44,22 @@ Start with a hosted assistant, then connect [skills](docs/en/guide/astronclaw/sk
 The daily watcher checks AStudio, Loomy and AstronClaw. AStudio coverage includes all 15 official guide and agreement pages, plus the image contents. New images and replacements at the same URL are reported for review. See [the watcher guide](scripts/doc-watch/README.md) and [asset sources](docs/public/astudio/README.md).
 
 Screenshots preserve the official Chinese interface; the English version supplies English captions. Images can be enlarged on the tutorial site.
+
+### Bilingual docs with Spark-X2.6-4B
+
+When an upstream agreement changes, the tutorial has two editions to keep in sync. On December 22, 2026, `doc-watch` detected changes on **four upstream pages** and sent the official text to **Spark-X2.6-4B**. The model drafted a Chinese reading guide and translated it into English. The build and checks passed, and one PR shipped updates to **three Chinese pages and three English pages**. [Production run #208](https://github.com/iflytek/astron-harness-tutorial/actions/runs/51020814139) · [Merged PR #108](https://github.com/iflytek/astron-harness-tutorial/pull/108)
+
+[![Published AStudio desktop privacy guide showing the English reading guide drafted with Spark](docs/public/doc-watch/spark-x26-4b-live-en.png)](https://iflytek.github.io/astron-harness-tutorial/en/guide/astudio/agreements/privacy-client.html)
+
+**Try the workflow**
+
+1. Enable `spark-x2.6-4b` on [Astron MaaS](https://maas.xfyun.cn/) and store the API key as the GitHub Actions secret `SPARK_API_KEY`.
+2. The watcher sends the official text and the change record to the Responses API. Agreement guides link to the official text. The workflow verifies source hashes, bilingual drafts and captions before building the site. [Model client](scripts/doc-watch/draft.mjs) · [Responses API reference](https://maas.xfyun.cn/document/guide/3%E3%80%81API%20%E6%8E%A5%E5%8F%A3/3.1%20%E6%98%9F%E7%81%AB%E6%A8%A1%E5%9E%8B%20API/3.1.2%20Responses.html)
+3. When upstream changes are available, run the command below and review the generated diff in the `doc-watch-report` artifact. The publishing workflow uses a GitHub App to open a PR and merges it once the checks pass. [Setup and API example](scripts/doc-watch/README.md#spark-x26-4b-配置与试跑)
+
+```bash
+gh workflow run doc-watch.yml --ref main -f verify_spark=true
+```
 
 ## Local Development
 

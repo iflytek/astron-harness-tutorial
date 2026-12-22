@@ -6,7 +6,7 @@
 
 **AStudio → Loomy → AstronClaw。** 从完成一个任务开始，学习如何交付真实成果，再建立适合自己的 AI 工作流。
 
-[在线阅读](https://astronclaw-tutorial.space/) · [从 AStudio 开始](docs/guide/astudio/quickstart.md) · [English](README_EN.md)
+[在线阅读](https://astronclaw-tutorial.space/) · [从 AStudio 开始](docs/guide/astudio/quickstart.md) · [Spark-X2.6-4B 实战](#spark-x26-4b-双语文档实战) · [English](README_EN.md)
 
 <p align="center">
   <a href="https://github.com/iflytek/astron-harness-tutorial/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/iflytek/astron-harness-tutorial/deploy.yml?branch=main" alt="Build status"></a>
@@ -44,6 +44,22 @@
 每日巡检按 AStudio、Loomy、AstronClaw 检查官方资料。AStudio 覆盖全部 15 个指南与协议页面，并检查图片内容；新增图片和同地址替换图片都会报告，供人工核对。详见[巡检说明](scripts/doc-watch/README.md)与[图片来源清单](docs/public/astudio/README.md)。
 
 截图保留官方中文界面，英文教程附英文图注。教程站支持点击图片放大。
+
+### Spark-X2.6-4B 双语文档实战
+
+上游协议一改，双语教程的两个版本都要跟上。2026 年 12 月 22 日，`doc-watch` 在 **4 个上游页面**发现变更，把官方原文交给 **Spark-X2.6-4B**。模型先起草中文阅读指引，再翻成英文。构建和检查通过后，更新随一个 PR 上线，覆盖 **3 个中文页面和 3 个英文页面**。[生产运行 #208](https://github.com/iflytek/astron-harness-tutorial/actions/runs/51020814139) · [合并记录 #108](https://github.com/iflytek/astron-harness-tutorial/pull/108)
+
+[![已上线的 AStudio 桌面隐私政策教程，显示 Spark 生成的中文阅读指引](docs/public/doc-watch/spark-x26-4b-live-zh.png)](https://iflytek.github.io/astron-harness-tutorial/guide/astudio/agreements/privacy-client.html)
+
+**复用这套流程**
+
+1. 在[星辰 MaaS](https://maas.xfyun.cn/)开通 `spark-x2.6-4b`，把 API Key 存为仓库的 GitHub Actions Secret `SPARK_API_KEY`。
+2. 巡检通过 Responses API 把官方原文和变化记录交给模型。协议页保留官方原文入口，工作流校验来源哈希、双语内容和图注，再构建站点。[模型调用代码](scripts/doc-watch/draft.mjs) · [Responses API 文档](https://maas.xfyun.cn/document/guide/3%E3%80%81API%20%E6%8E%A5%E5%8F%A3/3.1%20%E6%98%9F%E7%81%AB%E6%A8%A1%E5%9E%8B%20API/3.1.2%20Responses.html)
+3. 有上游变更时，用下面的命令生成并验证双语草稿，从 Actions 下载 `doc-watch-report` 查看差异。正式发布使用 GitHub App 提 PR，通过检查后合并。[配置与 API 请求示例](scripts/doc-watch/README.md#spark-x26-4b-配置与试跑)
+
+```bash
+gh workflow run doc-watch.yml --ref main -f verify_spark=true
+```
 
 ## 本地开发与预览
 

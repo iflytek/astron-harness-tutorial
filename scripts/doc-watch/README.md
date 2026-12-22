@@ -28,7 +28,8 @@ AStudio 覆盖 `intro`、`quickstart`、`features`、`cases`、`tips`、`pricing
 scripts/doc-watch/
   lib.mjs               # 共享库：抓取 + HTML 解析助手（零依赖）
   check-updates.mjs     # 抓取 + 对比引擎（退出码 0/1/2）
-  draft-with-openai.mjs # 可选：用 OpenAI 起草新页面+下载配图+联网检索，产出 PR 描述
+  draft.mjs             # 调用 Spark-X2.6-4B 或备用模型并校验草稿
+  sync-guides.mjs       # 验证来源并写入中英文教程
   baseline/             # 基线快照（每源一个 JSON：页面 / 小节 / 图片 / 正文哈希）
     loomy.json
     astronclaw.json
@@ -83,18 +84,42 @@ node scripts/doc-watch/check-updates.mjs --source astudio --update
 
 每天北京时间 09:00，巡检发现正文、页面集合或 AStudio 配图变化时，工作流从同一次完整采集取得差异与候选基线。它根据官方正文生成双语更新，校验来源哈希、图片清单与文件、运行回归测试并构建站点。无需等待人工运行基线更新命令。
 
-仓库 Secret `OPENAI_API_KEY` 用于生成内容，可用 `OPENAI_MODEL` 选择模型。缺少主密钥，或 OpenAI 返回 HTTP 401、402、403 或 429 时，本次运行使用仓库 Secret `MOARK_API_KEY` 调用模力方舟，默认模型为 `GLM-5.2`，可通过 `MOARK_MODEL` 覆盖。两种响应都必须通过中英文段落和图注校验。
+#### Spark-X2.6-4B 配置与试跑
 
-专用分支 doc-watch/sync-upstream 在重试时复用同一条开放 PR，GitHub Actions 机器人提交并请求 `DOC_WATCH_REVIEWER` 审阅（默认 dongjiang1989）。随后在该分支运行 CI，确认 PR 检查、审阅请求和提交 SHA，再合并并触发 Pages 部署。受保护分支仍按仓库规则执行。
+将开通 Spark-X2.6-4B 的星辰 MaaS API Key 保存到 GitHub 仓库的 **Settings → Secrets and variables → Actions**，Secret 名称为 `SPARK_API_KEY`。设置后，工作流优先使用 `spark-x2.6-4b`，通过 Responses API 发起请求，`reasoning.effort` 设为 `none`。无图的协议页先生成中文阅读指引，再把该指引翻译成英文。带图页面要求输出中英文段落和按原序排列的英文图注。[实现](draft.mjs)
 
-Moark 首次请求的输出上限为 8192 tokens。仅在返回 `finish_reason=length` 时，使用原始完整输入和 16384 tokens 上限再请求一次。重试仍截断、双语正文缺失或图注数量不符时，停止同步并保留失败记录。
+下面的请求可以验证独立的模型连接。在当前终端设置 `SPARK_API_KEY` 后执行。
 
-无变化时跳过 PR。采集、模型、构建、审阅设置或检查失败时，查看 Actions 日志和巡检报告。手动选择 `dry_run=true` 只采集并上传报告。选择 `probe_moark=true` 则单独抓取一篇官方指南，用当前 Moark 密钥生成并验证中英文段落和一条图注，工作流仅记录验收结果。
+```bash
+curl --fail-with-body -sS https://maas-api.cn-huabei-1.xf-yun.com/v1/responses \
+  -H "Authorization: Bearer $SPARK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "model": "spark-x2.6-4b",
+    "reasoning": {"effort": "none"},
+    "max_output_tokens": 256,
+    "instructions": "Translate the Chinese paragraph into English. Return only the translation.",
+    "input": "本节介绍如何查找桌面端隐私政策的适用范围与权限说明。"
+  }'
+```
+
+上游有待同步的变更时，手动运行 `gh workflow run doc-watch.yml --ref main -f verify_spark=true`。从本次运行的 `doc-watch-report` 产物中打开 `doc-watch-drafts.diff`，核对生成的中英文草稿。该模式只生成、验证并存档草稿。普通只读巡检使用 `dry_run=true`，只采集和上传报告。
+
+#### 自动发布
+
+正式发布时，`doc-watch/sync-upstream` 复用同一条开放 PR。工作流用 GitHub App 的短期 OIDC 令牌推送分支和创建或更新 PR，并请求 `DOC_WATCH_REVIEWER` 审阅（默认 `dongjiang1989`）。对同一提交的 CI 和巡检测试通过后，工作流按仓库规则合并，触发 Pages 部署并确认关联 Issue 已关闭。仓库变量 `DOC_WATCH_APP_CLIENT_ID` 用于标识 App，OIDC 策略允许 `main` 上的 `schedule` 和 `workflow_dispatch`。手动选择 `verify_app=true` 可检查令牌签发和仓库范围。[工作流](../../.github/workflows/doc-watch.yml) · [OIDC 实测](https://github.com/iflytek/astron-harness-tutorial/actions/runs/51027791947)
+
+无变化时跳过 PR。采集、模型、构建或检查失败时，查看 Actions 日志和巡检报告。
+
+#### 备用模型
+
+未配置 `SPARK_API_KEY` 时，工作流使用 `OPENAI_API_KEY`。OpenAI 密钥缺失或返回 HTTP 401、402、403、429 时，使用 `MOARK_API_KEY`，默认模型为 `GLM-5.2`。相应模型可通过 `OPENAI_MODEL` 和 `MOARK_MODEL` 设置。
+
+Moark 首次请求的输出上限为 8192 tokens。收到 `finish_reason=length` 后，使用同一输入与 16384 tokens 上限重试一次。所有模型的输出都需通过中英文段落和图注校验。手动选择 `probe_moark=true` 可用一篇官方指南验证 Moark 的双语段落和一条图注。
 
 ### 第二层 B：Claude 定时云 agent（备选，消耗 Claude 额度）
 
-如果不想用 OpenAI，也可以用一个每日 Claude routine 完成同样的「联网找新内容 + 抓图 +
-起草 PR」。routine 的提示词如下（可直接用于 `/schedule` 或定时 agent）：
+需要补查巡检范围之外的官方公开资料时，可以用 Claude routine 另外进行「联网找新内容 + 抓图 + 起草 PR」。以下提示词可用于 `/schedule` 或定时 agent。
 
 ```
 每天巡检本仓库的上游文档，发现并补全新内容：
@@ -114,6 +139,4 @@ Moark 首次请求的输出上限为 8192 tokens。仅在返回 `finish_reason=l
    若本次无任何新增，则不创建 PR，仅留一句说明。
 ```
 
-> 说明：联网搜索与「读懂新内容→翻译成双语页面→挑选配图」需要判断力，必须由带联网与
-> 写作能力的 agent 完成；纯 CI 只能做到确定性 diff + 告警。两层配合即可覆盖
-> 「抓取 + 对比 + 配图 + 联网补全」的完整需求。
+巡检工作流负责已登记来源的双语同步。补查发现的新来源可由维护者核对后纳入巡检。
