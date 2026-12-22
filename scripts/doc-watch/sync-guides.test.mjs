@@ -54,11 +54,15 @@ test('uses the configured Spark 4B key and validates the draft before publishing
   fetch.mock.mockImplementation(async () => response(draft, 'incomplete'));
   await assert.rejects(request(article, change, images), /Spark returned an incomplete bilingual draft/);
   fetch.mock.mockImplementation(async (url, options) => {
-    assert.match(JSON.parse(options.body).instructions, /There are no images/);
-    return response({zh: draft.zh, en: draft.en});
+    const payload = JSON.parse(options.body);
+    assert.equal(payload.text, undefined);
+    const isChinese = payload.instructions.startsWith('Summarize');
+    if (isChinese) assert.deepEqual(JSON.parse(payload.input), {article, change, images: []});
+    else assert.equal(payload.input, draft.zh[0]);
+    return Response.json({status: 'completed', output_text: isChinese ? draft.zh[0] : draft.en[0]});
   });
   assert.deepEqual(await request(article, change, []), {...draft, captions: []});
-  assert.equal(fetch.mock.callCount(), 4);
+  assert.equal(fetch.mock.callCount(), 5);
 });
 
 test('keeps OpenAI primary and does not call Moark on a successful draft', async t => {
