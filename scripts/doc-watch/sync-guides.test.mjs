@@ -42,7 +42,9 @@ test('uses the configured Spark 4B key and validates the draft before publishing
     assert.equal(payload.model, 'spark-x2.6-4b');
     assert.equal(payload.max_output_tokens, 4096);
     assert.deepEqual(payload.reasoning, {effort: 'none'});
-    assert.deepEqual(JSON.parse(payload.input[1].content), {article, change, images: ['Export button']});
+    assert.match(payload.instructions, /four short paragraphs per language/);
+    assert.deepEqual(payload.text, {format: {type: 'json_object'}});
+    assert.deepEqual(JSON.parse(payload.input), {article, change, images: ['Export button']});
     return response(draft);
   });
   const request = createDraftClient({SPARK_API_KEY: 'spark', OPENAI_API_KEY: 'primary', MOARK_API_KEY: 'backup'});

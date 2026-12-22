@@ -49,7 +49,9 @@ async function draftWithSpark(key, input, captionCount) {
     max_output_tokens: 4096,
     stream: false,
     reasoning: {effort: 'none'},
-    input: [{role: 'system', content: prompt}, {role: 'user', content: input}],
+    instructions: prompt,
+    input,
+    text: {format: {type: 'json_object'}},
   });
   if (!response.ok) throw new Error('Spark draft request failed (HTTP ' + response.status + ')');
   const result = await response.json();
@@ -60,7 +62,9 @@ async function draftWithSpark(key, input, captionCount) {
       (Number.isInteger(reasoningTokens) ? ' (reasoning: ' + reasoningTokens + ')' : ''));
   }
   if (result.status !== 'completed') throw new Error('Spark returned an incomplete bilingual draft');
-  const output = validateDraft(responseText(result), captionCount, 'Spark');
+  const text = responseText(result) || result.output_text;
+  console.log('[doc-watch] Spark response characters: ' + (typeof text === 'string' ? text.length : 0));
+  const output = validateDraft(text, captionCount, 'Spark');
   if (!/\p{Script=Han}/u.test(output.zh.join(' ')) || !/[a-z]{3,}/i.test(output.en.join(' '))) {
     throw new Error('Spark draft did not return both Chinese and English text');
   }
