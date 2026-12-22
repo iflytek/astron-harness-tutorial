@@ -29,6 +29,27 @@ const moarkResponse = (value = draft, finishReason = 'stop') => Response.json({
   choices: [{finish_reason: finishReason, message: {content: JSON.stringify(value)}}],
 });
 
+test('uses the configured Spark 4B key and validates the draft before publishing', async t => {
+  const fetch = t.mock.method(globalThis, 'fetch', async (url, options) => {
+    assert.equal(url, 'https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions');
+    assert.equal(options.headers.Authorization, 'Bearer spark');
+    assert.equal(options.redirect, 'error');
+    const payload = JSON.parse(options.body);
+    assert.equal(payload.model, 'spark-x2.6-4b');
+    assert.equal(payload.max_completion_tokens, 8192);
+    assert.deepEqual(payload.thinking, {type: 'disabled'});
+    assert.deepEqual(JSON.parse(payload.messages[1].content), {article, change, images: ['Export button']});
+    return moarkResponse();
+  });
+  const request = createDraftClient({SPARK_API_KEY: 'spark', OPENAI_API_KEY: 'primary', MOARK_API_KEY: 'backup'});
+  assert.deepEqual(await request(article, change, images), draft);
+  fetch.mock.mockImplementation(async () => moarkResponse({...draft, captions: []}));
+  await assert.rejects(request(article, change, images), /Spark draft returned incomplete captions/);
+  fetch.mock.mockImplementation(async () => moarkResponse(draft, 'length'));
+  await assert.rejects(request(article, change, images), /Spark returned an incomplete bilingual draft/);
+  assert.equal(fetch.mock.callCount(), 3);
+});
+
 test('keeps OpenAI primary and does not call Moark on a successful draft', async t => {
   const fetch = t.mock.method(globalThis, 'fetch', async (url, options) => {
     assert.equal(url, 'https://api.openai.com/v1/responses');
@@ -130,7 +151,7 @@ test('changed agreement updates both FAQs from the captured article and rejects 
   const response={status:'completed',output:[{content:[{type:'output_text',text:JSON.stringify(output)}]}]};
   write('fixture.mjs','globalThis.fetch=async url=>url.includes("api.openai.com")?Response.json('+JSON.stringify(response)+'):new Response('+JSON.stringify(html)+');');
   const script=fileURLToPath(new URL('./sync-guides.mjs',import.meta.url));
-  const run=()=>execFileSync(process.execPath,['--import','./fixture.mjs',script,'changes.json'],{cwd,env:{...process.env,OPENAI_API_KEY:'fixture'},stdio:'pipe'});
+  const run=()=>execFileSync(process.execPath,['--import','./fixture.mjs',script,'changes.json'],{cwd,env:{...process.env,SPARK_API_KEY:'',OPENAI_API_KEY:'fixture'},stdio:'pipe'});
   run();
   const read=file=>fs.readFileSync(path.join(cwd,file),'utf8');
   assert.match(read(files[0]),/官网接入/);

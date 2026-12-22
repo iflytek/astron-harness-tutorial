@@ -2,6 +2,8 @@ const instructions = 'Write equivalent Chinese and English tutorial updates grou
 
 const openAiUrl = 'https://api.openai.com/v1/responses';
 const moarkUrl = 'https://api.moark.com/v1/chat/completions';
+const sparkUrl = 'https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions';
+const sparkModel = 'spark-x2.6-4b';
 const fallbackStatuses = new Set([401, 402, 403, 429]);
 
 function request(url, key, body) {
@@ -35,7 +37,31 @@ function validateDraft(text, count, provider) {
   return output;
 }
 
+async function draftWithSpark(key, input, captionCount) {
+  const response = await request(sparkUrl, key, {
+    model: sparkModel,
+    max_completion_tokens: 8192,
+    stream: false,
+    thinking: {type: 'disabled'},
+    messages: [{role: 'system', content: instructions}, {role: 'user', content: input}],
+  });
+  if (!response.ok) throw new Error('Spark draft request failed (HTTP ' + response.status + ')');
+  const result = await response.json();
+  const choice = result.choices?.[0];
+  if (choice?.finish_reason !== 'stop') {
+    const reason = choice?.finish_reason === 'length' ? 'length' : 'incomplete';
+    throw new Error('Spark returned an incomplete bilingual draft (' + reason + ')');
+  }
+  const output = validateDraft(choice.message?.content, captionCount, 'Spark');
+  if (!/\p{Script=Han}/u.test(output.zh.join(' ')) || !/[a-z]{3,}/i.test(output.en.join(' '))) {
+    throw new Error('Spark draft did not return both Chinese and English text');
+  }
+  return output;
+}
+
 export function createDraftClient(env = process.env) {
+  const sparkKey = env.SPARK_API_KEY?.trim();
+  if (sparkKey) console.log('[doc-watch] Drafting with Spark (' + sparkModel + ')');
   const openAiKey = env.OPENAI_API_KEY?.trim();
   const moarkKey = env.MOARK_API_KEY?.trim();
   const openAiModel = env.OPENAI_MODEL?.trim() || 'gpt-4.1';
@@ -45,6 +71,7 @@ export function createDraftClient(env = process.env) {
 
   return async (article, change, images) => {
     const input = JSON.stringify({change, article, images: images.map(image => image.alt)});
+    if (sparkKey) return draftWithSpark(sparkKey, input, images.length);
     if (!fallbackReason) {
       const response = await request(openAiUrl, openAiKey, {
         model: openAiModel, store: false, instructions, input, text: {format: {type: 'json_object'}},
