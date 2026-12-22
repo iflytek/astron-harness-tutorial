@@ -2,7 +2,7 @@ const instructions = 'Write equivalent Chinese and English tutorial updates grou
 
 const openAiUrl = 'https://api.openai.com/v1/responses';
 const moarkUrl = 'https://api.moark.com/v1/chat/completions';
-const sparkUrl = 'https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions';
+const sparkUrl = 'https://maas-api.cn-huabei-1.xf-yun.com/v1/responses';
 const sparkModel = 'spark-x2.6-4b';
 const fallbackStatuses = new Set([401, 402, 403, 429]);
 
@@ -37,22 +37,30 @@ function validateDraft(text, count, provider) {
   return output;
 }
 
+function responseText(result) {
+  return result.output?.flatMap(item => item.content || [])
+    .filter(item => item.type === 'output_text').map(item => item.text).join('');
+}
+
 async function draftWithSpark(key, input, captionCount) {
+  const prompt = instructions + ' Use up to four short paragraphs per language. Keep captions brief and stop after the JSON object.';
   const response = await request(sparkUrl, key, {
     model: sparkModel,
-    max_completion_tokens: 8192,
+    max_output_tokens: 4096,
     stream: false,
-    thinking: {type: 'disabled'},
-    messages: [{role: 'system', content: instructions}, {role: 'user', content: input}],
+    reasoning: {effort: 'none'},
+    input: [{role: 'system', content: prompt}, {role: 'user', content: input}],
   });
   if (!response.ok) throw new Error('Spark draft request failed (HTTP ' + response.status + ')');
   const result = await response.json();
-  const choice = result.choices?.[0];
-  if (choice?.finish_reason !== 'stop') {
-    const reason = choice?.finish_reason === 'length' ? 'length' : 'incomplete';
-    throw new Error('Spark returned an incomplete bilingual draft (' + reason + ')');
+  const outputTokens = result.usage?.output_tokens;
+  const reasoningTokens = result.usage?.output_tokens_details?.reasoning_tokens;
+  if (Number.isInteger(outputTokens)) {
+    console.log('[doc-watch] Spark output tokens: ' + outputTokens +
+      (Number.isInteger(reasoningTokens) ? ' (reasoning: ' + reasoningTokens + ')' : ''));
   }
-  const output = validateDraft(choice.message?.content, captionCount, 'Spark');
+  if (result.status !== 'completed') throw new Error('Spark returned an incomplete bilingual draft');
+  const output = validateDraft(responseText(result), captionCount, 'Spark');
   if (!/\p{Script=Han}/u.test(output.zh.join(' ')) || !/[a-z]{3,}/i.test(output.en.join(' '))) {
     throw new Error('Spark draft did not return both Chinese and English text');
   }
@@ -82,9 +90,7 @@ export function createDraftClient(env = process.env) {
         if (!response.ok) throw new Error(`OpenAI draft request failed (HTTP ${response.status})`);
         const result = await response.json();
         if (result.status !== 'completed') throw new Error('OpenAI returned an incomplete bilingual draft');
-        const content = result.output?.flatMap(item => item.content || [])
-          .filter(item => item.type === 'output_text').map(item => item.text).join('');
-        return validateDraft(content, images.length, 'OpenAI');
+        return validateDraft(responseText(result), images.length, 'OpenAI');
       }
     }
 

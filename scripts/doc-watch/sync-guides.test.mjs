@@ -30,22 +30,26 @@ const moarkResponse = (value = draft, finishReason = 'stop') => Response.json({
 });
 
 test('uses the configured Spark 4B key and validates the draft before publishing', async t => {
+  const response = (value, status = 'completed') => Response.json({
+    status,
+    output: [{type: 'message', content: [{type: 'output_text', text: JSON.stringify(value)}]}],
+  });
   const fetch = t.mock.method(globalThis, 'fetch', async (url, options) => {
-    assert.equal(url, 'https://maas-api.cn-huabei-1.xf-yun.com/v2/chat/completions');
+    assert.equal(url, 'https://maas-api.cn-huabei-1.xf-yun.com/v1/responses');
     assert.equal(options.headers.Authorization, 'Bearer spark');
     assert.equal(options.redirect, 'error');
     const payload = JSON.parse(options.body);
     assert.equal(payload.model, 'spark-x2.6-4b');
-    assert.equal(payload.max_completion_tokens, 8192);
-    assert.deepEqual(payload.thinking, {type: 'disabled'});
-    assert.deepEqual(JSON.parse(payload.messages[1].content), {article, change, images: ['Export button']});
-    return moarkResponse();
+    assert.equal(payload.max_output_tokens, 4096);
+    assert.deepEqual(payload.reasoning, {effort: 'none'});
+    assert.deepEqual(JSON.parse(payload.input[1].content), {article, change, images: ['Export button']});
+    return response(draft);
   });
   const request = createDraftClient({SPARK_API_KEY: 'spark', OPENAI_API_KEY: 'primary', MOARK_API_KEY: 'backup'});
   assert.deepEqual(await request(article, change, images), draft);
-  fetch.mock.mockImplementation(async () => moarkResponse({...draft, captions: []}));
+  fetch.mock.mockImplementation(async () => response({...draft, captions: []}));
   await assert.rejects(request(article, change, images), /Spark draft returned incomplete captions/);
-  fetch.mock.mockImplementation(async () => moarkResponse(draft, 'length'));
+  fetch.mock.mockImplementation(async () => response(draft, 'incomplete'));
   await assert.rejects(request(article, change, images), /Spark returned an incomplete bilingual draft/);
   assert.equal(fetch.mock.callCount(), 3);
 });
