@@ -16,7 +16,7 @@ function request(url, key, body) {
   });
 }
 
-function validateDraft(text, count, provider) {
+function validateDraft(text, count, provider, {emptyCaptionsWhenNoImages = false} = {}) {
   let output;
   try {
     const value = typeof text === 'string' ? text.trim() : '';
@@ -31,6 +31,7 @@ function validateDraft(text, count, provider) {
       throw new Error(`${provider} draft is missing ${language} paragraphs`);
     }
   }
+  if (count === 0 && emptyCaptionsWhenNoImages) return {...output, captions: []};
   if (!paragraphs(output.captions) || output.captions.length !== count) {
     throw new Error(`${provider} draft returned incomplete captions`);
   }
@@ -43,7 +44,9 @@ function responseText(result) {
 }
 
 async function draftWithSpark(key, input, captionCount) {
-  const prompt = instructions + ' Use up to four short paragraphs per language. Keep captions brief and stop after the JSON object.';
+  const captions = captionCount === 0 ? ' There are no images. Set captions to [].' :
+    ' Write exactly ' + captionCount + ' brief English captions in the order supplied.';
+  const prompt = instructions + ' Use up to four short paragraphs per language. Stop after the JSON object.' + captions;
   const response = await request(sparkUrl, key, {
     model: sparkModel,
     max_output_tokens: 4096,
@@ -64,7 +67,7 @@ async function draftWithSpark(key, input, captionCount) {
   if (result.status !== 'completed') throw new Error('Spark returned an incomplete bilingual draft');
   const text = responseText(result) || result.output_text;
   console.log('[doc-watch] Spark response characters: ' + (typeof text === 'string' ? text.length : 0));
-  const output = validateDraft(text, captionCount, 'Spark');
+  const output = validateDraft(text, captionCount, 'Spark', {emptyCaptionsWhenNoImages: true});
   if (!/\p{Script=Han}/u.test(output.zh.join(' ')) || !/[a-z]{3,}/i.test(output.en.join(' '))) {
     throw new Error('Spark draft did not return both Chinese and English text');
   }
