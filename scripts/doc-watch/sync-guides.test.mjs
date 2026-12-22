@@ -62,7 +62,12 @@ test('uses the configured Spark 4B key and validates the draft before publishing
     return Response.json({status: 'completed', output_text: isChinese ? draft.zh[0] : draft.en[0]});
   });
   assert.deepEqual(await request(article, change, []), {...draft, captions: []});
-  assert.equal(fetch.mock.callCount(), 5);
+  fetch.mock.mockImplementationOnce(async (url, options) => {
+    assert.match(JSON.parse(options.body).instructions, /reading guide.*section topics/);
+    return Response.json({status: 'completed', output_text: draft.zh[0]});
+  }, 5);
+  assert.deepEqual(await request(article, {...change, url: 'https://agent.xfyun.cn/studio-guide/agreements/privacy-client'}, []), {...draft, captions: []});
+  assert.equal(fetch.mock.callCount(), 7);
 });
 
 test('keeps OpenAI primary and does not call Moark on a successful draft', async t => {
