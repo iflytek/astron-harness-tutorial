@@ -15,6 +15,10 @@ on:
         description: 'Draft and validate changed tutorials with Spark without publishing'
         type: boolean
         default: false
+      verify_app:
+        description: 'Verify the GitHub App installation and requested permissions'
+        type: boolean
+        default: false
       probe_moark:
         description: 'Verify Moark drafts Chinese, English and an image caption without publishing'
         type: boolean
@@ -24,17 +28,33 @@ concurrency:
   group: doc-watch-main
   cancel-in-progress: false
 
-permissions:
-  actions: write
-  checks: read
-  statuses: read
-  contents: write
-  issues: write
-  pull-requests: write
+permissions: {}
 
 jobs:
+  verify-app:
+    if: inputs.verify_app == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+    steps:
+      - name: Create repository-scoped App token
+        id: app
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.DOC_WATCH_APP_CLIENT_ID }}
+          permission-contents: write
+          permission-pull-requests: write
+      - name: Verify installation scope
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: |
+          gh api installation/repositories | jq -e --arg repo "$GITHUB_REPOSITORY" '
+            .total_count == 1 and .repositories[0].full_name == $repo
+          '
+
   probe-moark:
-    if: inputs.probe_moark == true
+    if: inputs.probe_moark == true && inputs.verify_app != true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -53,13 +73,22 @@ jobs:
         run: node scripts/doc-watch/sync-guides.mjs --probe-moark
 
   watch:
-    if: (github.ref == 'refs/heads/main' || inputs.verify_spark == true) && inputs.probe_moark != true
+    if: (github.ref == 'refs/heads/main' || inputs.verify_spark == true) && inputs.probe_moark != true && inputs.verify_app != true
     timeout-minutes: 90
     runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      checks: read
+      statuses: read
+      contents: write
+      issues: write
+      pull-requests: write
+      id-token: write
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
@@ -138,10 +167,21 @@ jobs:
         if: inputs.verify_spark == true && steps.watch.outputs.code == '1'
         run: git diff -- docs/guide docs/en/guide > doc-watch-drafts.diff
 
+      - name: Create repository-scoped App token
+        if: inputs.dry_run != true && inputs.verify_spark != true && steps.watch.outputs.code == '1'
+        id: app
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.DOC_WATCH_APP_CLIENT_ID }}
+          permission-contents: write
+          permission-pull-requests: write
+
       - name: Publish tutorial PR
         if: inputs.dry_run != true && inputs.verify_spark != true && steps.watch.outputs.code == '1'
         env:
           GH_TOKEN: ${{ github.token }}
+          DOC_WATCH_APP_TOKEN: ${{ steps.app.outputs.token }}
+          DOC_WATCH_APP_SLUG: ${{ steps.app.outputs.app-slug }}
           DOC_WATCH_REVIEWER: ${{ vars.DOC_WATCH_REVIEWER }}
         run: bash scripts/doc-watch/publish-sync.sh
 
