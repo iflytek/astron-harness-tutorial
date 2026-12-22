@@ -19,3 +19,14 @@ Memory is off by default in the desktop client. Settings → Memory lets users e
 - [Third-party Sharing](./third-party-sharing-list-zh-CN)
 - [Subscription Agreement](./product-subscription-service)
 - [Auto-renewal Agreement](./auto-renewal-service)
+
+<!-- doc-watch:0fd86d0c8574af49 -->
+## Updated guidance
+
+<p v-pre>This guide will help you quickly locate the core content when reading the &#34;AStudio User Service Agreement (Desktop Client)&#34;.
+First, you can focus on reading &#34;Article 1: Account Registration and Management&#34; and &#34;Article 2: Users&#39; Rights and Obligations.&#34; These two sections cover the core content such as account registration rules, account usage regulations, the usage rights users can enjoy, and the usage obligations they need to comply with.
+Second, it is recommended that you pay attention to &#34;Article 8: Personal Information Protection.&#34; This section specifies supporting rule documents related to personal information and mentions special provisions for the processing of personal information related to memory functions, making it easier for you to understand the relevant requirements for personal information protection.
+Finally, you can refer to sections such as &#34;Article 9: Opinion Feedback (Complaints and Reports)&#34; and &#34;Article 10: Modification of this Agreement&#34; to learn about users&#39; complaint and reporting channels, as well as the relevant rules for agreement changes, laying a basic foundation for reasonable service use.</p>
+
+<a href="https://agent.xfyun.cn/studio-guide/agreements/user-service-client">Official guide</a>
+<!-- /doc-watch:0fd86d0c8574af49 -->

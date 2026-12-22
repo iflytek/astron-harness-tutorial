@@ -19,3 +19,15 @@ When memory is enabled, the model service processes the relevant conversation or
 - [Third-party Sharing](./third-party-sharing-list-zh-CN)
 - [Subscription Agreement](./product-subscription-service)
 - [Auto-renewal Agreement](./auto-renewal-service)
+
+<!-- doc-watch:dbaa0ad6189c26b9 -->
+## Updated guidance
+
+<p v-pre>This policy applies to the AStudio desktop client (Windows / macOS). If you access the web version of the service via a browser, you need to separately read the &#34;AStudio Privacy Policy (Web)&#34; in addition to this policy. This policy clarifies the scope of the AStudio desktop client, as well as the shared account system and credit account rules for both the client and web versions, and also indicates the policy update date, release date, and effective date.</p>
+
+<p v-pre>The &#34;I. How We Collect, Use, and Store Your Personal Information&#34; section of the policy details the collection and handling methods for various types of personal information, covering account registration and login, conversation and file processing, task execution, workspace and execution modes, scheduled tasks and skills, credit subscription and payment, suggestion, feedback, and notification, security maintenance and operational statistics, client permission calls, and processing rules related to the memory feature.</p>
+
+<p v-pre>The &#34;III. How We Commission the Handling of, Share, Transfer, and Disclose Your Personal Information&#34; section of the policy clarifies the relevant rules for the commissioning of personal information handling, sharing, transfer, and public disclosure, as well as the circumstances under which prior authorization and consent are not required; subsequent sections separately explain the personal information protection measures, storage locations and periods, user personal information management rights, protection of personal information of minors, policy update rules, contact channels, and other relevant agreements.</p>
+
+<a href="https://agent.xfyun.cn/studio-guide/agreements/privacy-client">Official guide</a>
+<!-- /doc-watch:dbaa0ad6189c26b9 -->

@@ -342,7 +342,12 @@
   {
     "lang": "zh",
     "heading": "相关文档",
-    "content": "- [网页端用户服务协议](./user-service-web)\n- [网页端隐私政策](./privacy-web)\n- [客户端用户服务协议](./user-service-client)\n- [个人信息收集清单](./personal-information-collection-list-zh-CN)\n- [第三方信息共享清单](./third-party-sharing-list-zh-CN)\n- [产品订阅服务协议](./product-subscription-service)\n- [自动续费服务协议](./auto-renewal-service)"
+    "content": "- [网页端用户服务协议](./user-service-web)\n- [网页端隐私政策](./privacy-web)\n- [客户端用户服务协议](./user-service-client)\n- [个人信息收集清单](./personal-information-collection-list-zh-CN)\n- [第三方信息共享清单](./third-party-sharing-list-zh-CN)\n- [产品订阅服务协议](./product-subscription-service)\n- [自动续费服务协议](./auto-renewal-service)\n\n<!-- doc-watch:dbaa0ad6189c26b9 -->"
+  },
+  {
+    "lang": "zh",
+    "heading": "官方指南更新",
+    "content": "<p v-pre>本政策适用于 AStudio 桌面客户端（Windows / macOS），若您通过浏览器访问网页端使用本服务，需另行阅读《AStudio 隐私政策（网页端）》。该政策明确了 AStudio 桌面客户端的适用范围，以及两端共用的账号体系与积分账户规则，同时标注了政策更新日期、发布日期与生效日期。</p>\n\n<p v-pre>政策中“一、我们如何收集、使用、存储您的个人信息”章节，详细说明了各类个人信息的收集与处理方式，涵盖账号注册登录、对话与文件处理、任务执行、工作区与执行模式、定时任务与技能、积分订阅支付、建议反馈通知、安全维护与运营统计、客户端权限调用以及记忆功能相关的处理规则。</p>\n\n<p v-pre>政策中“三、我们如何委托处理、共享您的个人信息”章节，明确了个人信息委托处理、共享、转让与公开披露的相关规则，以及无需事先征得授权同意的情形；后续章节分别说明了个人信息保护措施、存储地点与期限、用户个人信息管理权利、未成年人个人信息保护、政策更新规则、联系渠道及其他相关约定。</p>\n\n<a href=\"https://agent.xfyun.cn/studio-guide/agreements/privacy-client\">官方指南</a>\n<!-- /doc-watch:dbaa0ad6189c26b9 -->"
   },
   {
     "lang": "zh",
@@ -412,7 +417,12 @@
   {
     "lang": "zh",
     "heading": "相关文档",
-    "content": "- [网页端用户服务协议](./user-service-web)\n- [网页端隐私政策](./privacy-web)\n- [客户端隐私政策](./privacy-client)\n- [个人信息收集清单](./personal-information-collection-list-zh-CN)\n- [第三方信息共享清单](./third-party-sharing-list-zh-CN)\n- [产品订阅服务协议](./product-subscription-service)\n- [自动续费服务协议](./auto-renewal-service)"
+    "content": "- [网页端用户服务协议](./user-service-web)\n- [网页端隐私政策](./privacy-web)\n- [客户端隐私政策](./privacy-client)\n- [个人信息收集清单](./personal-information-collection-list-zh-CN)\n- [第三方信息共享清单](./third-party-sharing-list-zh-CN)\n- [产品订阅服务协议](./product-subscription-service)\n- [自动续费服务协议](./auto-renewal-service)\n\n<!-- doc-watch:0fd86d0c8574af49 -->"
+  },
+  {
+    "lang": "zh",
+    "heading": "官方指南更新",
+    "content": "<p v-pre>本指南将帮助您在阅读《AStudio 用户服务协议（桌面客户端）》时快速定位核心内容。\n首先可重点阅读“第一条 账号注册与管理”与“第二条 用户的权利和义务”，这两个章节覆盖账号注册规则、账号使用规范、用户可享有的使用权利及需遵守的使用义务等核心内容。\n其次建议关注“第八条 个人信息保护”，该章节明确了与个人信息相关的配套规则文件，同时提及记忆功能相关个人信息处理的专门规定，便于您了解个人信息保护的相关要求。\n最后可查阅“第九条 意见反馈（投诉与举报）”“第十条 本协议的修改”等章节，了解用户的投诉举报渠道、协议变更的相关规则，为合理使用服务做好基础准备。</p>\n\n<a href=\"https://agent.xfyun.cn/studio-guide/agreements/user-service-client\">官方指南</a>\n<!-- /doc-watch:0fd86d0c8574af49 -->"
   },
   {
     "lang": "zh",
@@ -912,7 +922,17 @@
   {
     "lang": "zh",
     "heading": "隐私与授权",
-    "content": "Loomy 于 2026 年 12 月 7 日更新了[桌面隐私政策](https://loomy.xunfei.cn/docs/Safe/Loomy-privacy)，其中说明了设备风险识别、渠道归因与反作弊，以及相关腾讯云 SDK 的数据处理。使用工具前，按任务核对授权范围。手机端的处理规则见[移动端隐私政策](https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy)。"
+    "content": "Loomy 于 2026 年 12 月 7 日更新了[桌面隐私政策](https://loomy.xunfei.cn/docs/Safe/Loomy-privacy)，其中说明了设备风险识别、渠道归因与反作弊，以及相关腾讯云 SDK 的数据处理。使用工具前，按任务核对授权范围。手机端的处理规则见[移动端隐私政策](https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy)。\n\n<!-- doc-watch:2d6341a6760c0c7a -->"
+  },
+  {
+    "lang": "zh",
+    "heading": "官方指南更新",
+    "content": "<p v-pre>本政策开篇明确适用范围与核心保护目标，说明其适用于合肥科讯创想软件开发有限公司运营的Loomy产品与/或服务，重点针对不满14周岁的儿童个人信息与隐私安全，并强调儿童使用相关服务前需取得监护人的同意。阅读时可优先关注这一基础条款，明确自身（作为监护人）在适用本政策中的基本责任与前提条件。</p>\n\n<p v-pre>政策正文设置多个核心章节，依次围绕儿童个人信息的处理规则展开。其中“一、我们如何收集和使用儿童的个人信息”覆盖信息收集与使用的原则、场景及关联信息收集细节；“二、我们如何委托处理、共享、转让、公开披露儿童的个人信息”说明儿童个人信息对外流转的例外情形与保护措施；“三至五”章节分别涵盖信息保护、存储及儿童个人信息管理权利的相关规则。这些章节系统梳理了儿童个人信息处理全流程，可作为理解整体规则的核心依据。</p>\n\n<p v-pre>政策末尾的“六至八”章节涉及政策更新、联系渠道及其他相关规则，可帮助读者了解政策动态调整方式与后续争议解决途径。阅读时结合正文核心章节，可更全面地掌握Loomy儿童隐私保护的具体规则与适用边界，保障自身在相关服务使用中的权益。</p>\n\n<a href=\"https://loomy.xunfei.cn/docs/Safe/Loomy-child-privacy\">官方指南</a>\n<!-- /doc-watch:2d6341a6760c0c7a -->\n\n<!-- doc-watch:84c87c3d202505dd -->"
+  },
+  {
+    "lang": "zh",
+    "heading": "官方指南更新",
+    "content": "<p v-pre>本隐私政策旨在帮助用户全面了解Loomy手机端产品处理个人信息的相关规则与权益。阅读时建议优先关注“定义及适用范围”与“我们如何收集和使用您的个人信息”两部分，前者可帮助明确各类个人信息与处理行为的定义，后者将详细说明产品在提供功能过程中，从主动收集、使用到任务执行相关场景下的信息处理方式与基本原则。</p>\n\n<p v-pre>此外，可重点阅读“Loomy 手机端权限清单及特别说明”“我们如何共享、转让、公开披露您的信息”以及“我们如何存储与保护您的信息”三个章节。其中权限清单章节会说明手机端申请的权限类型、对应功能与调用时机；共享披露章节明确信息共享的例外情形与合规要求；存储保护章节则介绍信息的存储地点、期限与安全防护措施，帮助用户明确信息的后续处理规则。</p>\n\n<p v-pre>最后可结合“您如何管理您的信息”“未成年人个人信息保护”及“如何联系我们”等章节，了解用户自身对个人信息的管理权利、未成年人的特殊保护规则，以及出现疑问时可通过的官方联系渠道，全面掌握个人信息的处理与权益保障相关要点。</p>\n\n<a href=\"https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy\">官方指南</a>\n<!-- /doc-watch:84c87c3d202505dd -->"
   },
   {
     "lang": "zh",
@@ -1927,7 +1947,12 @@
   {
     "lang": "en",
     "heading": "Related documents",
-    "content": "- [Web User Agreement](./user-service-web)\n- [Web Privacy Policy](./privacy-web)\n- [Desktop User Agreement](./user-service-client)\n- [Personal Information Collection](./personal-information-collection-list-zh-CN)\n- [Third-party Sharing](./third-party-sharing-list-zh-CN)\n- [Subscription Agreement](./product-subscription-service)\n- [Auto-renewal Agreement](./auto-renewal-service)"
+    "content": "- [Web User Agreement](./user-service-web)\n- [Web Privacy Policy](./privacy-web)\n- [Desktop User Agreement](./user-service-client)\n- [Personal Information Collection](./personal-information-collection-list-zh-CN)\n- [Third-party Sharing](./third-party-sharing-list-zh-CN)\n- [Subscription Agreement](./product-subscription-service)\n- [Auto-renewal Agreement](./auto-renewal-service)\n\n<!-- doc-watch:dbaa0ad6189c26b9 -->"
+  },
+  {
+    "lang": "en",
+    "heading": "Updated guidance",
+    "content": "<p v-pre>This policy applies to the AStudio desktop client (Windows / macOS). If you access the web version of the service via a browser, you need to separately read the &#34;AStudio Privacy Policy (Web)&#34; in addition to this policy. This policy clarifies the scope of the AStudio desktop client, as well as the shared account system and credit account rules for both the client and web versions, and also indicates the policy update date, release date, and effective date.</p>\n\n<p v-pre>The &#34;I. How We Collect, Use, and Store Your Personal Information&#34; section of the policy details the collection and handling methods for various types of personal information, covering account registration and login, conversation and file processing, task execution, workspace and execution modes, scheduled tasks and skills, credit subscription and payment, suggestion, feedback, and notification, security maintenance and operational statistics, client permission calls, and processing rules related to the memory feature.</p>\n\n<p v-pre>The &#34;III. How We Commission the Handling of, Share, Transfer, and Disclose Your Personal Information&#34; section of the policy clarifies the relevant rules for the commissioning of personal information handling, sharing, transfer, and public disclosure, as well as the circumstances under which prior authorization and consent are not required; subsequent sections separately explain the personal information protection measures, storage locations and periods, user personal information management rights, protection of personal information of minors, policy update rules, contact channels, and other relevant agreements.</p>\n\n<a href=\"https://agent.xfyun.cn/studio-guide/agreements/privacy-client\">Official guide</a>\n<!-- /doc-watch:dbaa0ad6189c26b9 -->"
   },
   {
     "lang": "en",
@@ -1997,7 +2022,12 @@
   {
     "lang": "en",
     "heading": "Related documents",
-    "content": "- [Web User Agreement](./user-service-web)\n- [Web Privacy Policy](./privacy-web)\n- [Desktop Privacy Policy](./privacy-client)\n- [Personal Information Collection](./personal-information-collection-list-zh-CN)\n- [Third-party Sharing](./third-party-sharing-list-zh-CN)\n- [Subscription Agreement](./product-subscription-service)\n- [Auto-renewal Agreement](./auto-renewal-service)"
+    "content": "- [Web User Agreement](./user-service-web)\n- [Web Privacy Policy](./privacy-web)\n- [Desktop Privacy Policy](./privacy-client)\n- [Personal Information Collection](./personal-information-collection-list-zh-CN)\n- [Third-party Sharing](./third-party-sharing-list-zh-CN)\n- [Subscription Agreement](./product-subscription-service)\n- [Auto-renewal Agreement](./auto-renewal-service)\n\n<!-- doc-watch:0fd86d0c8574af49 -->"
+  },
+  {
+    "lang": "en",
+    "heading": "Updated guidance",
+    "content": "<p v-pre>This guide will help you quickly locate the core content when reading the &#34;AStudio User Service Agreement (Desktop Client)&#34;.\nFirst, you can focus on reading &#34;Article 1: Account Registration and Management&#34; and &#34;Article 2: Users&#39; Rights and Obligations.&#34; These two sections cover the core content such as account registration rules, account usage regulations, the usage rights users can enjoy, and the usage obligations they need to comply with.\nSecond, it is recommended that you pay attention to &#34;Article 8: Personal Information Protection.&#34; This section specifies supporting rule documents related to personal information and mentions special provisions for the processing of personal information related to memory functions, making it easier for you to understand the relevant requirements for personal information protection.\nFinally, you can refer to sections such as &#34;Article 9: Opinion Feedback (Complaints and Reports)&#34; and &#34;Article 10: Modification of this Agreement&#34; to learn about users&#39; complaint and reporting channels, as well as the relevant rules for agreement changes, laying a basic foundation for reasonable service use.</p>\n\n<a href=\"https://agent.xfyun.cn/studio-guide/agreements/user-service-client\">Official guide</a>\n<!-- /doc-watch:0fd86d0c8574af49 -->"
   },
   {
     "lang": "en",
@@ -2497,7 +2527,17 @@
   {
     "lang": "en",
     "heading": "Privacy and authorization",
-    "content": "Loomy's [desktop privacy policy](https://loomy.xunfei.cn/docs/Safe/Loomy-privacy), updated December 7, 2026, covers device risk detection, channel attribution and fraud prevention, and data processing by the related Tencent Cloud SDK. Review the permissions for each task. See the [mobile privacy policy](https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy) for mobile use."
+    "content": "Loomy's [desktop privacy policy](https://loomy.xunfei.cn/docs/Safe/Loomy-privacy), updated December 7, 2026, covers device risk detection, channel attribution and fraud prevention, and data processing by the related Tencent Cloud SDK. Review the permissions for each task. See the [mobile privacy policy](https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy) for mobile use.\n\n<!-- doc-watch:2d6341a6760c0c7a -->"
+  },
+  {
+    "lang": "en",
+    "heading": "Updated guidance",
+    "content": "<p v-pre>This policy begins by clarifying its scope of application and core protection objectives, stating that it applies to the Loomy products and/or services operated by Hefei Kexun Chuangxiang Software Development Co., Ltd., with a focus on the personal information and privacy security of children under the age of 14, and emphasizing that children must obtain the consent of their guardians before using the relevant services. When reading, it is advisable to prioritize this foundational clause to clarify one&#39;s basic responsibilities and prerequisites as a guardian when applying this policy.</p>\n\n<p v-pre>The main body of the policy sets up several core chapters, which are sequentially structured around the rules for handling children&#39;s personal information. Among them, &#34;I. How We Collect and Use Children&#39;s Personal Information&#34; covers the principles, scenarios, and details related to the collection and use of information; &#34;II. How We Authorize Processing, Share, Transfer, or Publicly Disclose Children&#39;s Personal Information&#34; explains the exceptions and protective measures for the external circulation of children&#39;s personal information; Chapters &#34;III to V&#34; respectively cover rules related to information protection, storage, and the management rights of children&#39;s personal information. These chapters systematically organize the entire process of handling children&#39;s personal information, and can serve as the core basis for understanding the overall rules.</p>\n\n<p v-pre>The ending chapters &#34;VI to VIII&#34; of the policy involve policy updates, contact channels, and other relevant rules, which help readers understand the method of dynamic adjustment of the policy and the subsequent dispute resolution channels. When reading, by combining the core chapters of the main body, readers can more comprehensively master the specific rules and applicable boundaries of Loomy&#39;s child privacy protection, ensuring one&#39;s rights and interests in the use of the relevant services.</p>\n\n<a href=\"https://loomy.xunfei.cn/docs/Safe/Loomy-child-privacy\">Official guide</a>\n<!-- /doc-watch:2d6341a6760c0c7a -->\n\n<!-- doc-watch:84c87c3d202505dd -->"
+  },
+  {
+    "lang": "en",
+    "heading": "Updated guidance",
+    "content": "<p v-pre>This privacy policy is intended to help users fully understand the relevant rules and rights regarding personal information processing in the Loomy mobile product. When reading, it is recommended to prioritize the sections &#34;Definitions and Scope of Application&#34; and &#34;How We Collect and Use Your Personal Information.&#34; The former helps clarify the definitions of various types of personal information and processing behaviors, while the latter details the information processing methods and basic principles in the product&#39;s functional provision, including scenarios from proactive collection and use to task execution.</p>\n\n<p v-pre>Additionally, it is recommended to focus on reading the three chapters: &#34;Loomy Mobile Permissions List and Special Notes,&#34; &#34;How We Share, Transfer, or Publicly Disclose Your Information,&#34; and &#34;How We Store and Protect Your Information.&#34; The permissions list chapter explains the types of permissions requested on the mobile device, the corresponding functions, and the timing of their invocation; the sharing and disclosure chapter clarifies the exception circumstances and compliance requirements for information sharing; the storage and protection chapter introduces the storage locations, retention periods, and security protection measures for information, helping users clarify the subsequent processing rules for their information.</p>\n\n<p v-pre>Finally, please combine reading the chapters &#34;How You Manage Your Information,&#34; &#34;Protecting the Personal Information of Minors,&#34; and &#34;How to Contact Us&#34; to understand users&#39; rights to manage their personal information, the special protection rules for minors, and the official contact channels available when having questions, thereby comprehensively grasping the key points related to the processing of personal information and the protection of users&#39; rights.</p>\n\n<a href=\"https://loomy.xunfei.cn/docs/Safe/Loomy-mobile-privacy\">Official guide</a>\n<!-- /doc-watch:84c87c3d202505dd -->"
   },
   {
     "lang": "en",
