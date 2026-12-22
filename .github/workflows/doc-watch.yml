@@ -11,6 +11,10 @@ on:
         description: 'Capture and upload reports without issues, comments or PRs'
         type: boolean
         default: false
+      verify_spark:
+        description: 'Draft and validate changed tutorials with Spark without publishing'
+        type: boolean
+        default: false
       probe_moark:
         description: 'Verify Moark drafts Chinese, English and an image caption without publishing'
         type: boolean
@@ -49,7 +53,7 @@ jobs:
         run: node scripts/doc-watch/sync-guides.mjs --probe-moark
 
   watch:
-    if: github.ref == 'refs/heads/main' && inputs.probe_moark != true
+    if: (github.ref == 'refs/heads/main' || inputs.verify_spark == true) && inputs.probe_moark != true
     timeout-minutes: 90
     runs-on: ubuntu-latest
     steps:
@@ -81,7 +85,7 @@ jobs:
           set -e
 
       - name: Upsert summary issue on changes
-        if: inputs.dry_run != true && steps.watch.outputs.code == '1'
+        if: inputs.dry_run != true && inputs.verify_spark != true && steps.watch.outputs.code == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -107,31 +111,42 @@ jobs:
           fi
 
       - name: Synchronize illustrations and bilingual tutorial content
-        if: inputs.dry_run != true && steps.watch.outputs.code == '1'
+        if: (inputs.dry_run != true || inputs.verify_spark == true) && steps.watch.outputs.code == '1'
         env:
+          SPARK_API_KEY: ${{ secrets.SPARK_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           MOARK_API_KEY: ${{ secrets.MOARK_API_KEY }}
           MOARK_MODEL: ${{ vars.MOARK_MODEL }}
         run: |
+          if [[ '${{ inputs.verify_spark }}' == 'true' && -z "$SPARK_API_KEY" ]]; then
+            echo 'SPARK_API_KEY is required to verify a Spark draft.' >&2
+            exit 1
+          fi
           node scripts/sync-astudio-images.mjs --write
           node scripts/doc-watch/sync-guides.mjs doc-watch-changes.json
 
-      - name: Validate and publish tutorial PR
-        if: inputs.dry_run != true && steps.watch.outputs.code == '1'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          DOC_WATCH_REVIEWER: ${{ vars.DOC_WATCH_REVIEWER }}
+      - name: Validate tutorial updates
+        if: (inputs.dry_run != true || inputs.verify_spark == true) && steps.watch.outputs.code == '1'
         run: |
           npm ci
           npm run test:doc-watch
           npm run test:assets
-          node --test scripts/doc-watch/sync-guides.test.mjs
           npm test
-          bash scripts/doc-watch/publish-sync.sh
+
+      - name: Save Spark verification diff
+        if: inputs.verify_spark == true && steps.watch.outputs.code == '1'
+        run: git diff -- docs/guide docs/en/guide > doc-watch-drafts.diff
+
+      - name: Publish tutorial PR
+        if: inputs.dry_run != true && inputs.verify_spark != true && steps.watch.outputs.code == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DOC_WATCH_REVIEWER: ${{ vars.DOC_WATCH_REVIEWER }}
+        run: bash scripts/doc-watch/publish-sync.sh
 
       - name: Report capture failure
-        if: inputs.dry_run != true && steps.watch.outputs.code == '2'
+        if: inputs.dry_run != true && inputs.verify_spark != true && steps.watch.outputs.code == '2'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -157,7 +172,7 @@ jobs:
           fi
 
       - name: Close capture-failure issue after recovery
-        if: ${{ !inputs.dry_run && (steps.watch.outputs.code == '0' || steps.watch.outputs.code == '1') }}
+        if: ${{ !inputs.dry_run && !inputs.verify_spark && (steps.watch.outputs.code == '0' || steps.watch.outputs.code == '1') }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -178,6 +193,13 @@ jobs:
             doc-watch-changes.json
             doc-watch-stderr.log
             doc-watch-images.md
+            doc-watch-drafts.diff
+
+      - name: Fail if Spark verification had no changes
+        if: inputs.verify_spark == true && steps.watch.outputs.code == '0'
+        run: |
+          echo 'No updated sources were available for Spark verification.' >&2
+          exit 1
 
       - name: Fail on incomplete capture
         if: steps.watch.outputs.code == '2'

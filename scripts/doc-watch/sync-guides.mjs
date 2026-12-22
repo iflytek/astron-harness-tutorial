@@ -80,6 +80,7 @@ async function sync() {
         if (!article.trim() || hash(article)!==snap.pages[url]?.textHash) throw new Error('Source changed during drafting: '+url);
         if (source==='astudio') images=manifest.images.filter(i=>i.page===slug.replaceAll('/','_'));
         else for (const img of snap.pages[url].images) images.push(await upstreamImage(img,config.origin,source));
+        console.log('[doc-watch] Drafting ' + url);
         output=await summarize(article,change,images);
         images.forEach((i,n)=>{i.altEn=output.captions[n]});
       }
