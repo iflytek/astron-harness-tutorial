@@ -183,3 +183,36 @@ test('changed agreement updates both FAQs from the captured article and rejects 
   assert.throws(run,/Source changed during drafting/);
   assert.deepEqual(files.map(read),previous);
 });
+
+
+test('drafts a screenshot-heavy Spark article in ordered, validated caption batches', async t => {
+  const pictureLabels = Array.from({length: 18}, (_, i) => ({alt: 'Screen ' + (i + 1)}));
+  const fetched = t.mock.method(globalThis, 'fetch', async (_url, {body}) => {
+    const options = JSON.parse(body);
+    const input = options.input;
+    if (options.instructions.startsWith('Summarize')) {
+      assert.equal(JSON.parse(input).images, undefined);
+      return Response.json({status: 'completed', output_text: '导出报告'});
+    }
+    if (options.instructions.startsWith('Translate')) {
+      return Response.json({status: 'completed', output_text: 'Export the report.'});
+    }
+    const labels = JSON.parse(input);
+    assert.equal(labels.length, 6);
+    return Response.json({
+      status: 'completed',
+      output_text: JSON.stringify({captions: labels.map(label => 'Caption for ' + label)}),
+    });
+  });
+  const request = createDraftClient({SPARK_API_KEY: 'spark'});
+  assert.deepEqual(await request(article, change, pictureLabels), {
+    zh: ['导出报告'],
+    en: ['Export the report.'],
+    captions: pictureLabels.map(picture => 'Caption for ' + picture.alt),
+  });
+  assert.equal(fetched.mock.callCount(), 5);
+  fetched.mock.mockImplementationOnce(async () => Response.json({
+    status: 'completed', output_text: JSON.stringify({captions: ['Only one caption']}),
+  }), 7);
+  await assert.rejects(request(article, change, pictureLabels), /Spark draft returned incomplete captions/);
+});
