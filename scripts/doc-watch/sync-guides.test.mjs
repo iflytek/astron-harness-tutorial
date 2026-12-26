@@ -29,45 +29,49 @@ const moarkResponse = (value = draft, finishReason = 'stop') => Response.json({
   choices: [{finish_reason: finishReason, message: {content: JSON.stringify(value)}}],
 });
 
-test('uses the configured Spark 4B key and validates the draft before publishing', async t => {
-  const response = (value, status = 'completed') => Response.json({
-    status,
-    output: [{type: 'message', content: [{type: 'output_text', text: JSON.stringify(value)}]}],
-  });
+test('separates Spark prose and captions for a small illustrated article', async t => {
+  const photoLabels = ['Overview', 'Conversation list', 'Usage record', 'Credits'];
+  const selections = photoLabels.map(alt => ({alt}));
+  const captions = photoLabels.map(label => 'View ' + label);
+  const response = (output_text, status = 'completed') => Response.json({status, output_text});
   const fetch = t.mock.method(globalThis, 'fetch', async (url, options) => {
     assert.equal(url, 'https://maas-api.cn-huabei-1.xf-yun.com/v1/responses');
     assert.equal(options.headers.Authorization, 'Bearer spark');
     assert.equal(options.redirect, 'error');
     const payload = JSON.parse(options.body);
     assert.equal(payload.model, 'spark-x2.6-4b');
-    assert.equal(payload.max_output_tokens, 4096);
     assert.deepEqual(payload.reasoning, {effort: 'none'});
-    assert.match(payload.instructions, /four short paragraphs per language/);
+    if (payload.instructions.startsWith('Summarize')) {
+      assert.equal(payload.max_output_tokens, 2048);
+      assert.equal(payload.text, undefined);
+      assert.deepEqual(JSON.parse(payload.input), {article, change});
+      return response(draft.zh[0]);
+    }
+    if (payload.instructions.startsWith('Translate')) {
+      assert.equal(payload.input, draft.zh[0]);
+      return response(draft.en[0]);
+    }
+    assert.match(payload.instructions, /one brief English image caption/);
     assert.deepEqual(payload.text, {format: {type: 'json_object'}});
-    assert.deepEqual(JSON.parse(payload.input), {article, change, images: ['Export button']});
-    return response(draft);
+    assert.equal(payload.max_output_tokens, 1024);
+    assert.deepEqual(JSON.parse(payload.input), photoLabels);
+    return response(JSON.stringify({captions}));
   });
   const request = createDraftClient({SPARK_API_KEY: 'spark', OPENAI_API_KEY: 'primary', MOARK_API_KEY: 'backup'});
-  assert.deepEqual(await request(article, change, images), draft);
-  fetch.mock.mockImplementation(async () => response({...draft, captions: []}));
-  await assert.rejects(request(article, change, images), /Spark draft returned incomplete captions/);
-  fetch.mock.mockImplementation(async () => response(draft, 'incomplete'));
-  await assert.rejects(request(article, change, images), /Spark returned an incomplete bilingual draft/);
-  fetch.mock.mockImplementation(async (url, options) => {
-    const payload = JSON.parse(options.body);
-    assert.equal(payload.text, undefined);
-    const isChinese = payload.instructions.startsWith('Summarize');
-    if (isChinese) assert.deepEqual(JSON.parse(payload.input), {article, change, images: []});
-    else assert.equal(payload.input, draft.zh[0]);
-    return Response.json({status: 'completed', output_text: isChinese ? draft.zh[0] : draft.en[0]});
-  });
+  assert.deepEqual(await request(article, change, selections), {...draft, captions});
+  assert.equal(fetch.mock.callCount(), 3);
+  fetch.mock.mockImplementationOnce(async () => response(JSON.stringify({captions: []})), 5);
+  await assert.rejects(request(article, change, selections), /Spark draft returned incomplete captions/);
+  fetch.mock.mockImplementationOnce(async () => response('', 'incomplete'), 6);
+  await assert.rejects(request(article, change, selections), /Spark returned an incomplete bilingual draft/);
   assert.deepEqual(await request(article, change, []), {...draft, captions: []});
-  fetch.mock.mockImplementationOnce(async (url, options) => {
+  fetch.mock.mockImplementationOnce(async (_url, options) => {
     assert.match(JSON.parse(options.body).instructions, /reading guide.*section topics/);
-    return Response.json({status: 'completed', output_text: draft.zh[0]});
-  }, 5);
-  assert.deepEqual(await request(article, {...change, url: 'https://agent.xfyun.cn/studio-guide/agreements/privacy-client'}, []), {...draft, captions: []});
-  assert.equal(fetch.mock.callCount(), 7);
+    return response(draft.zh[0]);
+  }, 9);
+  const agreement = {...change, url: 'https://agent.xfyun.cn/studio-guide/agreements/privacy-client'};
+  assert.deepEqual(await request(article, agreement, []), {...draft, captions: []});
+  assert.equal(fetch.mock.callCount(), 11);
 });
 
 test('keeps OpenAI primary and does not call Moark on a successful draft', async t => {
@@ -182,4 +186,37 @@ test('changed agreement updates both FAQs from the captured article and rejects 
   write('scripts/doc-watch/baseline/loomy.json',snapshot('stale'));
   assert.throws(run,/Source changed during drafting/);
   assert.deepEqual(files.map(read),previous);
+});
+
+
+test('drafts a screenshot-heavy Spark article in ordered, validated caption batches', async t => {
+  const pictureLabels = Array.from({length: 18}, (_, i) => ({alt: 'Screen ' + (i + 1)}));
+  const fetched = t.mock.method(globalThis, 'fetch', async (_url, {body}) => {
+    const options = JSON.parse(body);
+    const input = options.input;
+    if (options.instructions.startsWith('Summarize')) {
+      assert.equal(JSON.parse(input).images, undefined);
+      return Response.json({status: 'completed', output_text: '导出报告'});
+    }
+    if (options.instructions.startsWith('Translate')) {
+      return Response.json({status: 'completed', output_text: 'Export the report.'});
+    }
+    const labels = JSON.parse(input);
+    assert.equal(labels.length, 6);
+    return Response.json({
+      status: 'completed',
+      output_text: JSON.stringify({captions: labels.map(label => 'Caption for ' + label)}),
+    });
+  });
+  const request = createDraftClient({SPARK_API_KEY: 'spark'});
+  assert.deepEqual(await request(article, change, pictureLabels), {
+    zh: ['导出报告'],
+    en: ['Export the report.'],
+    captions: pictureLabels.map(picture => 'Caption for ' + picture.alt),
+  });
+  assert.equal(fetched.mock.callCount(), 5);
+  fetched.mock.mockImplementationOnce(async () => Response.json({
+    status: 'completed', output_text: JSON.stringify({captions: ['Only one caption']}),
+  }), 7);
+  await assert.rejects(request(article, change, pictureLabels), /Spark draft returned incomplete captions/);
 });
